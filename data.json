@@ -442,6 +442,18 @@
       "url": "https://szeb.sz.gov.cn/",
       "description": "深圳教育政策",
       "deadline": false
+    },
+    {
+      "name": "ISC Research",
+      "region": "全球",
+      "url": "https://iscresearch.com/insights/",
+      "description": "国际学校市场数据、趋势与研究"
+    },
+    {
+      "name": "COBIS",
+      "region": "全球",
+      "url": "https://www.cobis.org.uk/our-network/blog",
+      "description": "英国国际学校协会动态与会员学校案例"
     }
   ],
   "collection": {
