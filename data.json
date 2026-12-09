@@ -1,0 +1,104 @@
+{
+  "updated": null,
+  "items": [],
+  "sources": [
+    {
+      "name": "UCAS",
+      "region": "英国",
+      "url": "https://www.ucas.com/",
+      "description": "英国本科申请",
+      "deadline": true
+    },
+    {
+      "name": "Common App",
+      "region": "美国",
+      "url": "https://www.commonapp.org/",
+      "description": "美国本科申请",
+      "deadline": true
+    },
+    {
+      "name": "香港大学",
+      "region": "中国香港",
+      "url": "https://admissions.hku.hk/",
+      "description": "本科招生",
+      "deadline": true
+    },
+    {
+      "name": "香港中文大学",
+      "region": "中国香港",
+      "url": "https://admission.cuhk.edu.hk/",
+      "description": "本科招生",
+      "deadline": true
+    },
+    {
+      "name": "香港科技大学",
+      "region": "中国香港",
+      "url": "https://join.hkust.edu.hk/",
+      "description": "本科招生",
+      "deadline": true
+    },
+    {
+      "name": "IB",
+      "region": "全球",
+      "url": "https://www.ibo.org/",
+      "description": "国际文凭课程",
+      "deadline": false
+    },
+    {
+      "name": "College Board",
+      "region": "美国",
+      "url": "https://www.collegeboard.org/",
+      "description": "AP 与 SAT",
+      "deadline": false
+    },
+    {
+      "name": "UAT-UK",
+      "region": "英国",
+      "url": "https://esat-tmua.ac.uk/",
+      "description": "ESAT 与 TMUA",
+      "deadline": false
+    },
+    {
+      "name": "ETS",
+      "region": "全球",
+      "url": "https://www.ets.org/",
+      "description": "TOEFL",
+      "deadline": false
+    },
+    {
+      "name": "IELTS",
+      "region": "全球",
+      "url": "https://ielts.org/",
+      "description": "雅思考试",
+      "deadline": false
+    },
+    {
+      "name": "香港教育局",
+      "region": "中国香港",
+      "url": "https://www.edb.gov.hk/",
+      "description": "教育政策",
+      "deadline": false
+    },
+    {
+      "name": "The PIE News",
+      "region": "全球",
+      "url": "https://thepienews.com/",
+      "description": "国际教育行业媒体",
+      "deadline": false
+    },
+    {
+      "name": "HEPI",
+      "region": "英国",
+      "url": "https://www.hepi.ac.uk/",
+      "description": "高等教育研究",
+      "deadline": false
+    },
+    {
+      "name": "深圳市教育局",
+      "region": "大湾区",
+      "url": "https://szeb.sz.gov.cn/",
+      "description": "深圳教育政策",
+      "deadline": false
+    }
+  ]
+}
