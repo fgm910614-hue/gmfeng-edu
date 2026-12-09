@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch public education RSS/Atom feeds and update data.json without inventing items."""
+"""Collect public education feeds and selected public international-school news pages."""
 import json
 import re
 import urllib.request
@@ -7,15 +7,16 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data.json"
 MAX_ITEMS = 50
-USER_AGENT = "GMFENG-EDU-Intelligence/1.0 (+https://edu.gmfeng.com)"
+USER_AGENT = "GMFENG-EDU-Intelligence/1.1 (+https://edu.gmfeng.com)"
+TIMEOUT = 25
 
-# Public RSS/Atom endpoints. A failed feed is skipped and reported; no placeholder news is generated.
 FEEDS = [
     {"name": "The PIE News", "url": "https://thepienews.com/feed/", "region": "全球"},
     {"name": "ICEF Monitor", "url": "https://monitor.icef.com/feed/", "region": "全球"},
@@ -23,9 +24,42 @@ FEEDS = [
     {"name": "Department for Education", "url": "https://www.gov.uk/government/organisations/department-for-education.atom", "region": "英国"},
 ]
 
+# These organisations publish international-school market intelligence and school-network news.
+# Their public article pages are collected directly because a stable public RSS endpoint is not exposed.
+HTML_PAGES = [
+    {
+        "name": "ISC Research",
+        "url": "https://iscresearch.com/insights/",
+        "region": "全球",
+        "match": lambda path: path.startswith("/news-") or path.startswith("/insights/"),
+        "limit": 12,
+    },
+    {
+        "name": "COBIS",
+        "url": "https://www.cobis.org.uk/our-network/blog",
+        "region": "全球",
+        "match": lambda path: "/our-network/blog/" in path and "/post/" in path,
+        "limit": 10,
+    },
+]
+
+XML_NAMED_ENTITIES = {"amp", "lt", "gt", "apos", "quot"}
+ENTITY_RE = re.compile(r"&([A-Za-z][A-Za-z0-9]+);")
+
 def clean(value):
     value = unescape(re.sub(r"<[^>]+>", " ", value or ""))
     return re.sub(r"\s+", " ", value).strip()
+
+def sanitize_xml(payload):
+    text = payload.decode("utf-8", errors="replace")
+    # Some feeds contain HTML named entities (for example &nbsp;) inside XML text.
+    # Escape unknown XML entities so ElementTree can parse the feed; clean() decodes them later.
+    text = ENTITY_RE.sub(
+        lambda match: match.group(0) if match.group(1) in XML_NAMED_ENTITIES
+        else "&amp;" + match.group(1) + ";",
+        text,
+    )
+    return text.encode("utf-8")
 
 def child_text(element, names):
     for child in element.iter():
@@ -51,24 +85,45 @@ def normalize_url(url):
 def published_date(raw):
     if not raw:
         return ""
+    raw = raw.strip()
     try:
         dt = parsedate_to_datetime(raw)
     except Exception:
         try:
             dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
         except Exception:
-            return ""
+            # Accept date-only ISO values without guessing a day or timezone.
+            try:
+                return datetime.strptime(raw[:10], "%Y-%m-%d").date().isoformat()
+            except Exception:
+                return ""
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
     return dt.astimezone(timezone.utc).date().isoformat()
 
-def classify(title, summary):
+def classify(title, summary, source=""):
     text = (title + " " + summary).lower()
+    source_lower = source.lower()
+
+    if source_lower in {"isc research", "cobis"}:
+        return "国际学校情报"
+
+    school_terms = [
+        "international school", "international schools", "school admissions",
+        "school enrolment", "school enrollment", "school group", "school groups",
+        "school fees", "school market", "school operator", "school opening",
+        "school development", "school recruitment", "school accreditation",
+        "boarding school", "k-12", "k–12", "k–12 school", "international academy",
+        "国际学校", "国际学校招生", "国际学校学费", "国际学校市场",
+    ]
+    if any(term in text for term in school_terms):
+        return "国际学校情报"
+
     rules = [
-        ("考试与测评", ["ielts", "toefl", "sat", "act", "esat", "tmua", "ucas", "考试", "assessment", "testing"]),
-        ("国际课程研究", ["ib ", "international baccalaureate", "a-level", "alevel", "igcse", "curriculum", "ap course"]),
-        ("国际学校情报", ["international school", "school admissions", "school enrolment", "国际学校", "招生"]),
-        ("AI与未来教育", ["artificial intelligence", " generative ai", " edtech", "education technology", "人工智能", "生成式ai"]),
+        ("考试与测评", ["ielts", "toefl", "sat", "act", "esat", "tmua", "ucas", "assessment", "testing", "exam results"]),
+        ("国际课程研究", ["international baccalaureate", " ib diploma", "a-level", "alevel", "igcse", "curriculum", "ap course"]),
+        ("AI与未来教育", ["artificial intelligence", "generative ai", "edtech", "education technology", "人工智能", "生成式ai"]),
+        ("全球升学申请", ["university admissions", "university application", "college application", "student visa", "admissions deadline", "undergraduate admissions"]),
         ("教育行业研究", ["international student", "student mobility", "higher education", "tuition", "visa", "university sector"]),
     ]
     for category, terms in rules:
@@ -77,7 +132,7 @@ def classify(title, summary):
     return "全球教育快讯"
 
 def parse_feed(xml_bytes, feed):
-    root = ET.fromstring(xml_bytes)
+    root = ET.fromstring(sanitize_xml(xml_bytes))
     entries = [e for e in root.iter() if e.tag.rsplit("}", 1)[-1].lower() in ("item", "entry")]
     results = []
     for entry in entries:
@@ -92,10 +147,151 @@ def parse_feed(xml_bytes, feed):
             "summary": (summary or "打开原文查看完整内容。")[:600],
             "source": feed["name"],
             "url": normalize_url(link),
-            "category": classify(title, summary),
+            "category": classify(title, summary, feed["name"]),
             "region": feed["region"],
             "published": date,
         })
+    return results
+
+class LinkCollector(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.current_href = None
+        self.current_text = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "a":
+            attrs = dict(attrs)
+            href = attrs.get("href")
+            if href:
+                self.current_href = href
+                self.current_text = []
+
+    def handle_data(self, data):
+        if self.current_href:
+            self.current_text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.current_href:
+            self.links.append((self.current_href, clean(" ".join(self.current_text))))
+            self.current_href = None
+            self.current_text = []
+
+class ArticleMetaParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.meta = {}
+        self.title_parts = []
+        self.in_title = False
+        self.h1_parts = []
+        self.in_h1 = False
+        self.jsonld_parts = []
+        self.in_jsonld = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "meta":
+            key = (attrs.get("property") or attrs.get("name") or "").lower()
+            value = attrs.get("content", "")
+            if key and value:
+                self.meta[key] = value
+        elif tag.lower() == "title":
+            self.in_title = True
+        elif tag.lower() == "h1":
+            self.in_h1 = True
+        elif tag.lower() == "script" and attrs.get("type", "").lower() == "application/ld+json":
+            self.in_jsonld = True
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title_parts.append(data)
+        if self.in_h1:
+            self.h1_parts.append(data)
+        if self.in_jsonld:
+            self.jsonld_parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "title":
+            self.in_title = False
+        elif tag.lower() == "h1":
+            self.in_h1 = False
+        elif tag.lower() == "script":
+            self.in_jsonld = False
+
+    def article(self):
+        title = (
+            self.meta.get("og:title")
+            or self.meta.get("twitter:title")
+            or clean(" ".join(self.h1_parts))
+            or clean(" ".join(self.title_parts))
+        )
+        summary = (
+            self.meta.get("og:description")
+            or self.meta.get("description")
+            or self.meta.get("twitter:description")
+            or ""
+        )
+        date_raw = (
+            self.meta.get("article:published_time")
+            or self.meta.get("date")
+            or self.meta.get("datepublished")
+            or ""
+        )
+        if not date_raw and self.jsonld_parts:
+            joined = " ".join(self.jsonld_parts)
+            match = re.search(r'"datePublished"\s*:\s*"([^"]+)"', joined)
+            if match:
+                date_raw = match.group(1)
+        return clean(title), clean(summary), published_date(date_raw)
+
+def fetch_url(url):
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        return response.read(5_000_000)
+
+def collect_html_page(page):
+    page_url = page["url"]
+    parser = LinkCollector()
+    parser.feed(fetch_url(page_url).decode("utf-8", errors="replace"))
+    candidates = []
+    seen = set()
+    for href, anchor_text in parser.links:
+        absolute = urljoin(page_url, href)
+        parts = urlsplit(absolute)
+        if parts.scheme != "https" or parts.netloc.lower() not in {
+            urlsplit(page_url).netloc.lower(),
+            "www." + urlsplit(page_url).netloc.lower(),
+        }:
+            continue
+        if not page["match"](parts.path.lower()):
+            continue
+        normalized = normalize_url(absolute)
+        if normalized in seen:
+            continue
+        seen.add(normalized)
+        candidates.append((normalized, anchor_text))
+    results = []
+    for article_url, anchor_text in candidates[:page["limit"]]:
+        try:
+            meta_parser = ArticleMetaParser()
+            meta_parser.feed(fetch_url(article_url).decode("utf-8", errors="replace"))
+            title, summary, date = meta_parser.article()
+            if not title:
+                title = re.sub(r"^(read more about|read more)\s*", "", anchor_text, flags=re.I).strip()
+            if not title:
+                continue
+            results.append({
+                "title": title[:240],
+                "summary": (summary or "打开原文查看完整内容。")[:600],
+                "source": page["name"],
+                "url": article_url,
+                "category": "国际学校情报",
+                "region": page["region"],
+                "published": date,
+            })
+        except Exception as exc:
+            print(f"[WARN] {page['name']} article {article_url}: {type(exc).__name__}: {exc}")
     return results
 
 def main():
@@ -103,19 +299,29 @@ def main():
     existing_sources = data.get("sources", [])
     collected = []
     errors = []
+    successful_feeds = 0
+
     for feed in FEEDS:
         try:
-            request = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(request, timeout=25) as response:
-                payload = response.read(4_000_000)
-            entries = parse_feed(payload, feed)
+            entries = parse_feed(fetch_url(feed["url"]), feed)
             collected.extend(entries)
+            successful_feeds += 1
             print(f"[OK] {feed['name']}: {len(entries)} entries")
         except Exception as exc:
             errors.append(f"{feed['name']}: {type(exc).__name__}: {exc}")
             print(f"[WARN] {feed['name']}: {type(exc).__name__}: {exc}")
 
-    # Keep only unique, dated items from the feeds; sort newest first.
+    successful_pages = 0
+    for page in HTML_PAGES:
+        try:
+            entries = collect_html_page(page)
+            collected.extend(entries)
+            successful_pages += 1
+            print(f"[OK] {page['name']} public page: {len(entries)} entries")
+        except Exception as exc:
+            errors.append(f"{page['name']} page: {type(exc).__name__}: {exc}")
+            print(f"[WARN] {page['name']} page: {type(exc).__name__}: {exc}")
+
     seen = set()
     unique = []
     for item in sorted(collected, key=lambda x: x["published"], reverse=True):
@@ -129,7 +335,9 @@ def main():
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
         "feed_count": len(FEEDS),
-        "successful_feed_count": len(FEEDS) - len(errors),
+        "successful_feed_count": successful_feeds,
+        "page_count": len(HTML_PAGES),
+        "successful_page_count": successful_pages,
         "collected_count": len(collected),
         "unique_count": len(unique),
         "target_per_day": "30-50; actual count is not padded",
