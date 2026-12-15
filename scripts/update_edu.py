@@ -15,9 +15,23 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data.json"
 MAX_ITEMS = 50
 USER_AGENT = "GMFENG-EDU-Intelligence/1.2 (+https://edu.gmfeng.com)"
-TIMEOUT = 25
+TIMEOUT = 10
 
 FEEDS = [
+    {"name":"中国新闻网教育","region":"中国内地","url":"https://www.chinanews.com.cn/rss/edu.xml"},
+    {"name":"印度快报教育","region":"印度","url":"https://indianexpress.com/section/education/feed/"},
+    {"name":"越南快讯教育","region":"越南","url":"https://vnexpress.net/rss/giao-duc.rss"},
+    {"name":"巴基斯坦教育资讯","region":"巴基斯坦","url":"https://propakistani.pk/category/education/feed/"},
+    {"name":"海湾教育杂志","region":"中东","url":"https://teachmiddleeastmag.com/feed/"},
+    {"name":"欧洲高教研究","region":"欧洲","url":"https://www.eurashe.eu/feed/"},
+    {"name":"英国卫报教育","region":"英国","url":"https://www.theguardian.com/education/rss"},
+    {"name":"大学事务","region":"加拿大","url":"https://universityaffairs.ca/feed/"},
+    {"name":"澳大利亚教育评论","region":"澳大利亚","url":"https://www.educationreview.com.au/feed/"},
+    {"name":"新西兰广播电台教育","region":"新西兰","url":"https://www.rnz.co.nz/rss/education.xml"},
+    {"name":"尼日利亚先锋报教育","region":"尼日利亚","url":"https://www.vanguardngr.com/category/education/feed/"},
+    {"name":"巴西国家通讯社教育","region":"巴西","url":"https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml"},
+    {"name":"拉美教育观察","region":"拉丁美洲","url":"https://observatory.tec.mx/feed/"},
+    {"name":"联合国教科文组织全球教育监测报告","region":"全球","url":"https://world-education-blog.org/feed/"},
     {"name": "The PIE News", "url": "https://thepienews.com/feed/", "region": "全球"},
     {"name": "ICEF Monitor", "url": "https://monitor.icef.com/feed/", "region": "全球"},
     {"name": "Inside Higher Ed", "url": "https://www.insidehighered.com/rss.xml", "region": "美国"},
@@ -137,6 +151,10 @@ def classify(title, summary, source=""):
     for category, terms in rules:
         if any(has_term(term) for term in terms):
             return category
+    if re.search("考试|高考|中考|enem |jkbose|clat |thi đề", text):
+        return "考试与测评"
+    if re.search("招生|留学申请|奖学金|scholarship", text):
+        return "全球升学申请"
     return "全球教育快讯"
 
 def parse_feed(xml_bytes, feed):
@@ -303,9 +321,9 @@ def collect_html_page(page):
     return results
 
 def translate_zh(text):
-    if not text or re.search(r'[\u4e00-\u9fff]', text):
+    if not text or len(re.findall(r'[\u4e00-\u9fff]', text)) >= max(1, len(text) * .3):
         return text
-    query = urlencode(dict(client='gtx', sl='en', tl='zh-CN', dt='t', q=text[:1200]))
+    query = urlencode(dict(client='gtx', sl='auto', tl='zh-CN', dt='t', q=text[:1200]))
     with urllib.request.urlopen('https://translate.googleapis.com/translate_a/single?' + query, timeout=6) as response:
         result = ''.join(seg[0] for seg in json.load(response)[0] if seg and seg[0]).strip()
     if not re.search(r'[\u4e00-\u9fff]', result):
@@ -333,6 +351,32 @@ def localize(items, old):
         list(pool.map(convert, items))
 
 
+def balanced(items):
+    from datetime import timedelta
+    from collections import defaultdict
+    today = datetime.now(timezone.utc).date()
+    cutoff = (today - timedelta(days=14)).isoformat()
+    ordered = sorted((x for x in items if x.get('published') and x['published'] <= today.isoformat()),
+                     key=lambda x: x['published'], reverse=True)
+    by_source = defaultdict(list)
+    for x in ordered:
+        if x['published'] >= cutoff:
+            by_source[x['source']].append(x)
+    picks = []
+    used = set()
+    def add(x):
+        key = re.sub(r'[^\w]+', '', x['title'].casefold())
+        if key and key not in used and len(picks) < MAX_ITEMS:
+            picks.append(x)
+            used.add(key)
+    for i in range(6):
+        for group in by_source.values():
+            if len(group) > i:
+                add(group[i])
+    for x in ordered:
+        add(x)
+    return sorted(picks, key=lambda x: x['published'], reverse=True)
+
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     existing_sources = data.get("sources", [])
@@ -340,9 +384,17 @@ def main():
     errors = []
     successful_feeds = 0
 
-    for feed in FEEDS:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    def read_feed(feed):
+        return [x for x in parse_feed(fetch_url(feed["url"]), feed) if x["published"] and x["url"].startswith("https://")]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        jobs = {pool.submit(read_feed, feed): feed for feed in FEEDS}
+    for job in as_completed(jobs):
+        feed = jobs[job]
         try:
-            entries = parse_feed(fetch_url(feed["url"]), feed)
+            entries = job.result()
+            if not entries:
+                raise ValueError("No dated HTTPS articles")
             collected.extend(entries)
             successful_feeds += 1
             print(f"[OK] {feed['name']}: {len(entries)} entries")
@@ -380,7 +432,9 @@ def main():
     for item in merged.values():
         item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
     previous = data.get("items", [])
-    data["items"] = sorted(merged.values(), key=lambda x: x.get("published", ""), reverse=True)[:MAX_ITEMS]
+    data["items"] = balanced(merged.values())
+    if not data["items"]:
+        raise RuntimeError("No valid dated articles")
     localize(data["items"], previous)
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
