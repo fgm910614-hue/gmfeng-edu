@@ -9,12 +9,12 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data.json"
 MAX_ITEMS = 50
-USER_AGENT = "GMFENG-EDU-Intelligence/1.1 (+https://edu.gmfeng.com)"
+USER_AGENT = "GMFENG-EDU-Intelligence/1.2 (+https://edu.gmfeng.com)"
 TIMEOUT = 25
 
 FEEDS = [
@@ -22,6 +22,8 @@ FEEDS = [
     {"name": "ICEF Monitor", "url": "https://monitor.icef.com/feed/", "region": "全球"},
     {"name": "Inside Higher Ed", "url": "https://www.insidehighered.com/rss.xml", "region": "美国"},
     {"name": "Department for Education", "url": "https://www.gov.uk/government/organisations/department-for-education.atom", "region": "英国"},
+    {"name": "HEPI", "url": "https://www.hepi.ac.uk/feed/", "region": "英国"},
+    {"name": "UK Visas and Immigration", "url": "https://www.gov.uk/government/organisations/uk-visas-and-immigration.atom", "region": "英国"},
 ]
 
 # These organisations publish international-school market intelligence and school-network news.
@@ -80,7 +82,9 @@ def item_link(element):
 
 def normalize_url(url):
     parts = urlsplit(url)
-    return urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), "", ""))
+    query = urlencode([(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                       if not k.lower().startswith("utm_") and k.lower() not in {"fbclid", "gclid"}])
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/") or "/", query, ""))
 
 def published_date(raw):
     if not raw:
@@ -119,15 +123,19 @@ def classify(title, summary, source=""):
     if any(term in text for term in school_terms):
         return "国际学校情报"
 
+    def has_term(term):
+        return bool(re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", text))
+
     rules = [
-        ("考试与测评", ["ielts", "toefl", "sat", "act", "esat", "tmua", "ucas", "assessment", "testing", "exam results"]),
+        ("全球升学申请", ["ucas", "common app", "student visa", "study permit", "admissions deadline", "university admissions", "university application", "college application"]),
+        ("考试与测评", ["ielts", "toefl", "sat", "act test", "act exam", "esat", "tmua", "ucat", "map growth", "entrance exam", "admissions test", "exam results"]),
         ("国际课程研究", ["international baccalaureate", " ib diploma", "a-level", "alevel", "igcse", "curriculum", "ap course"]),
         ("AI与未来教育", ["artificial intelligence", "generative ai", "edtech", "education technology", "人工智能", "生成式ai"]),
         ("全球升学申请", ["university admissions", "university application", "college application", "student visa", "admissions deadline", "undergraduate admissions"]),
         ("教育行业研究", ["international student", "student mobility", "higher education", "tuition", "visa", "university sector"]),
     ]
     for category, terms in rules:
-        if any(term in text for term in terms):
+        if any(has_term(term) for term in terms):
             return category
     return "全球教育快讯"
 
@@ -322,16 +330,25 @@ def main():
             errors.append(f"{page['name']} page: {type(exc).__name__}: {exc}")
             print(f"[WARN] {page['name']} page: {type(exc).__name__}: {exc}")
 
+    if not collected:
+        raise RuntimeError("No articles collected; existing data preserved. " + "; ".join(errors))
+
     seen = set()
     unique = []
     for item in sorted(collected, key=lambda x: x["published"], reverse=True):
-        key = item["url"]
+        key = normalize_url(item["url"])
         if key in seen:
             continue
         seen.add(key)
         unique.append(item)
 
-    data["items"] = unique[:MAX_ITEMS]
+    # Retain previously collected articles within the rolling display limit.
+    merged = {normalize_url(item["url"]): item for item in data.get("items", []) if item.get("url")}
+    for item in unique:
+        merged[normalize_url(item["url"])] = item
+    for item in merged.values():
+        item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
+    data["items"] = sorted(merged.values(), key=lambda x: x.get("published", ""), reverse=True)[:MAX_ITEMS]
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
         "feed_count": len(FEEDS),
@@ -340,6 +357,7 @@ def main():
         "successful_page_count": successful_pages,
         "collected_count": len(collected),
         "unique_count": len(unique),
+        "displayed_count": len(data["items"]),
         "target_per_day": "30-50; actual count is not padded",
         "errors": errors,
     }
