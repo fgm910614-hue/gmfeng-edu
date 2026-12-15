@@ -2,6 +2,94 @@
   "updated": "2026-12-14T11:59:25+00:00",
   "items": [
     {
+      "title": "恶意举报教师没有赢家",
+      "summary": "作业布置多了或少了、上课没接电话、教师年龄大了、孩子没评上优秀、饭卡充不进钱、没夸奖学生……据《半月谈》报道，近年来，家长和学生投诉、举报教师的现象呈增多之势，理由五花八门。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748860.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-15",
+      "title_zh": "恶意举报教师没有赢家",
+      "summary_zh": "从作业量到评优结果，家长和学生对教师的投诉增多。文章讨论如何看待和处理这些争议。"
+    },
+    {
+      "title": "JKBOSE 10th Result 2026 Roll-Number Wise (Out): How to download scorecards using roll number at jkbose.jk.gov.in",
+      "summary": "打开原文查看完整内容。",
+      "source": "印度快报教育",
+      "url": "https://indianexpress.com/article/education/jkbose-class-10th-result-2026-out-download-link-jkbose-jk-gov-in-pdf-direct-link-roll-number-wise-11006161",
+      "category": "考试与测评",
+      "region": "印度",
+      "published": "2026-12-15",
+      "title_zh": "印度查谟和克什米尔地区公布十年级考试成绩",
+      "summary_zh": "考生可使用准考证号在当地考试委员会网站查询并下载成绩单。"
+    },
+    {
+      "title": "Hà Nội miễn thi đề chung học kỳ I với hai nhóm học sinh",
+      "summary": "Học sinh lớp 5, 9, 12 theo chương trình quốc tế, tích hợp hoặc trong đội tuyển quốc gia không phải làm bài kiểm tra Toán, Văn (Tiếng Việt) chung vào ngày 18/12.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/ha-noi-mien-thi-de-chung-hoc-ky-i-voi-hai-nhom-hoc-sinh-5156305.html",
+      "category": "考试与测评",
+      "region": "越南",
+      "published": "2026-12-15",
+      "title_zh": "越南河内两类学生可免参加学期统一考试",
+      "summary_zh": "五、九、十二年级中，修读国际或融合课程的学生及国家队成员，可免参加12月18日的数学和语文统考。"
+    },
+    {
+      "title": "Punjab Stops Hiring Support Staff for Schools",
+      "summary": "Amid an acute financial crisis and severe shortage of funds in Punjab’s Education Department, sweepers, watchmen and peons will perform … Read More The post Punjab Stops Hiring Support Staff for Schools appeared first on ProPakistani .",
+      "source": "巴基斯坦教育资讯",
+      "url": "https://propakistani.pk/2026/12/15/punjab-stops-hiring-support-staff-for-schools",
+      "category": "全球教育快讯",
+      "region": "巴基斯坦",
+      "published": "2026-12-15",
+      "title_zh": "巴基斯坦旁遮普省暂停招聘学校后勤人员",
+      "summary_zh": "当地教育部门面临资金短缺，学校清洁、安保等岗位的招聘受到影响。"
+    },
+    {
+      "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
+      "summary": "Eleven women complete skills course taught in part of Bristol where few usually go on to higher education Mak Minall, a 36-year-old mother of two, admitted she was suffering from an attack of impostor syndrome as she waited for her graduation ceremony on Monday in one of the University of Bristol’s grandest buildings to begin. “I was a teenage mum and girls from our area just don’t get to do things like this,” Minall said. “People like us lead complicated lives with kids, bills, caring responsibilities – experiences that don’t appear on the normal university application. This sort of thing isn",
+      "source": "英国卫报教育",
+      "url": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+      "category": "全球升学申请",
+      "region": "英国",
+      "published": "2026-12-15",
+      "title_zh": "英国布里斯托尔一所大学迎来首批微证书毕业生",
+      "summary_zh": "在当地一个较少有人升入大学的社区，11名女性完成了大学开设的技能课程。"
+    },
+    {
+      "title": "NSW bans smart glasses in schools",
+      "summary": "Smart glasses will be prohibited in NSW public schools from 2027 as the government moves to address covert recording risks, adding to similar restrictions introduced in Western Australia and announced in Victoria.",
+      "source": "澳大利亚教育评论",
+      "url": "https://www.educationreview.com.au/2026/12/nsw-bans-smart-glasses-in-schools",
+      "category": "全球教育快讯",
+      "region": "澳大利亚",
+      "published": "2026-12-15",
+      "title_zh": "澳大利亚新南威尔士州公立学校将禁用智能眼镜",
+      "summary_zh": "为降低偷拍偷录风险，该州计划从2027年起在公立学校禁止使用智能眼镜。"
+    },
+    {
+      "title": "Tech problems stop NZQA from using new $7m database",
+      "summary": "When the agency turned on the new system in September, it found problems.",
+      "source": "新西兰广播电台教育",
+      "url": "https://www.rnz.co.nz/news/education/3213288/tech-problems-stop-nzqa-from-using-new-7m-database",
+      "category": "全球教育快讯",
+      "region": "新西兰",
+      "published": "2026-12-14",
+      "title_zh": "新西兰学历认证局新数据库因技术问题暂无法使用",
+      "summary_zh": "该机构在9月启动新系统时发现技术问题，耗资700万新西兰元的数据库未能按计划投入使用。"
+    },
+    {
+      "title": "Enem 2026: saiba como consultar local de reaplicação de provas",
+      "summary": "Os candidatos que têm direito à reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 já podem consultar o local onde farão as provas nesta terça (15) e quarta-feira (16). Para os inscritos que tiveram a solicitação de reaplicação aprovada pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), a informação está no Cartão de Confirmação de Inscrição da reaplicação. Notícias relacionadas: Enem 2026: resultado de pedidos de reaplicação já está disponível. Inep divulga gabarito oficial do Enem 2026; veja como consultar. O documento pode ser acessado na Página do Pa",
+      "source": "巴西国家通讯社教育",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana",
+      "category": "考试与测评",
+      "region": "巴西",
+      "published": "2026-12-14",
+      "title_zh": "巴西2026年全国高中考试补考考点开放查询",
+      "summary_zh": "符合补考资格的考生现可查询考试地点，原文介绍查询步骤。"
+    },
+    {
       "title": "Why more Brazilian schools are embracing international education",
       "summary": "With more than 117 schools in Brazil, Cambridge International Education is seeing first-hand how parents and schools are moving beyond bilingual education towards a fully international curriculum. The post Why more Brazilian schools are embracing international education appeared first on The PIE News .",
       "source": "The PIE News",
@@ -165,6 +253,28 @@
       "published": "2026-12-14",
       "title_zh": "英国发布学院与地方政府年度履责声明指南",
       "summary_zh": "指南说明2027/28年度如何提交履责声明，以及如何履行回应当地教育需求的职责。"
+    },
+    {
+      "title": "A second government of Canada report on campus antisemitism provides further evidence of urgency for action",
+      "summary": "Universities have clear role to play in challenging misinformation. The post A second government of Canada report on campus antisemitism provides further evidence of urgency for action appeared first on University Affairs .",
+      "source": "大学事务",
+      "url": "https://universityaffairs.ca/opinion/a-second-government-of-canada-report-on-campus-antisemitism-provides-further-evidence-of-urgency-for-action",
+      "category": "全球教育快讯",
+      "region": "加拿大",
+      "published": "2026-12-11",
+      "title_zh": "加拿大第二份校园反犹主义报告引发关注",
+      "summary_zh": "文章讨论大学如何应对不实信息，以及为什么校园需要尽快采取行动。"
+    },
+    {
+      "title": "Teaching Strategies for New Generations of University Students",
+      "summary": "Nancy Hernández García shares teaching strategies to address the educational challenges of new generations of university students, strengthen their communication and writing skills, promote autonomous learning, and contribute to their retention in university. The post Teaching Strategies for New Generations of University Students appeared first on Observatory - Institute for the Future of Education .",
+      "source": "拉美教育观察",
+      "url": "https://observatory.tec.mx/edu-news/teaching-strategies-for-new-generations-of-university-students",
+      "category": "全球教育快讯",
+      "region": "拉丁美洲",
+      "published": "2026-12-11",
+      "title_zh": "面对新一代大学生，课堂教学可以怎样调整？",
+      "summary_zh": "墨西哥蒙特雷科技大学教育观察平台介绍教师应对新一代大学生学习需求的教学策略。"
     },
     {
       "title": "Copycat admissions vs. strategy: what could possibly go wrong?",
@@ -398,158 +508,48 @@
       "summary_zh": "本次修订涉及小学第二关键阶段的国家课程测评成绩。"
     },
     {
-      "title": "Accredited official statistics: Apprenticeships: 2025 to 2026 academic year",
-      "summary": "Statistics on apprenticeships in England in the 2025 to 2026 academic year.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/statistics/apprenticeships-2025-to-2026-academic-year",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-10",
-      "title_zh": "英格兰公布2025/26学年学徒制统计数据",
-      "summary_zh": "数据覆盖该学年英格兰的学徒制项目。"
-    },
-    {
-      "title": "Accredited official statistics: Further education and skills: 2025 to 2026 academic year",
-      "summary": "Statistics on further education and skills in England in the 2025 to 2026 academic year.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/statistics/further-education-and-skills-2025-to-2026-academic-year",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-10",
-      "title_zh": "英格兰发布2025/26学年继续教育与技能培训统计",
-      "summary_zh": "报告汇总该学年继续教育及技能培训的相关数据。"
-    },
-    {
-      "title": "Policy paper: Evidence to the STRB: working conditions for 2027",
-      "summary": "The Education Secretary’s evidence to the School Teachers’ Review Body (STRB) to support consideration of changes to teachers’ and leaders’ working conditions.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/evidence-to-the-strb-working-conditions-for-2027",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英国教育大臣提交2027年教师工作条件评估材料",
-      "summary_zh": "学校教师评审机构将据此评估教师和学校管理人员工作条件的调整方案。"
-    },
-    {
-      "title": "Transparency data: Open academies, free schools, studio schools and UTCs",
-      "summary": "Information on all academies, free schools, studio schools and university technical colleges (UTCs) open in England, and those in the process of opening.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/open-academies-and-academy-projects-in-development",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英格兰公布已开办及筹建中的多类学校名单",
-      "summary_zh": "名单涵盖公立自治学校、自由学校、工作室学校和大学技术学院。"
-    },
-    {
-      "title": "Children in need census: guide to submitting data",
-      "summary": "How local authorities should collect data from social care services to complete the annual children in need census.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/guidance/children-in-need-census",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英国儿童服务需求年度普查：地方政府如何报送数据？",
-      "summary_zh": "指南说明如何从社会照护部门收集数据，完成年度普查。"
-    },
-    {
-      "title": "Guidance: Children in need census 2026 to 2027: COLLECT report specifications",
-      "summary": "Specifications for the COLLECT reports available for the 2026 to 2027 children in need census.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/children-in-need-census-2026-to-2027-collect-report-specifications",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英国公布2026/27年度儿童服务需求普查报表规范",
-      "summary_zh": "指南列明 COLLECT 系统中相关普查报表的技术要求。"
-    },
-    {
-      "title": "Guidance: RISE attendance and behaviour hubs programme: lead schools",
-      "summary": "Schools that are taking part in the RISE attendance and behaviour hubs by region.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/rise-attendance-and-behaviour-hubs-programme-lead-schools",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英国 RISE 出勤与行为改善项目公布牵头学校",
-      "summary_zh": "可按地区查询参与该项目的学校。"
-    },
-    {
-      "title": "Guidance: Dedicated schools grant (DSG): 2026 to 2027",
-      "summary": "Find out how much local authorities receive for DSG funding in the 2026 to 2027 financial year and how it is calculated.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/dedicated-schools-grant-dsg-2026-to-2027",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-09",
-      "title_zh": "英格兰2026/27财年学校专项拨款如何计算？",
-      "summary_zh": "可查询各地方政府获得的专项拨款金额及计算方法。"
-    },
-    {
-      "title": "The new dynamics of the global K–12 market",
-      "summary": "The following article is adapted from the 2027 edition of ICEF Insights magazine, which is freely available to download now. Far fewer students travel for K–12 studies than for higher education, but relative volume is not the best gauge of the importance of this segment. Young students whose families have saved, planned, and gone through… The post The new dynamics of the global K–12 market appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/the-new-dynamics-of-the-global-k-12-market",
+      "title": "Why I Gave Up My Dream of Becoming a Pilot To Become A Teacher With Peter Taylor",
+      "summary": "Reading Time: < 1 minute Leisa Grace Wilson sits down with Peter Taylor, principal of Raha International School Khalifa City Campus, to talk about the real moments that shape a leader, from growing up in […] The post Why I Gave Up My Dream of Becoming a Pilot To Become A Teacher With Peter Taylor appeared first on Teach Middle East Magazine .",
+      "source": "海湾教育杂志",
+      "url": "https://teachmiddleeastmag.com/why-i-gave-up-my-dream-of-becoming-a-pilot-to-become-a-teacher-with-peter-taylor",
       "category": "国际学校情报",
-      "region": "全球",
-      "published": "2026-12-04",
-      "title_zh": "全球中小学国际教育市场出现哪些新变化？",
-      "summary_zh": "文章改编自2027年版《ICEF Insights》，从中小学与高等教育的跨境就读规模差异切入，分析市场变化。"
+      "region": "中东",
+      "published": "2026-12-06",
+      "title_zh": "从飞行梦到国际学校校长：彼得·泰勒为何选择教育？",
+      "summary_zh": "中东教育杂志专访拉哈国际学校校长，回顾他放弃飞行员梦想、投身教学的经历。"
     },
     {
-      "title": "Spain’s popularity among international students keeps growing",
-      "summary": "Spanish universities’ international enrolments jumped again in 2024/25 to 282,530, split between degree (215,595) and exchange programmes (66,940). This represents growth of +9% over the year prior. Growth was particularly strong for degrees (+9.5%, versus +5% for exchanges). Overall, the Top 10 source markets for Spanish universities are Colombia, Italy, France, Ecuador, China, the US,… The post Spain’s popularity among international students keeps growing appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/spains-popularity-among-international-students-keeps-growing",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-04",
-      "title_zh": "西班牙留学热度继续上升，国际学生超过28万人",
-      "summary_zh": "2024/25学年，西班牙大学共招收约28.25万名国际学生，较上一学年增长9%，包括学位生和交换生。"
+      "title": "Call for EURASHE Board 2027-2029",
+      "summary": "EURASHE is looking for candidates to be elected to the Board for the 2027-2029 mandate. Read the full text of the call and apply by 26 February. La entrada Call for EURASHE Board 2027-2029 se publicó primero en EURASHE .",
+      "source": "欧洲高教研究",
+      "url": "https://www.eurashe.eu/news/call-board-2027",
+      "category": "全球教育快讯",
+      "region": "欧洲",
+      "published": "2026-12-02",
+      "title_zh": "欧洲高等教育机构协会征集新一届理事会候选人",
+      "summary_zh": "协会公开征集2027至2029年任期的理事会候选人，原文附参选说明。"
     },
     {
-      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
-      "summary": "As of 28 November 2026, international students already in Australia – with some exceptions including ELICOS and ASEAN students – must pay an additional AU$1,500 to submit a study visa (subclass 500) application onshore. Visas for partners, parents, and children are also subject to the new onshore fee, as are Temporary Graduate visas (subclass 485).… The post Australia: Most onshore study visa applicants now have to pay an additional AU$1,500 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-04",
-      "title_zh": "澳大利亚多数境内学生签证申请人需额外缴纳1500澳元",
-      "summary_zh": "据原报道，自2026年11月28日起，该费用适用于多数境内申请人，部分英语强化课程学生和东盟国家学生等可获豁免。"
+      "title": "269 bag first class as MOUAU graduates 10,986",
+      "summary": "No fewer than 269 students will graduate with First Class degrees as the Michael Okpara University of Agriculture, Umudike (MOUAU), Abia State, prepares to graduate a total of 10,986 students at its 13th Convocation Ceremony. The post 269 bag first class as MOUAU graduates 10,986 appeared first on Vanguard News .",
+      "source": "尼日利亚先锋报教育",
+      "url": "https://www.vanguardngr.com/2026/12/269-bag-first-class-as-mouau-graduates-10986",
+      "category": "全球教育快讯",
+      "region": "尼日利亚",
+      "published": "2026-12-02",
+      "title_zh": "尼日利亚迈克尔·奥克帕拉农业大学269名学生获一等学位",
+      "summary_zh": "该校本届毕业生共10986人，其中269人获得一等学位。"
     },
     {
-      "title": "The UK study visa data through September 2026 in four charts",
-      "summary": "We have been reporting all year on some important trends for student visas in the UK. In brief, visa application volumes are down, withdrawals have surged, and there has been a significant decline in the number of student visas issued in 2026. These are significant trends in that they reflect how students and institutions are… The post The UK study visa data through September 2026 in four charts appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts",
-      "category": "全球升学申请",
+      "title": "#YourStoryCounts: Why has Mozambique’s fast primary education expansion come to a halt?",
+      "summary": "This is the story of Mozambique, where one of Africa’s most ambitious expansions of primary education brought millions more children into school, but where progress appears to have slowed down in recent years. What can we learn from both the pace of its earlier progress and the difficulties it has faced in sustaining it? The […] The post #YourStoryCounts: Why has Mozambique’s fast primary education expansion come to a halt? appeared first on World Education Blog .",
+      "source": "联合国教科文组织全球教育监测报告",
+      "url": "https://world-education-blog.org/2026/12/02/yourstorycounts-why-has-mozambiques-fast-primary-education-expansion-come-to-a-halt",
+      "category": "全球教育快讯",
       "region": "全球",
-      "published": "2026-12-04",
-      "title_zh": "四张图看懂截至2026年9月的英国学生签证数据",
-      "summary_zh": "报道梳理了英国学生签证申请量下降、撤回申请数量激增等趋势。"
-    },
-    {
-      "title": "ISC Research Facilitates US–GCC Partnership for New American School in Riyadh - ISC Research",
-      "summary": "Fulton Science Academy and MindSpire Education partner with ISC Research to launch a new American curriculum school in Riyadh, opening September 2026.",
-      "source": "ISC Research",
-      "url": "https://iscresearch.com/news-fulton-mindspire-riyadh-partnership",
-      "category": "国际学校情报",
-      "region": "全球",
-      "published": "2026-08-05",
-      "title_zh": "利雅得新建美式课程学校，ISC Research 促成美方与海湾地区合作",
-      "summary_zh": "富尔顿科学学院与 MindSpire 教育集团合作筹办该校，原计划于2026年9月开学。"
-    },
-    {
-      "title": "Using School Surveys to Improve Change Management in International Schools - ISC Research",
-      "summary": "Improve change management in international schools with ISC Research and school surveys. Track progress, engage staff, and make better data driven decisions.",
-      "source": "ISC Research",
-      "url": "https://iscresearch.com/news-school-surveys-change-management",
-      "category": "国际学校情报",
-      "region": "全球",
-      "published": "2025-12-03",
-      "title_zh": "国际学校如何借助问卷调查改善变革管理？",
-      "summary_zh": "文章介绍如何通过校内调查追踪进展、鼓励教职工参与，并用数据辅助决策。"
+      "published": "2026-12-02",
+      "title_zh": "莫桑比克小学教育快速扩张为何陷入停滞？",
+      "summary_zh": "联合国教科文组织全球教育监测报告博客回顾莫桑比克扩大小学教育覆盖面的历程，分析增长停滞的原因。"
     }
   ],
   "sources": [
@@ -662,6 +662,90 @@
       "region": "全球",
       "url": "https://www.cobis.org.uk/our-network/blog",
       "description": "英国国际学校协会动态与会员学校案例"
+    },
+    {
+      "name": "中国新闻网教育",
+      "region": "中国内地",
+      "url": "https://www.chinanews.com.cn/",
+      "description": "中国教育政策与校园观察"
+    },
+    {
+      "name": "印度快报教育",
+      "region": "印度",
+      "url": "https://indianexpress.com/",
+      "description": "印度升学、入学考试与招生"
+    },
+    {
+      "name": "越南快讯教育",
+      "region": "越南",
+      "url": "https://vnexpress.net/",
+      "description": "越南学校教育与考试"
+    },
+    {
+      "name": "巴基斯坦教育资讯",
+      "region": "巴基斯坦",
+      "url": "https://propakistani.pk/",
+      "description": "巴基斯坦教育政策与校园动态"
+    },
+    {
+      "name": "海湾教育杂志",
+      "region": "中东",
+      "url": "https://teachmiddleeastmag.com/",
+      "description": "海湾地区国际学校与教师发展"
+    },
+    {
+      "name": "欧洲高教研究",
+      "region": "欧洲",
+      "url": "https://www.eurashe.eu/",
+      "description": "欧洲应用型高等教育与院校合作"
+    },
+    {
+      "name": "英国卫报教育",
+      "region": "英国",
+      "url": "https://www.theguardian.com/",
+      "description": "英国学校与高等教育"
+    },
+    {
+      "name": "大学事务",
+      "region": "加拿大",
+      "url": "https://universityaffairs.ca/",
+      "description": "加拿大高校政策与大学治理"
+    },
+    {
+      "name": "澳大利亚教育评论",
+      "region": "澳大利亚",
+      "url": "https://www.educationreview.com.au/",
+      "description": "澳大利亚中小学教育政策"
+    },
+    {
+      "name": "新西兰广播电台教育",
+      "region": "新西兰",
+      "url": "https://www.rnz.co.nz/",
+      "description": "新西兰教育新闻与考试"
+    },
+    {
+      "name": "尼日利亚先锋报教育",
+      "region": "尼日利亚",
+      "url": "https://www.vanguardngr.com/",
+      "description": "尼日利亚学校与大学动态"
+    },
+    {
+      "name": "巴西国家通讯社教育",
+      "region": "巴西",
+      "url": "https://agenciabrasil.ebc.com.br/",
+      "description": "巴西教育政策与全国考试"
+    },
+    {
+      "name": "拉美教育观察",
+      "region": "拉丁美洲",
+      "url": "https://observatory.tec.mx/",
+      "description": "墨西哥蒙特雷科技大学教育创新与教学研究"
+    },
+    {
+      "name": "联合国教科文组织全球教育监测报告",
+      "region": "全球",
+      "url": "https://world-education-blog.org/",
+      "description": "全球教育公平、政策与国别研究"
     }
   ],
   "collection": {
@@ -675,5 +759,6 @@
     "errors": [
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
-  }
+  },
+  "supplemented_at": "2026-12-15T07:23:58.144Z"
 }
