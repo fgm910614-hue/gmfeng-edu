@@ -302,6 +302,37 @@ def collect_html_page(page):
             print(f"[WARN] {page['name']} article {article_url}: {type(exc).__name__}: {exc}")
     return results
 
+def translate_zh(text):
+    if not text or re.search(r'[\u4e00-\u9fff]', text):
+        return text
+    query = urlencode(dict(client='gtx', sl='en', tl='zh-CN', dt='t', q=text[:1200]))
+    with urllib.request.urlopen('https://translate.googleapis.com/translate_a/single?' + query, timeout=6) as response:
+        result = ''.join(seg[0] for seg in json.load(response)[0] if seg and seg[0]).strip()
+    if not re.search(r'[\u4e00-\u9fff]', result):
+        raise ValueError('No Chinese translation')
+    return result
+
+
+def localize(items, old):
+    from concurrent.futures import ThreadPoolExecutor
+    cache = {(x['url'], x['title'], x.get('summary')): x for x in old}
+    def convert(item):
+        prev = cache.get((item['url'], item['title'], item.get('summary')), {})
+        summary = re.sub(r' The post .* appeared first on The PIE News\s*\.$', '', item.get('summary') or '')
+        if summary.startswith(item['title']) and 'Byline(s)' in summary:
+            summary = re.sub(r'^.*?\d+:\d+ [AP]M\s*', '', summary[len(item['title']):]).split('Byline(s)')[0].strip()
+        for key, raw in [('title_zh', item['title']), ('summary_zh', summary)]:
+            if key in prev:
+                item[key] = prev[key]
+                continue
+            try:
+                item[key] = translate_zh(raw)
+            except Exception as exc:
+                print('[WARN] translation unavailable:', key, type(exc).__name__)
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        list(pool.map(convert, items))
+
+
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     existing_sources = data.get("sources", [])
@@ -348,7 +379,9 @@ def main():
         merged[normalize_url(item["url"])] = item
     for item in merged.values():
         item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
+    previous = data.get("items", [])
     data["items"] = sorted(merged.values(), key=lambda x: x.get("published", ""), reverse=True)[:MAX_ITEMS]
+    localize(data["items"], previous)
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
         "feed_count": len(FEEDS),
