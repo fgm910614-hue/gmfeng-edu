@@ -3,7 +3,10 @@ name: Update education intelligence
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 08:00 Beijing time
+    - cron: "23 */4 * * *" # Beijing 00:23, 04:23, 08:23, 12:23, 16:23, 20:23
+  push:
+    branches: [main]
+    paths: ["scripts/update_edu.py", ".github/workflows/update.yml"]
   workflow_dispatch:
 
 permissions:
@@ -16,7 +19,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository

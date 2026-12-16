@@ -4,7 +4,9 @@ import json
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+
+BEIJING = timezone(timedelta(hours=8))
 from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
@@ -117,7 +119,7 @@ def published_date(raw):
                 return ""
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
-    return dt.astimezone(timezone.utc).date().isoformat()
+    return dt.astimezone(BEIJING).date().isoformat()
 
 def classify(title, summary, source=""):
     text = (title + " " + summary).lower()
@@ -354,7 +356,7 @@ def localize(items, old):
 def balanced(items):
     from datetime import timedelta
     from collections import defaultdict
-    today = datetime.now(timezone.utc).date()
+    today = datetime.now(BEIJING).date()
     cutoff = (today - timedelta(days=14)).isoformat()
     ordered = sorted((x for x in items if x.get('published') and x['published'] <= today.isoformat()),
                      key=lambda x: x['published'], reverse=True)
@@ -369,6 +371,11 @@ def balanced(items):
         if key and key not in used and len(picks) < MAX_ITEMS:
             picks.append(x)
             used.add(key)
+    # Give same-day reports priority, rotating publishers before backfilling.
+    for i in range(6):
+        for group in by_source.values():
+            if len(group) > i and group[i]['published'] == today.isoformat():
+                add(group[i])
     for i in range(6):
         for group in by_source.values():
             if len(group) > i:
@@ -384,12 +391,12 @@ def main():
     errors = []
     successful_feeds = 0
 
-    from concurrent.futures import ThreadPoolExecutor, as_completed
+    from concurrent.futures import ThreadPoolExecutor
     def read_feed(feed):
         return [x for x in parse_feed(fetch_url(feed["url"]), feed) if x["published"] and x["url"].startswith("https://")]
     with ThreadPoolExecutor(max_workers=6) as pool:
         jobs = {pool.submit(read_feed, feed): feed for feed in FEEDS}
-    for job in as_completed(jobs):
+    for job in jobs:
         feed = jobs[job]
         try:
             entries = job.result()
@@ -436,6 +443,7 @@ def main():
     if not data["items"]:
         raise RuntimeError("No valid dated articles")
     localize(data["items"], previous)
+    data.pop("supplemented_at", None)
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
         "feed_count": len(FEEDS),
