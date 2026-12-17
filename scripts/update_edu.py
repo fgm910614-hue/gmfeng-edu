@@ -20,6 +20,32 @@ USER_AGENT = "GMFENG-EDU-Intelligence/1.2 (+https://edu.gmfeng.com)"
 TIMEOUT = 10
 
 FEEDS = [
+    {"name": "英格兰考试监管局 Ofqual", "region": "英国", "url": "https://www.gov.uk/government/organisations/ofqual.atom"},
+    {"name": "英格兰教育标准局 Ofsted", "region": "英国", "url": "https://www.gov.uk/government/organisations/ofsted.atom"},
+    {"name": "英国教育部教育博客", "region": "英国", "url": "https://educationhub.blog.gov.uk/feed/"},
+    {"name": "Ofqual 考试政策解读", "region": "英国", "url": "https://ofqual.blog.gov.uk/feed/"},
+    {"name": "剑桥国际教育博客", "region": "全球", "url": "https://blog.cambridgeinternational.org/feed/"},
+    {"name": "麻省理工本科招生博客", "region": "美国", "url": "https://mitadmissions.org/feed/"},
+    {"name": "MIT 教育教学", "region": "美国", "url": "https://news.mit.edu/rss/topic/education"},
+    {"name": "剑桥大学", "region": "英国", "url": "https://www.cam.ac.uk/news/feed"},
+    {"name": "UBC 大学新闻", "region": "加拿大", "url": "https://news.ubc.ca/feed/"},
+    {"name": "OECD 教育与技能", "region": "全球", "url": "https://oecdedutoday.com/feed/"},
+    {"name": "英国高教观察 Wonkhe", "region": "英国", "url": "https://wonkhe.com/feed/"},
+    {"name": "赫金格教育报道", "region": "美国", "url": "https://hechingerreport.org/feed/"},
+    {"name": "美国教育媒体 The 74", "region": "美国", "url": "https://www.the74million.org/feed/"},
+    {"name": "美国教育新闻 Chalkbeat", "region": "美国", "url": "https://www.chalkbeat.org/arc/outboundfeeds/rss/"},
+    {"name": "Education Next", "region": "美国", "url": "https://www.educationnext.org/feed/"},
+    {"name": "Higher Ed Dive", "region": "美国", "url": "https://www.highereddive.com/feeds/news/"},
+    {"name": "K-12 Dive", "region": "美国", "url": "https://www.k12dive.com/feeds/news/"},
+    {"name": "EdSurge", "region": "美国", "url": "https://www.edsurge.com/articles_rss"},
+    {"name": "香港政府新闻网·教育与就业", "region": "中国香港", "url": "https://www.news.gov.hk/tc/categories/school_work/html/articlelist.rss.xml"},
+    {"name": "美国大学招生咨询协会 NACAC", "region": "美国", "url": "https://www.nacacnet.org/feed/"},
+    {"name": "佐治亚理工招生办", "region": "美国", "url": "https://sites.gatech.edu/admission-blog/feed/"},
+    {"name": "佐治亚大学招生办", "region": "美国", "url": "https://www.admissions.uga.edu/feed/"},
+    {"name": "南加州大学招生办", "region": "美国", "url": "https://www.admissionblog.usc.edu/feed/"},
+    {"name": "加州大学伯克利分校", "region": "美国", "url": "https://news.berkeley.edu/feed/"},
+    {"name": "香港教育局", "region": "中国香港", "url": "https://www.edb.gov.hk/sc/whats_new_rss.xml"},
+
     {"name":"中国新闻网教育","region":"中国内地","url":"https://www.chinanews.com.cn/rss/edu.xml"},
     {"name":"印度快报教育","region":"印度","url":"https://indianexpress.com/section/education/feed/"},
     {"name":"越南快讯教育","region":"越南","url":"https://vnexpress.net/rss/giao-duc.rss"},
@@ -106,6 +132,11 @@ def published_date(raw):
     if not raw:
         return ""
     raw = raw.strip()
+    if re.fullmatch(r"\d{4}年\d{1,2}月\d{1,2}日", raw):
+        try:
+            return datetime.strptime(raw, "%Y年%m月%d日").date().isoformat()
+        except ValueError:
+            return ""
     try:
         dt = parsedate_to_datetime(raw)
     except Exception:
@@ -121,9 +152,23 @@ def published_date(raw):
         dt = dt.replace(tzinfo=timezone.utc)
     return dt.astimezone(BEIJING).date().isoformat()
 
+def relevant(x):
+    name, title = x['source'], x['title']
+    if name == 'UK Visas and Immigration':
+        return bool(re.search(r'student|graduate visa|study visa|education sponsor|child student',title,re.I))
+    if name in ('UBC 大学新闻','剑桥大学','加州大学伯克利分校'):
+        return bool(re.search(r'\b(students?|admissions?|tuition|applicants?|scholarships?|undergraduate|curriculum|teaching|higher education|financial aid)\b', title,re.I))
+    if name=='香港政府新闻网·教育与就业':
+        return bool(re.search('學|教育|課程|院校|考試|文憑|升讀|教師',title))
+    return not re.search('board meetings|transparency data:|corporate report:|meet (our|the team)|^meet [A-Z]|procurement|spending over|staff structure',title,re.I)
+
 def classify(title, summary, source=""):
     text = (title + " " + summary).lower()
     source_lower = source.lower()
+    if '招生办' in source or '本科招生' in source or re.search('招生|收生|入學|入学|申請入讀|admissions deadline|early action|university applications?',title,re.I):
+        return "全球升学申请"
+    if 'Ofqual' in source or re.search('文憑試|考試|評核',title):
+        return "考试与测评"
 
     if source_lower in {"isc research", "cobis"}:
         return "国际学校情报"
@@ -358,7 +403,7 @@ def balanced(items):
     from collections import defaultdict
     today = datetime.now(BEIJING).date()
     cutoff = (today - timedelta(days=14)).isoformat()
-    ordered = sorted((x for x in items if x.get('published') and x['published'] <= today.isoformat()),
+    ordered = sorted((x for x in items if relevant(x) and x.get('published') and x['published'] <= today.isoformat()),
                      key=lambda x: x['published'], reverse=True)
     by_source = defaultdict(list)
     for x in ordered:
@@ -371,6 +416,11 @@ def balanced(items):
         if key and key not in used and len(picks) < MAX_ITEMS:
             picks.append(x)
             used.add(key)
+    # Reserve space for recent primary sources before high-volume feeds.
+    for group in by_source.values():
+        article = group[0]
+        if article['source_type'] in ('官方发布','院校发布','考试与研究机构') and article['published'] >= (today - timedelta(days=7)).isoformat():
+            add(article)
     # Give same-day reports priority, rotating publishers before backfilling.
     for i in range(6):
         for group in by_source.values():
@@ -382,7 +432,7 @@ def balanced(items):
                 add(group[i])
     for x in ordered:
         add(x)
-    return sorted(picks, key=lambda x: x['published'], reverse=True)
+    return sorted(picks, key=lambda x: (x['published'], x['source_type'] in ('官方发布','院校发布','考试与研究机构')), reverse=True)
 
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -437,6 +487,16 @@ def main():
     for item in unique:
         merged[normalize_url(item["url"])] = item
     for item in merged.values():
+        name=item['source']
+        if name in ('Department for Education','UK Visas and Immigration','香港教育局','香港政府新闻网·教育与就业','英国教育部教育博客','英格兰考试监管局 Ofqual','英格兰教育标准局 Ofsted','Ofqual 考试政策解读'):
+            kind='官方发布'
+        elif '招生办' in name or name in ('剑桥大学','加州大学伯克利分校','UBC 大学新闻','MIT 教育教学','麻省理工本科招生博客'):
+            kind='院校发布'
+        elif name in ('OECD 教育与技能','剑桥国际教育博客','美国大学招生咨询协会 NACAC','联合国教科文组织全球教育监测报告','HEPI','COBIS','ISC Research','欧洲高教研究'):
+            kind='考试与研究机构'
+        else:
+            kind='媒体与行业'
+        item['source_type']=kind
         item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
     previous = data.get("items", [])
     data["items"] = balanced(merged.values())
