@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:40:46+00:00",
+  "updated": "2026-12-18T07:55:10+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -8,6 +8,7 @@
       "title": "2027年全国硕士研究生招生考试各项工作准备就绪",
       "summary": "",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "官方发布",
       "category": "全球升学申请",
       "title_zh": "2027年全国硕士研究生招生考试各项工作准备就绪",
@@ -21,9 +22,21 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "官方统计：国家成就率表",
       "summary_zh": "国家学徒和继续教育成绩表。"
+    },
+    {
+      "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
+      "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
+      "source": "加州理工学院 Caltech",
+      "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
+      "category": "教育行业研究",
+      "region": "美国",
+      "published": "2026-12-18",
+      "featured_uni": true,
+      "source_type": "院校发布"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -33,6 +46,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "指导：许可赞助商名册：学生",
       "summary_zh": "获得许可在学生和儿童学生途径下资助移民学生的机构名单。"
@@ -45,6 +59,7 @@
       "category": "考试与测评",
       "region": "英国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "政策文件：Ofqual 预防资格欺诈行动计划",
       "summary_zh": "Ofqual 制定了强化措施来发现和解决资格欺诈问题，旨在阻止人们在没有完成证明其技能和知识的情况下获得证书。"
@@ -57,21 +72,10 @@
       "category": "全球教育快讯",
       "region": "澳大利亚",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "八国集团声明：皇家反犹太主义和社会凝聚力委员会最终报告",
       "summary_zh": "八国集团 (Go8) 明确致力于打击反犹太主义和一切形式的种族主义，并确保我们的大学为所有学生和教职员工提供安全和包容的场所。皇家委员会审查了对澳大利亚具有深远意义的问题，包括大学对抗反犹太主义和保护社区安全和福祉的责任。"
-    },
-    {
-      "title": "Every Skill is Now an AI Skill",
-      "summary": "For many years, higher education has treated artificial intelligence as a specialised technical skill, often confined to dedicated AI units or discussed as an emerging technology topic. However, today’s reality is different. AI is no longer the responsibility of a single discipline, nor can universities afford to leave AI capability development to standalone subjects while […] The post Every Skill is Now an AI Skill appeared first on EduResearch Matters .",
-      "source": "澳大利亚教育研究协会",
-      "url": "https://blog.aare.edu.au/2026/12/18/every-skill-is-now-an-ai-skill",
-      "category": "AI与未来教育",
-      "region": "澳大利亚",
-      "published": "2026-12-18",
-      "source_type": "考试与研究机构",
-      "title_zh": "现在每项技能都是人工智能技能",
-      "summary_zh": "多年来，高等教育一直将人工智能视为一种专门的技术技能，通常仅限于专门的人工智能单位或作为新兴技术主题进行讨论。然而，今天的现实有所不同。人工智能不再是单一学科的责任，大学也不能将人工智能能力的开发留给独立的学科，而[…]帖子“现在每个技能都是人工智能技能”首先出现在 EduResearch Matters 上。"
     },
     {
       "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
@@ -81,6 +85,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "夺回童年：年轻人是英国政府计划的核心",
       "summary_zh": "英国首相启动了他的英国十年计划，从根本上改变了对年轻人的支持。"
@@ -93,6 +98,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "政策文件：上议院生命计算委员会：政府的回应",
       "summary_zh": "政府对上议院生命计算委员会的“让它变得重要”报告中建议的回应。"
@@ -105,6 +111,7 @@
       "category": "考试与测评",
       "region": "英国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "法定指导：关键阶段2教师评估指导",
       "summary_zh": "为参与管理和调节法定关键阶段 2 (KS2) 教师评估的学校和地方当局提供指南。"
@@ -117,9 +124,23 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "官方统计：年初学生退学通知：2018/19 学年至 2026/27 学年",
       "summary_zh": "18/19 至 26/27 年度 HEP 出于学生资助目的向 SLC 提供的学生退学通知数量的年度统计数据"
+    },
+    {
+      "title": "Every Skill is Now an AI Skill",
+      "summary": "For many years, higher education has treated artificial intelligence as a specialised technical skill, often confined to dedicated AI units or discussed as an emerging technology topic. However, today’s reality is different. AI is no longer the responsibility of a single discipline, nor can universities afford to leave AI capability development to standalone subjects while […] The post Every Skill is Now an AI Skill appeared first on EduResearch Matters .",
+      "source": "澳大利亚教育研究协会",
+      "url": "https://blog.aare.edu.au/2026/12/18/every-skill-is-now-an-ai-skill",
+      "category": "AI与未来教育",
+      "region": "澳大利亚",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "现在每项技能都是人工智能技能",
+      "summary_zh": "多年来，高等教育一直将人工智能视为一种专门的技术技能，通常仅限于专门的人工智能单位或作为新兴技术主题进行讨论。然而，今天的现实有所不同。人工智能不再是单一学科的责任，大学也不能将人工智能能力的开发留给独立的学科，而[…]帖子“现在每个技能都是人工智能技能”首先出现在 EduResearch Matters 上。"
     },
     {
       "title": "What are we actually trying to sustain? Student recruitment, regional capacity and the talent-knowledge cycle",
@@ -129,6 +150,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "我们实际上想要维持什么？学生招生、区域能力和人才知识循环",
       "summary_zh": "本博客由埃塞克斯大学法滕·戈恩教授和西尔克·保尔曼教授撰写。教育部长露西·鲍威尔告诉议员们，副校长应该对大学的失业承担一定的责任。我们同意。大学领导和管理机构应该对他们批准的招聘预测和支出负责[…] 这篇文章我们实际上想维持什么？学生招生、区域能力和人才知识循环首先出现在HEPI上。"
@@ -141,6 +163,7 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "院校发布",
       "title_zh": "为大学做准备：保持开放的心态",
       "summary_zh": "在大学搜索过程中，很容易对一所学校抱有狭隘的眼光。"
@@ -153,6 +176,7 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "院校发布",
       "title_zh": "回顾这一年——无需决议",
       "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
@@ -165,6 +189,7 @@
       "category": "全球教育快讯",
       "region": "全球",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "2026 年：让学习者为不断变化的世界做好准备的一年",
       "summary_zh": "打开原文查看完整内容。"
@@ -177,6 +202,7 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "院校发布",
       "title_zh": "这学期我去看了表演艺术表演！",
       "summary_zh": "我将不再发表关于我自己这个学期的歌舞冒险经历的帖子，而是向你们展示过去两周我去过的所有演出的所有节目（以“去过”的宽松定义），以及对它们的一些想法。与明星共舞 […]"
@@ -189,6 +215,7 @@
       "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": true,
       "source_type": "院校发布",
       "title_zh": "MBA 学生 Deanna Gutierrez 生活中的一天",
       "summary_zh": "她担任八年级历史老师的经历激励她攻读 MBA，这样她就可以努力扩大接受教育和医疗保健的机会。"
@@ -201,21 +228,21 @@
       "category": "全球教育快讯",
       "region": "新加坡",
       "published": "2026-12-17",
+      "featured_uni": true,
       "source_type": "院校发布",
       "title_zh": "史密斯姐妹情谊：新加坡国立大学学生在历史悠久的美国女子学院找到社区",
       "summary_zh": "在美国史密斯学院的学生交换计划 (SEP) 期间，新加坡国立大学学院和理学院的本科生 Glenys Gracelynn Darmawan 成为了一个热情好客、充满力量的社区的一部分，这个社区塑造了她的学术和个人旅程，发现了学习和与世界各地的人们联系的新方法。"
     },
     {
-      "title": "Nick Peacey (1942–2026): an appreciation from family and colleagues",
-      "summary": "17 December 2026 By Sarah, Caroline & Lindy Peacey, Gill Brackenbury, Nicola Grove, Jane Hurry, with contributions from John Bayley, Tony Charman, Rob Hale, Brahm Norwich and Nigel Wright Nick Peacey was a truly extraordinary man who quietly changed the worlds he touched. One lifelong commitment for him was improving life chances for vulnerable children and […]",
-      "source": "伦敦大学学院教育与社会研究所",
-      "url": "https://blogs.ucl.ac.uk/ioe/2026/12/17/nick-peacey-1942-2026-an-appreciation-from-family-and-colleagues",
+      "title": "How a century of educational gains may have helped reduce dementia in America",
+      "summary": "A UCLA-led study estimates prevalence of the disease could have been lowered by up to a quarter for earlier generations.",
+      "source": "加州大学洛杉矶分校 UCLA",
+      "url": "https://newsroom.ucla.edu/stories/how-a-century-of-educational-gains-may-have-helped-reduce-dementia-in-america",
       "category": "全球教育快讯",
-      "region": "英国",
+      "region": "美国",
       "published": "2026-12-17",
-      "source_type": "院校发布",
-      "title_zh": "尼克·皮西（1942-2026）：来自家人和同事的赞赏",
-      "summary_zh": "2026 年 12 月 17 日 作者：Sarah、Caroline & Lindy Peacey、Gill Brackenbury、Nicola Grove、Jane Hurry，John Bayley、Tony Charman、Rob Hale、Brahm Norwich 和 Nigel Wright 撰稿 Nick Peacey 是一位真正非凡的人，他悄悄地改变了他所触及的世界。他一生的一项承诺是改善弱势儿童的生活机会和[...]"
+      "featured_uni": true,
+      "source_type": "院校发布"
     },
     {
       "title": "第二個港澳愛國主義教育基地設立",
@@ -225,6 +252,7 @@
       "category": "全球教育快讯",
       "region": "中国香港",
       "published": "2026-12-16",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "第二個港澳愛國主義教育基地設立",
       "summary_zh": "政務司司長陳國基今早在陝西省的延安革命紀念館，出席設立第二個港澳青少年愛國主義教育基地儀式。他在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持。 &nbsp; 他致辭時又提到，今年是紅軍長征勝利90周年，長征精神啟迪了大家，只要方向明確、意志堅定、不屈不撓、腳踏實地，依靠人民群眾，就能解決各種問題，戰勝一切挑戰。他說，長征精神放在今天的香港社會，也具有深刻的現實意義。 &nbsp; 陳國基指，香港正處於由治及興的關鍵節點。特區政府出台了香港首個五年規劃，未來五年香港會主動、全面對接國家十五五規劃，把握國家發展機遇，融入和服務國家發展大局。同時，特區政府也會進一步深化愛國主義教育、國民教育、國家安全教育，以及價值觀教育，培育德才兼備、愛國愛港、具文化自信、正確價值觀，以及世界視野的下一代。 &nbsp; 出席儀式的嘉賓包括中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任章冬梅；陝西省委常委、延安市委書記王海鵬等。政制及內地事務局局長謝小華和教育局局長蔡若蓮也有出席儀式。 &nbsp; 儀式後，陳國基和參與儀式的香港學生一同參觀延安革命紀念館內展品並互動交流。這批來自四所中學的學生，於本月15日至18日參加由教育局安排的西安、延安歷史文化探索交流團。 &nbsp; 陳國基寄語學生，在參觀延安革命紀念館、楊家嶺革命舊址等地時，親身感受當年中共中央如何在簡樸和艱苦"
@@ -236,6 +264,7 @@
       "title": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
       "summary": "",
       "published": "2026-12-16",
+      "featured_uni": false,
       "source_type": "官方发布",
       "category": "考试与测评",
       "title_zh": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
@@ -249,6 +278,7 @@
       "category": "全球教育快讯",
       "region": "全球",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
@@ -261,6 +291,7 @@
       "category": "教育行业研究",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "该行业在十年计划中需要考虑很多内容",
       "summary_zh": "高等教育能否从地方当局获得更多资金，并在地方发展计划中发挥重要作用？我们需要一个支持人工智能的技能课程搜索平台吗？大厅里是否有适合所有年轻人的地方？ DK在十年计划中发现了各种各样的东西。"
@@ -273,6 +304,7 @@
       "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "意见：我们等了太久才找到遇险的孩子",
       "summary_zh": "美国的每所学校都针对学生带枪到学校的那一天制定了计划：封锁演习、武装学校资源官员和行为威胁评估小组。很少有人为更常见的一天做好计划，当学生在其他人看到他们的痛苦之前悄然崩溃时。更少[…]"
@@ -285,6 +317,7 @@
       "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "印第安纳州学校新 A-F 成绩的 3 个要点",
       "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。托马斯·威尔伯恩 (Thomas Wilburn) 的数据分析 根据印第安纳州新的学校评分标准，文顿小学获得 A 的风险非常大。作为印第安纳州唯一一所为期 4 天的公立学校，该学校需要获得最高分才能向州政府申请保持其 2024 年建立的模式。但拉斐特的学校在印第安纳州旧的评分系统下一直获得 Cs"
@@ -297,6 +330,7 @@
       "category": "全球教育快讯",
       "region": "越南",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "哈佛最“臭名昭著”的数学课的吸引力",
       "summary_zh": "曾经让比尔·盖茨幻灭的哈佛大学“世界上最难”的数学课，突然间比以往任何时候都有更多的人在人工智能浪潮到来之前思考未来。"
@@ -309,6 +343,7 @@
       "category": "全球教育快讯",
       "region": "新西兰",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "多达 900 所学校受到抄袭检测服务黑客攻击的影响",
       "summary_zh": "科技公司 Turnitin 表示，受影响的学校将在本周初收到警报。"
@@ -321,6 +356,7 @@
       "category": "全球教育快讯",
       "region": "全球",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "韩国可能禁止韩语水平有限的学生打工",
       "summary_zh": "拟议的规则也适用于英语授课学位的国际学生，而韩语水平有限的毕业生可能有最多两年的时间找到工作，而不是三年。"
@@ -333,6 +369,7 @@
       "category": "AI与未来教育",
       "region": "全球",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "回顾一年：2026 年我们学到了什么",
       "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能颠覆了国际学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（营销和招生团队看不见的人……后一年回顾：我们在 2026 年了解到的情况首先出现在 ICEF Monitor - 国际学生招生的市场情报上。"
@@ -345,6 +382,7 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "Common App 上的第一年申请在本招生周期中增加了 5%",
       "summary_zh": "早期数据显示，尽管有所增加，但使用该在线门户的未来一年级学生数量仍与去年持平。"
@@ -357,6 +395,7 @@
       "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "择校临时规定不合法，诉讼指控",
       "summary_zh": "NSBA 和针对美国财政部的诉讼中的其他原告表示，公立学校在新的联邦计划中处于不利地位。"
@@ -369,6 +408,7 @@
       "category": "考试与测评",
       "region": "中国内地",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "2027研考准备就绪！教育部提醒广大考生诚信考试",
       "summary_zh": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。"
@@ -383,7 +423,8 @@
       "published": "2026-12-18",
       "source_type": "媒体与行业",
       "title_zh": "Telegram 上出售假 UGC-NET 论文，警方提出轻微问题",
-      "summary_zh": "打开原文查看完整内容。"
+      "summary_zh": "打开原文查看完整内容。",
+      "featured_uni": false
     },
     {
       "title": "Punjab University Announces Winter Vacations",
@@ -393,6 +434,7 @@
       "category": "全球教育快讯",
       "region": "巴基斯坦",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "旁遮普大学宣布寒假",
       "summary_zh": "旁遮普大学已宣布其教学部门、研究所、中心、组成学院和学校的寒假... 阅读更多 旁遮普大学宣布寒假的帖子首先出现在 ProPakistani 上。"
@@ -405,6 +447,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "法庭称，阿德莱德大学正在调查数百份与乔安娜·豪有关的文件",
       "summary_zh": "反堕胎活动家的律师将大学发送的七封信称为“形式的骚扰”，因为她继续在联邦法院对雇主采取行动 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客 阿德莱德大学正在调查与反堕胎活动家乔安娜·豪有关的 300 多份文件，该大学向她发送的七封不当行为信被她的律师称为“形式的骚扰”。豪于十月在联邦法院对她的雇主提起法律诉讼，指控该大学多次违反《公平工作法》并威胁她的工作"
@@ -417,6 +460,7 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "毕业生太多，或者毕业生就业机会太少",
       "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
@@ -429,57 +473,10 @@
       "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
+      "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "学前班停课人数增加了 45%，其中 10 个州推动了大部分激增",
       "summary_zh": "根据最近对新发布的联邦数据的分析，学前班中的排斥性纪律正在增加，该数据显示，2021-22 学年和 2023-24 学年之间，停学数量增加了 45%。专家警告说，虽然人数在增加，但最小的学习者被学校开除的例子仍然很少，只有 0.3% […]"
-    },
-    {
-      "title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
-      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. New York City high schools have started rolling out the first of two required 45-minute sessions on artificial intelligence literacy, covering the technology’s basics alongside bias and misinformation. It may not be enough, suggests a report published this week from New York University’s Research Alliance for New York City Schools . The study examined the Education Department’s Exploring Equity i",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training",
-      "category": "AI与未来教育",
-      "region": "美国",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "随着学生依靠生成工具完成家庭作业，纽约市的学校推出了人工智能素养课程。够了吗？",
-      "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。纽约市的高中已经开始推出两场时长 45 分钟的人工智能素养课程中的第一场，涵盖该技术的基础知识以及偏见和错误信息。纽约大学纽约市学校研究联盟本周发布的一份报告表明，这可能还不够。该研究考察了教育部的探索公平性"
-    },
-    {
-      "title": "Lương sinh viên mới ra trường phổ biến 8-12 triệu đồng",
-      "summary": "Các vị trí việc làm ở nhóm ngành xây dựng mang lại tiền lương cao nhất cho sinh viên mới ra trường - phổ biến 12-20 triệu đồng/tháng, trong khi các ngành IT, Kế toán, Marketing, Nhân sự quanh mức 8-14 triệu.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/bang-luong-khoi-diem-sinh-vien-moi-ra-truong-o-13-nganh-nghe-cap-nhat-nhat-5157086.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "应届毕业生的平均工资为8-1200万越南盾",
-      "summary_zh": "建筑行业的工作职位为应届毕业生带来最高的薪水——通常为每月 12-2000 万越南盾，而 IT、会计、营销和人力资源行业则约为 8-1400 万越南盾。"
-    },
-    {
-      "title": "The school holiday programme red flags to look for",
-      "summary": "Not sure about the care your kids will be getting from the last-minute programme you booked them into? There are ways to ensure they'll be in safe hands.",
-      "source": "新西兰广播电台教育",
-      "url": "https://www.rnz.co.nz/life/relationships/family/school-holiday-programmes-the-red-flags-parents-should-look-for",
-      "category": "全球教育快讯",
-      "region": "新西兰",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "学校假期计划需要注意的危险信号",
-      "summary_zh": "不确定您的孩子将从您在最后一刻预订的计划中获得哪些护理？有一些方法可以确保他们的安全。"
-    },
-    {
-      "title": "ICEF Podcast: The outlook for international student recruitment in 2027",
-      "summary": "2026 was a year of significant change across global student markets, and recruiters are now looking ahead in anticipation of how international student mobility will continue to develop in the New Year. This special podcast episode aims to do just that as our co-hosts – ICEF’s Craig Riggs and Martijn van de Veen – are joined by… The post ICEF Podcast: The outlook for international student recruitment in 2027 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/icef-podcast-the-outlook-for-international-student-recruitment-in-2027",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "ICEF 播客：2027 年国际学生招生展望",
-      "summary_zh": "2026 年是全球学生市场发生重大变化的一年，招聘人员现在正在展望国际学生流动性在新的一年将如何继续发展。这一特别播客节目旨在实现这一目标，我们的共同主持人——ICEF 的 Craig Riggs 和 Martijn van de Veen——也加入了…… ICEF 后播客：2027 年国际学生招生前景首先出现在 ICEF Monitor - 国际学生招生市场情报上。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -489,9 +486,33 @@
       "category": "全球教育快讯",
       "region": "英国",
       "published": "2026-12-17",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "制定新的区域 SEND 检查框架",
       "summary_zh": "自 Ofsted 和护理质量委员会 (CQC) 开始检查当地合作伙伴对有特殊教育需求和/或残疾的儿童和青少年 (SEND) 的支持情况以来，已有 10 年了。十年过去了，我们开始致力于开发……"
+    },
+    {
+      "title": "2026 Physics Doctoral Thesis Award & Distinction",
+      "summary": "16.12.26 - Established in 2014, the Physics Doctoral Thesis Award (EDPY Prize) recognises outstanding doctoral research each year for its contribution to advancing research in physics. It honours three theses for the quality, originality and significance of their scientific results. The Doctoral Program in Physics is pleased to announce the 2026 laureates: Zheru Qiu (T. Kippenberg) - Erbium-doped Silicon Nitride Photonic Integrated Circuits and Their Applications Alessandro Balestri (S. Coda & J. Ball) - Theoretical and experimental studies of negative triangularity tokamak plasmas and their a",
+      "source": "洛桑联邦理工学院 EPFL",
+      "url": "https://actu.epfl.ch/news/2026-physics-doctoral-thesis-award-distinction",
+      "category": "全球教育快讯",
+      "region": "瑞士",
+      "published": "2026-12-16",
+      "featured_uni": true,
+      "source_type": "院校发布"
+    },
+    {
+      "title": "\"Meet the Senpai: Stories Beyond KyotoU\" international student event held as part of the 21st Homecoming Day",
+      "summary": "打开原文查看完整内容。",
+      "source": "京都大学",
+      "region": "日本",
+      "url": "https://www.kyoto-u.ac.jp/en/news/2026-12-16",
+      "published": "2026-12-16",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "category": "教育行业研究",
+      "summary_zh": "打开原文查看完整内容。"
     },
     {
       "title": "Update following release of recommendations from Advisory Council on Rights, Equality and Inclusion",
@@ -501,6 +522,7 @@
       "category": "全球教育快讯",
       "region": "加拿大",
       "published": "2026-12-16",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "权利、平等和包容咨询委员会发布建议后的更新",
       "summary_zh": "加拿大大学协会感谢米勒部长和权利、平等和包容咨询委员会的工作和今天发布的建议。我们欢迎政府继续参与加拿大大学联盟提出的建议[…]权利、平等和包容咨询委员会发布建议后的更新帖子首先出现在加拿大大学联盟上。"
@@ -513,6 +535,7 @@
       "category": "全球教育快讯",
       "region": "加拿大",
       "published": "2026-12-16",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "CBIE 和 APAG 在越南启动包容性地方治理项目",
       "summary_zh": "越南河内，2026 年 12 月 8 日 – CBIE 与胡志明国家政治学院 (HCMA) 下属的公共行政与治理学院 (APAG) 合作，正式启动... CBIE 和 APAG 在越南启动包容性地方治理项目后，首先出现在加拿大国际教育局。"
@@ -525,6 +548,7 @@
       "category": "全球升学申请",
       "region": "新西兰",
       "published": "2026-12-16",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "新西兰2027年罗德学者名单公布",
       "summary_zh": "新西兰 2027 届罗德学者将在牛津大学期间发挥他们在法律、政策和科学方面的卓越学术技能。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong 最近被宣布为世界上最负盛名的学术奖学金之一的获得者。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong Karaitiana Dennison Ngāti Hauā、Raukawa、Tūwharetoa、Waitaha-a-Hei Karaitiana (Christian) Dennison 计划利用他在牛津大学的时间完成发展研究硕士学位，开发领导新西兰下一个 M 时代所需的分析工具。"
@@ -537,9 +561,21 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-15",
+      "featured_uni": true,
       "source_type": "院校发布",
       "title_zh": "美洲原住民和土著研究的新辅修课程建立在不断发展的学术、课外活动和学生项目的基础上",
       "summary_zh": "新的辅修课程是几十年来扩大奖学金、课程和教师专业知识的最新里程碑。"
+    },
+    {
+      "title": "What’s driving decline in public school enrollment?",
+      "summary": "Education experts say time is now to turn tide: ‘The system is under threat.’",
+      "source": "哈佛大学新闻处",
+      "url": "https://news.harvard.edu/gazette/story/2026/12/whats-driving-decline-in-public-school-enrollment",
+      "category": "国际学校情报",
+      "region": "美国",
+      "published": "2026-12-15",
+      "featured_uni": true,
+      "source_type": "院校发布"
     },
     {
       "title": "2026 Wrap-up: A year in review",
@@ -549,6 +585,7 @@
       "category": "全球教育快讯",
       "region": "欧洲",
       "published": "2026-12-15",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "2026 年总结：一年回顾",
       "summary_zh": "条目 2026 年总结：一年回顾首先出现在 EURASHE 上。"
@@ -561,6 +598,7 @@
       "category": "全球教育快讯",
       "region": "全球",
       "published": "2026-12-15",
+      "featured_uni": false,
       "source_type": "考试与研究机构",
       "title_zh": "在加拿大的职业生涯始于您的经验，并得到道明 (TD) 赞助的 CMA 新人助学金的支持",
       "summary_zh": "如果您在加拿大居住的时间少于四年，您可能有资格获得特许营销人员计划和加拿大营销证书课程 100% 的课程费用补助。 “搬到一个新的国家并在这里建立职业生涯会带来许多新的费用和不确定性。”助学金获得者 [...] 加拿大的职业生涯始于您的经验，由 TD 赞助的 CMA 新人助学金支持，该帖子首先出现在 WES 上。"
@@ -573,6 +611,7 @@
       "category": "全球教育快讯",
       "region": "中国香港",
       "published": "2026-12-11",
+      "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "「家长智Net」最新推介：亲子秘笈之“PARENT”「家长」篇; 指定专业／界别课程资助计划 - 学士学位（包括衔接学位）课程",
       "summary_zh": "打开原文查看完整内容。"
@@ -585,6 +624,7 @@
       "category": "全球升学申请",
       "region": "美国",
       "published": "2026-12-11",
+      "featured_uni": false,
       "source_type": "院校发布",
       "title_zh": "2027 年 EA 总数和州外决定",
       "summary_zh": "州外和国际早期行动决定将于美国东部时间今天下午 4 点发布，因此以下是有关整体 EA 申请人和录取群体的一些详细信息。当您登录状态页面时，您将看到“查看更新”阅读更多 > 2027 年后 EA 总计和州外决定首先出现在 UGA 招生上。"
@@ -596,6 +636,7 @@
       "title": "UK 18-year-old entry rate dips despite rising number of university and college acceptances",
       "summary": "",
       "published": "2026-12-10",
+      "featured_uni": false,
       "source_type": "官方发布",
       "category": "全球升学申请",
       "title_zh": "尽管大学和学院录取数量不断增加，英国 18 岁青少年入学率却下降",
@@ -799,17 +840,18 @@
     }
   ],
   "collection": {
-    "feed_count": 68,
-    "successful_feed_count": 66,
-    "page_count": 5,
-    "successful_page_count": 4,
-    "collected_count": 1392,
-    "unique_count": 1382,
+    "feed_count": 75,
+    "successful_feed_count": 72,
+    "page_count": 6,
+    "successful_page_count": 5,
+    "collected_count": 1569,
+    "unique_count": 1559,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
