@@ -99,9 +99,59 @@ BULLETINS = [
     dict(name='广东省教育考试院', region='大湾区', url='https://eea.gd.gov.cn/tzgg/'),
     dict(name='英国大学招生服务中心 UCAS', region='英国', url='https://www.ucas.com/corporate/news-and-key-documents/news'),
 ]
+# Selected university newsrooms, QS World University Rankings 2027.
+CAMPUS_FEEDS = [
+    {
+        "name": "加州理工学院 Caltech",
+        "region": "美国",
+        "url": "https://www.caltech.edu/about/news/rss",
+        "kind": "院校发布"
+    },
+    {
+        "name": "康奈尔大学",
+        "region": "美国",
+        "url": "https://news.cornell.edu/taxonomy/term/22/feed",
+        "kind": "院校发布"
+    },
+    {
+        "name": "加州大学洛杉矶分校 UCLA",
+        "region": "美国",
+        "url": "https://newsroom.ucla.edu/rss.xml",
+        "kind": "院校发布"
+    },
+    {
+        "name": "密歇根大学安娜堡分校",
+        "region": "美国",
+        "url": "https://news.umich.edu/feed/",
+        "kind": "院校发布"
+    },
+    {
+        "name": "洛桑联邦理工学院 EPFL",
+        "region": "瑞士",
+        "url": "https://actu.epfl.ch/feeds/rss/en/",
+        "kind": "院校发布"
+    },
+    {
+        "name": "曼彻斯特大学",
+        "region": "英国",
+        "url": "https://www.manchester.ac.uk/about/news/feed/",
+        "kind": "院校发布"
+    },
+    {
+        "name": "墨尔本大学",
+        "region": "澳大利亚",
+        "url": "https://www.unimelb.edu.au/newsroom/feed",
+        "kind": "院校发布"
+    }
+]
+KYOTO = {"name": "京都大学", "region": "日本", "url": "https://www.kyoto-u.ac.jp/en/news", "kind": "院校发布"}
+FEEDS.extend(CAMPUS_FEEDS)
+CAMPUS_NAMES = {f['name'] for f in CAMPUS_FEEDS+[KYOTO]} | {
+    '新加坡国立大学','普林斯顿大学','哈佛大学新闻处','斯坦福大学','MIT 教育教学',
+    '加州大学伯克利分校','剑桥大学','UBC 大学新闻','伦敦大学学院教育与社会研究所'}
 KINDS = {f['name']:f['kind'] for f in FEEDS if 'kind' in f}
 KINDS.update({f['name']:'官方发布' for f in BULLETINS})
-HTML_PAGES = [
+HTML_PAGES = [KYOTO,
     {
         "name": "ISC Research",
         "url": "https://iscresearch.com/insights/",
@@ -187,7 +237,11 @@ def relevant(x):
     name, title = x['source'], x['title']
     if name == 'UK Visas and Immigration':
         return bool(re.search(r'student|graduate visa|study visa|education sponsor|child student',title,re.I))
-    if name in ('UBC 大学新闻','剑桥大学','加州大学伯克利分校','新加坡国立大学','普林斯顿大学','哈佛大学新闻处','斯坦福大学','滑铁卢大学'):
+    if name in CAMPUS_NAMES:
+        if re.search(r'in memoriam|obituary|championship|vice.chancellor appointed',title,re.I):
+            return False
+        return bool(re.search(r'\b(students?|admissions?|tuition|applicants?|scholarships?|undergraduates?|graduates?|enro[l]+ments?|fellowships?|bursary|curricul(?:um|a)|teaching|education|educational|financial aid|degree programs?|study abroad|master.s|international exchange|doctoral|phd|class of 20\d\d)\b',title,re.I))
+    if name == '滑铁卢大学':
         return bool(re.search(r'\b(students?|admissions?|tuition|applicants?|scholarships?|undergraduate|graduate admissions|enrolment|fellowship|bursary|curriculum|teaching|higher education|financial aid)\b', title,re.I))
     if name=='香港政府新闻网·教育与就业':
         return bool(re.search('學|教育|課程|院校|考試|文憑|升讀|教師',title))
@@ -375,6 +429,18 @@ def bulletin_entries(page, raw):
     return entries
 
 def collect_html_page(page):
+    if page == KYOTO:
+        rows = []
+        raw = fetch_url(page['url']).decode('utf8','replace')
+        for block in raw.split('</article>'):
+            link = re.search(r'<article about="(/en/news/[^"]+)"',block)
+            date = re.search(r'<time datetime="([^"]+)"',block)
+            heading = re.search(r'<h2 class="node-list__title">(.*?)</h2>',block,re.S)
+            if link and date and heading and published_date(date[1]):
+                rows.append(dict(title=clean(heading[1]),summary='打开原文查看完整内容。',
+                    source=page['name'],region=page['region'],url=urljoin(page['url'],link[1]),
+                    published=published_date(date[1])))
+        return rows
     if page in BULLETINS:
         return bulletin_entries(page,fetch_url(page['url']))
     page_url = page["url"]
@@ -455,6 +521,8 @@ def priority_order(items):
     # Balance source authority with a daily freshness penalty.
     def score(x):
         weight = {'官方发布': 30, '院校发布': 16, '考试与研究机构': 14}.get(x['source_type'], 0)
+        if x['source'] in CAMPUS_NAMES and re.search(r'tuition|scholarship|admission|financial aid|deadline',x['title'],re.I):
+            weight += 11
         if '博客' in x['source']:
             weight = min(weight, 5)
         elif re.search(r'day in the life|student life|performing arts shows', x['title'], re.I):
@@ -575,7 +643,8 @@ def main():
             kind='考试与研究机构'
         else:
             kind='媒体与行业'
-        item['source_type']=KINDS.get(name,kind)
+        item['featured_uni'] = name in CAMPUS_NAMES
+        item['source_type'] = '院校发布' if item['featured_uni'] else KINDS.get(name,kind)
         item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
     previous = data.get("items", [])
     data["items"] = balanced(merged.values())
