@@ -36,7 +36,9 @@
       "region": "美国",
       "published": "2026-12-18",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
+      "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -242,7 +244,9 @@
       "region": "美国",
       "published": "2026-12-17",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "百年教育普及如何影响美国痴呆症患病率？",
+      "summary_zh": "加州大学洛杉矶分校牵头的研究估算，教育水平提升可能使较早几代人的患病率降低多达四分之一。"
     },
     {
       "title": "第二個港澳愛國主義教育基地設立",
@@ -466,19 +470,6 @@
       "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
     },
     {
-      "title": "Preschool Suspensions Rose 45% With Just 10 States Driving Most of the Surge",
-      "summary": "Exclusionary discipline in preschools is on the rise, according to a recent analysis of newly released federal data, which showed a 45% jump in suspensions between the 2021-22 and 2023-24 school years. Experts caution that while the numbers are increasing, instances of the youngest learners being removed from school remain tiny, with just 0.3% of […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/zero2eight/preschool-suspensions-rose-45-with-just-10-states-driving-most-of-the-surge",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "学前班停课人数增加了 45%，其中 10 个州推动了大部分激增",
-      "summary_zh": "根据最近对新发布的联邦数据的分析，学前班中的排斥性纪律正在增加，该数据显示，2021-22 学年和 2023-24 学年之间，停学数量增加了 45%。专家警告说，虽然人数在增加，但最小的学习者被学校开除的例子仍然很少，只有 0.3% […]"
-    },
-    {
       "title": "Developing a renewed area SEND inspection framework",
       "summary": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND). A decade on, we are beginning work to develop a …",
       "source": "英格兰教育标准局督学博客",
@@ -500,7 +491,9 @@
       "region": "瑞士",
       "published": "2026-12-16",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "洛桑联邦理工学院公布 2026 年物理学博士论文奖",
+      "summary_zh": "该奖项设立于 2014 年，每年表彰三篇在质量、创新性和研究意义方面表现突出的博士论文。"
     },
     {
       "title": "\"Meet the Senpai: Stories Beyond KyotoU\" international student event held as part of the 21st Homecoming Day",
@@ -512,7 +505,8 @@
       "featured_uni": true,
       "source_type": "院校发布",
       "category": "教育行业研究",
-      "summary_zh": "打开原文查看完整内容。"
+      "summary_zh": "活动是京都大学第 21 届返校日的一部分。",
+      "title_zh": "京都大学举办国际学生交流活动：听学长学姐讲毕业后的故事"
     },
     {
       "title": "Update following release of recommendations from Advisory Council on Rights, Equality and Inclusion",
@@ -575,7 +569,9 @@
       "region": "美国",
       "published": "2026-12-15",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "美国公立学校入学人数为何下降？",
+      "summary_zh": "哈佛大学教育专家讨论入学人数下降的原因及公立学校面临的挑战。"
     },
     {
       "title": "2026 Wrap-up: A year in review",
@@ -641,6 +637,19 @@
       "category": "全球升学申请",
       "title_zh": "尽管大学和学院录取数量不断增加，英国 18 岁青少年入学率却下降",
       "summary_zh": ""
+    },
+    {
+      "title": "Exceptional students awarded Chancellor’s and Narrm Scholarships",
+      "summary": "The University of Melbourne today offered its prestigious Melbourne Chancellor&rsquo;s Scholarships and Narrm Scholarships to 1113 Year 12 students, opening pathways to world-class education and life-changing opportunities.",
+      "source": "墨尔本大学",
+      "url": "https://www.unimelb.edu.au/newsroom/news/2026/december/exceptional-students-awarded-chancellors-and-narrm-scholarships",
+      "category": "全球升学申请",
+      "region": "澳大利亚",
+      "published": "2026-12-10",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "墨尔本大学向 1,113 名十二年级学生发出奖学金通知",
+      "summary_zh": "本轮涵盖墨尔本大学校长奖学金和 Narrm 奖学金，面向即将升入大学的学生。"
     }
   ],
   "sources": [
