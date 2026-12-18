@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:06:44+00:00",
+  "updated": "2026-12-18T20:37:23+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -28,17 +28,92 @@
       "summary_zh": ""
     },
     {
-      "title": "Official Statistics: National Achievement Rate Tables",
-      "summary": "National achievement rates tables for apprenticeship and further education provision.",
+      "title": "Guidance: Alternative assessment: guide to the data submission process",
+      "summary": "Guide to the data submission process.",
+      "source": "英格兰考试监管局 Ofqual",
+      "url": "https://www.gov.uk/government/publications/alternative-assessment-guide-to-the-data-submission-process",
+      "category": "考试与测评",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "官方发布"
+    },
+    {
+      "title": "Statutory guidance: Information sharing to safeguard children and young people",
+      "summary": "Statutory information sharing duty guidance for practitioners and organisations providing safeguarding and welfare services for children and young people.",
       "source": "Department for Education",
-      "url": "https://www.gov.uk/government/statistics/announcements/national-achievement-rate-tables",
+      "url": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
       "category": "全球教育快讯",
       "region": "英国",
-      "published": "2026-12-18",
+      "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "官方统计：国家成就率表",
-      "summary_zh": "国家学徒和继续教育成绩表。"
+      "source_type": "官方发布"
+    },
+    {
+      "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
+      "summary": "Colwell will pursue two years of graduate study in the United Kingdom. She is among 55 Marshall Scholars selected for the 2027 cohort.",
+      "source": "普林斯顿大学",
+      "url": "https://www.princeton.edu/news/2026/12/18/princeton-senior-lucia-colwell-wins-marshall-scholarship",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": true,
+      "source_type": "院校发布"
+    },
+    {
+      "title": "I <3 LA: Winter Break Edition",
+      "summary": "We share some fun activities throughout the holiday season throughout Los Angeles!",
+      "source": "南加州大学招生办",
+      "url": "https://www.admissionblog.usc.edu/p/i-3-la-winter-break-edition",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "院校发布"
+    },
+    {
+      "title": "Guidance: VTQ Malpractice: guide to the data submission process",
+      "summary": "Guide to the submission process.",
+      "source": "英格兰考试监管局 Ofqual",
+      "url": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
+      "category": "考试与测评",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "官方发布"
+    },
+    {
+      "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
+      "summary": "For practitioners covered by the Information Sharing Duty, under section 16LA (s16LA) of the Children Act 2004.",
+      "source": "Department for Education",
+      "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "官方发布"
+    },
+    {
+      "title": "Regulation: EPA qualification-level conditions and requirements",
+      "summary": "Rules and regulations for Ofqual-regulated apprenticeship end-point assessments",
+      "source": "英格兰考试监管局 Ofqual",
+      "url": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
+      "category": "考试与测评",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "官方发布"
+    },
+    {
+      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
+      "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
+      "source": "MIT 教育教学",
+      "url": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": true,
+      "source_type": "院校发布"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -52,17 +127,6 @@
       "source_type": "官方发布",
       "title_zh": "指导：许可赞助商名册：学生",
       "summary_zh": "获得许可在学生和儿童学生途径下资助移民学生的机构名单。"
-    },
-    {
-      "title": "Qualification reform hub",
-      "summary": "Ofqual is working with government and the education sector to deliver significant changes to qualifications in England. You can find the latest updates here.",
-      "source": "英格兰考试监管局 Ofqual",
-      "url": "https://www.gov.uk/guidance/qualification-reform-hub",
-      "category": "考试与测评",
-      "region": "英国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "官方发布"
     },
     {
       "title": "「家长智Net」最新推介：(影片)「玩乐充电站—为孩子成长与亲子关系充充电」家长讲座 -如何成为游戏引导者",
@@ -113,6 +177,17 @@
       "source_type": "院校发布",
       "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
       "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
+    },
+    {
+      "title": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?",
+      "summary": "The Government has announced a major package of measures to give children and young people the best start in life, improve access to education and training, and help more young people move into work. From a new Best Start offer …",
+      "source": "英国教育部教育博客",
+      "url": "https://educationhub.blog.gov.uk/2026/12/what-education-measures-are-included-in-the-governments-10-year-plan-hope-for-britain",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "官方发布"
     },
     {
       "title": "Statutory guidance: Key stage 2 teacher assessment guidance",
@@ -191,17 +266,81 @@
       "source_type": "考试与研究机构"
     },
     {
-      "title": "Preparing for College: Keeping an Open Mind",
-      "summary": "It’s easy to have tunnel vision for one school in the college search process.",
-      "source": "南加州大学招生办",
-      "url": "https://www.admissionblog.usc.edu/p/preparing-for-college-keeping-an-fce",
+      "title": "School closures and teacher cuts: How a budget shortfall hit students in Kentucky",
+      "summary": "This story was produced by Firsthand, a national student reporting initiative from The Bell, and reprinted with permission. Firsthand stories are pitched, reported and written by high school students from coast to coast on the biggest topics in public education. Firsthand is supported by the Walton Family Foundation. LOUISVILLE, Ky. — On the last day […] The post School closures and teacher cuts: How a budget shortfall hit students in Kentucky appeared first on The Hechinger Report .",
+      "source": "赫金格教育报道",
+      "url": "https://hechingerreport.org/school-closures-and-teacher-cuts-how-a-budget-shortfall-hit-students-in-kentucky",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
+      "summary": "Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit. Chalkbeat traced multiple nonprofit scholarship-granting organizations registered in 49 states and the District of Columbia to Andrew Price, the chief […]",
+      "source": "美国教育媒体 The 74",
+      "url": "https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits",
       "category": "全球升学申请",
       "region": "美国",
-      "published": "2026-12-17",
+      "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "为大学做准备：保持开放的心态",
-      "summary_zh": "在大学搜索过程中，很容易对一所学校抱有狭隘的眼光。"
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "CEO fired amid leadership shakeup at Denver’s Rocky Mountain Prep charter network",
+      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Less than a year after taking the helm of Denver’s second largest charter school network, Rocky Mountain Prep, CEO Natalie Rubio was fired by the network’s board on Wednesday, according to a letter from the board chair to staff. Rubio said in an interview that she plans to sue the board for retaliation over how she was treated during her tenure. Her departure is part of a larger leadership shakeu",
+      "source": "美国教育新闻 Chalkbeat",
+      "url": "https://www.chalkbeat.org/colorado/2026/12/17/ceo-natalie-rubio-fired-from-rocky-mountain-prep-charter-network",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
+      "summary": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector",
+      "summary": "The National University of Sciences and Technology (NUST) has appointed Lt Gen (R) Engr Kashif Nazir as its new Rector. … Read More The post NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector appeared first on ProPakistani .",
+      "source": "巴基斯坦教育资讯",
+      "url": "https://propakistani.pk/2026/12/18/nust-appoints-lt-gen-r-engr-kashif-nazir-as-rector",
+      "category": "全球教育快讯",
+      "region": "巴基斯坦",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "State leaders flag 34 Memphis schools as among Tennessee’s lowest performing",
+      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Tennessee has identified 34 Memphis schools as among its lowest academic performers in the state , which could require the district to replace existing school leadership or even transfer school operations to a charter operator. In a meeting Friday, the state Board of Education identified 94 Tennessee schools, including the 34 Memphis campuses, as repeat “priority” schools. All 94 schools were on ",
+      "source": "美国教育新闻 Chalkbeat",
+      "url": "https://www.chalkbeat.org/tennessee/2026/12/18/memphis-schools-drop-to-lowest-state-performance-level",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Chicago Public Schools tests community-led school planning as enrollment declines",
+      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This fall, Claiborne Wade, a father of three Chicago Public Schools students, received an email from district Superintendent Macquline King with an intriguing invitation: Would he like to help reimagine what public schools could be in his neighborhood? Just months earlier, Wade had become the co-chair of the Community Action Council in Austin, a West Side neighborhood profoundly affected by enrol",
+      "source": "美国教育新闻 Chalkbeat",
+      "url": "https://www.chalkbeat.org/chicago/2026/12/18/chicago-public-schools-launches-reimagining-with-community",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
     },
     {
       "title": "Your Year in Review – No Resolutions Required",
@@ -241,19 +380,6 @@
       "source_type": "院校发布",
       "title_zh": "这学期我去看了表演艺术表演！",
       "summary_zh": "我将不再发表关于我自己这个学期的歌舞冒险经历的帖子，而是向你们展示过去两周我去过的所有演出的所有节目（以“去过”的宽松定义），以及对它们的一些想法。与明星共舞 […]"
-    },
-    {
-      "title": "A day in the life of MBA student Deanna Gutierrez",
-      "summary": "Her time as an 8th-grade history teacher inspired her to pursue an MBA so she can work to expand access to education and health care.",
-      "source": "MIT 教育教学",
-      "url": "https://news.mit.edu/2026/day-life-mba-student-deanna-gutierrez-1217",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "MBA 学生 Deanna Gutierrez 生活中的一天",
-      "summary_zh": "她担任八年级历史老师的经历激励她攻读 MBA，这样她就可以努力扩大接受教育和医疗保健的机会。"
     },
     {
       "title": "Smith sisterhood: NUS student finds community at historic US women’s college",
@@ -321,45 +447,6 @@
       "summary_zh": "高等教育能否从地方当局获得更多资金，并在地方发展计划中发挥重要作用？我们需要一个支持人工智能的技能课程搜索平台吗？大厅里是否有适合所有年轻人的地方？ DK在十年计划中发现了各种各样的东西。"
     },
     {
-      "title": "Opinion: We Are Waiting Too Long to Find Kids in Distress",
-      "summary": "Every school in America has a plan for the day a student brings a gun to school: lockdown drills, armed school resource officers and behavioral threat assessment teams. Far fewer have a plan for a much more common day, when a student is quietly falling apart, before their distress becomes visible to others. Fewer still […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/we-are-waiting-too-long-to-find-kids-in-distress",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "意见：我们等了太久才找到遇险的孩子",
-      "summary_zh": "美国的每所学校都针对学生带枪到学校的那一天制定了计划：封锁演习、武装学校资源官员和行为威胁评估小组。很少有人为更常见的一天做好计划，当学生在其他人看到他们的痛苦之前悄然崩溃时。更少[…]"
-    },
-    {
-      "title": "3 takeaways from Indiana’s new A-F grades for schools",
-      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Data analysis by Thomas Wilburn The stakes could not have been higher for Vinton Elementary to earn an A under Indiana’s new grading metric for schools. As Indiana’s only public school with a 4-day schedule, the school needed top marks in order to apply to the state to keep the model it established in 2024. But the school in Lafayette had consistently received Cs under Indiana’s old grading syste",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/indiana/2026/12/17/indiana-a-f-school-grades-3-takeaways-on-test-scores-diplomas-poverty",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "印第安纳州学校新 A-F 成绩的 3 个要点",
-      "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。托马斯·威尔伯恩 (Thomas Wilburn) 的数据分析 根据印第安纳州新的学校评分标准，文顿小学获得 A 的风险非常大。作为印第安纳州唯一一所为期 4 天的公立学校，该学校需要获得最高分才能向州政府申请保持其 2024 年建立的模式。但拉斐特的学校在印第安纳州旧的评分系统下一直获得 Cs"
-    },
-    {
-      "title": "Sức hút của lớp Toán 'khét tiếng' nhất Harvard",
-      "summary": "Lớp toán \"khó nhất thế giới\" ở Đại học Harvard từng khiến Bill Gates vỡ mộng bất ngờ đông hơn bao giờ hết, giữa trăn trở về tương lai trước làn sóng AI.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/suc-hut-cua-lop-toan-khet-tieng-nhat-harvard-5156560.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "哈佛最“臭名昭著”的数学课的吸引力",
-      "summary_zh": "曾经让比尔·盖茨幻灭的哈佛大学“世界上最难”的数学课，突然间比以往任何时候都有更多的人在人工智能浪潮到来之前思考未来。"
-    },
-    {
       "title": "Up to 900 schools affected by plagiarism detection service hack",
       "summary": "Tech company Turnitin said affected schools would have been alerted by the start of this week.",
       "source": "新西兰广播电台教育",
@@ -387,16 +474,14 @@
     },
     {
       "title": "Year in review: What we learned in 2026",
-      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way international students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
+      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams until… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
       "source": "ICEF Monitor",
       "url": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026",
       "category": "AI与未来教育",
       "region": "全球",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "回顾一年：2026 年我们学到了什么",
-      "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能颠覆了国际学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（营销和招生团队看不见的人……后一年回顾：我们在 2026 年了解到的情况首先出现在 ICEF Monitor - 国际学生招生的市场情报上。"
+      "source_type": "媒体与行业"
     },
     {
       "title": "First-year applications on Common App up 5% this admissions cycle",
@@ -410,93 +495,6 @@
       "source_type": "媒体与行业",
       "title_zh": "Common App 上的第一年申请在本招生周期中增加了 5%",
       "summary_zh": "早期数据显示，尽管有所增加，但使用该在线门户的未来一年级学生数量仍与去年持平。"
-    },
-    {
-      "title": "School choice temporary rule is unlawful, lawsuit charges",
-      "summary": "Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department say.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "择校临时规定不合法，诉讼指控",
-      "summary_zh": "NSBA 和针对美国财政部的诉讼中的其他原告表示，公立学校在新的联邦计划中处于不利地位。"
-    },
-    {
-      "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
-      "summary": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-18/10750776.shtml",
-      "category": "考试与测评",
-      "region": "中国内地",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "2027研考准备就绪！教育部提醒广大考生诚信考试",
-      "summary_zh": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。"
-    },
-    {
-      "title": "Fake UGC-NET paper on sale on Telegram, cops question minor",
-      "summary": "打开原文查看完整内容。",
-      "source": "印度快报教育",
-      "url": "https://indianexpress.com/article/education/fake-ugc-net-paper-on-sale-on-telegram-cops-question-minor-11010633",
-      "category": "全球教育快讯",
-      "region": "印度",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "Telegram 上出售假 UGC-NET 论文，警方提出轻微问题",
-      "summary_zh": "打开原文查看完整内容。",
-      "featured_uni": false
-    },
-    {
-      "title": "Punjab University Announces Winter Vacations",
-      "summary": "The University of the Punjab has announced winter vacations for its teaching departments, institutes, centers, constituent colleges and schools from … Read More The post Punjab University Announces Winter Vacations appeared first on ProPakistani .",
-      "source": "巴基斯坦教育资讯",
-      "url": "https://propakistani.pk/2026/12/18/punjab-university-announces-winter-vacations-2",
-      "category": "全球教育快讯",
-      "region": "巴基斯坦",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "旁遮普大学宣布寒假",
-      "summary_zh": "旁遮普大学已宣布其教学部门、研究所、中心、组成学院和学校的寒假... 阅读更多 旁遮普大学宣布寒假的帖子首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her ac",
-      "source": "英国卫报教育",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "法庭称，阿德莱德大学正在调查数百份与乔安娜·豪有关的文件",
-      "summary_zh": "反堕胎活动家的律师将大学发送的七封信称为“形式的骚扰”，因为她继续在联邦法院对雇主采取行动 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客 阿德莱德大学正在调查与反堕胎活动家乔安娜·豪有关的 300 多份文件，该大学向她发送的七封不当行为信被她的律师称为“形式的骚扰”。豪于十月在联邦法院对她的雇主提起法律诉讼，指控该大学多次违反《公平工作法》并威胁她的工作"
-    },
-    {
-      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
-      "summary": "I am not a low-tech teacher. My preservice teachers use collaborative online documents, digital discussion boards and artificial intelligence (AI) tools in our university classroom. I want them to leave my courses prepared for teaching in modern K-12 classrooms and confident in navigating emerging technologies. But one afternoon, our Wi-Fi went out. Rather than waiting for it to come back, I pulled out chart paper and markers. I expected groans. Instead, the room came alive. Students drew pictures and arrows between ideas. They debated and built on one another’s work. They stood up and moved a",
-      "source": "EdSurge",
-      "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
-      "category": "国际学校情报",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业"
-    },
-    {
-      "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
-      "summary": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access. kathryn.palmer… Fri, 12/18/2026 - 03:00 AM Inside Higher Ed spoke with the adjunct named in a New York Times opinion piece about AI agents and education. She said she thinks the author was unethical. Byline(s) Kathryn Palmer",
-      "source": "Inside Higher Ed",
-      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -577,19 +575,6 @@
       "summary_zh": "新西兰 2027 届罗德学者将在牛津大学期间发挥他们在法律、政策和科学方面的卓越学术技能。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong 最近被宣布为世界上最负盛名的学术奖学金之一的获得者。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong Karaitiana Dennison Ngāti Hauā、Raukawa、Tūwharetoa、Waitaha-a-Hei Karaitiana (Christian) Dennison 计划利用他在牛津大学的时间完成发展研究硕士学位，开发领导新西兰下一个 M 时代所需的分析工具。"
     },
     {
-      "title": "New minor in Native American and Indigenous studies builds on growing academic, co-curricular and student programs",
-      "summary": "The new minor is the latest milestone in decades of work to expand scholarship, courses and faculty expertise.",
-      "source": "普林斯顿大学",
-      "url": "https://www.princeton.edu/news/2026/12/14/new-minor-native-american-and-indigenous-studies-builds-growing-academic-co",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-15",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "美洲原住民和土著研究的新辅修课程建立在不断发展的学术、课外活动和学生项目的基础上",
-      "summary_zh": "新的辅修课程是几十年来扩大奖学金、课程和教师专业知识的最新里程碑。"
-    },
-    {
       "title": "What’s driving decline in public school enrollment?",
       "summary": "Education experts say time is now to turn tide: ‘The system is under threat.’",
       "source": "哈佛大学新闻处",
@@ -614,19 +599,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "2026 年总结：一年回顾",
       "summary_zh": "条目 2026 年总结：一年回顾首先出现在 EURASHE 上。"
-    },
-    {
-      "title": "2027 EA Totals and Out-of-State Decisions",
-      "summary": "Out-of-State and International Early Action decisions will be released at 4 pm EST today, so here are some details about the overall EA applicant and admitted groups. When you log into your status page, you will see a “View Update” Read More > The post 2027 EA Totals and Out-of-State Decisions appeared first on UGA Admissions .",
-      "source": "佐治亚大学招生办",
-      "url": "https://admissions.uga.edu/blog/2027-ea-totals-and-out-of-state-decisions",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-11",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "2027 年 EA 总数和州外决定",
-      "summary_zh": "州外和国际早期行动决定将于美国东部时间今天下午 4 点发布，因此以下是有关整体 EA 申请人和录取群体的一些详细信息。当您登录状态页面时，您将看到“查看更新”阅读更多 > 2027 年后 EA 总计和州外决定首先出现在 UGA 招生上。"
     },
     {
       "source": "英国大学招生服务中心 UCAS",
@@ -840,17 +812,21 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 72,
+    "successful_feed_count": 69,
     "page_count": 6,
-    "successful_page_count": 5,
-    "collected_count": 1569,
-    "unique_count": 1559,
+    "successful_page_count": 4,
+    "collected_count": 1691,
+    "unique_count": 1681,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
+      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
+      "欧洲高教研究: URLError: <urlopen error timed out>",
+      "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
+      "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
