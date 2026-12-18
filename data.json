@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:38:27+00:00",
+  "updated": "2026-12-18T03:42:16+00:00",
   "items": [
     {
       "title": "2026: A year of preparing learners for a changing world",
@@ -38,6 +38,66 @@
       "summary_zh": "国家学徒和继续教育成绩表。"
     },
     {
+      "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+      "summary": "The Prime Minister has kickstarted his 10-year Plan for Britain, with a fundamental shift in support for young people.",
+      "source": "英国教育部新闻",
+      "url": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-18",
+      "source_type": "官方发布",
+      "title_zh": "夺回童年：年轻人是英国政府计划的核心",
+      "summary_zh": "英国首相启动了他的英国十年计划，从根本上改变了对年轻人的支持。"
+    },
+    {
+      "title": "Statement from the Go8: Royal Commission on Antisemitism and Social Cohesion Final Report",
+      "summary": "The Group of Eight (Go8) is unequivocal in its commitment to combatting antisemitism and all forms of racism, and to ensuring our universities are safe and inclusive places for all students and staff. The Royal Commission has examined issues of profound importance to Australia, including the responsibility of universities to confront antisemitism and protect the safety and wellbeing of their communities.",
+      "source": "澳大利亚八校联盟",
+      "url": "https://go8.edu.au/go8-statement-royal-commission-on-antisemitism-and-social-cohesion-final-report",
+      "category": "全球教育快讯",
+      "region": "澳大利亚",
+      "published": "2026-12-18",
+      "source_type": "考试与研究机构",
+      "title_zh": "八国集团声明：皇家反犹太主义和社会凝聚力委员会最终报告",
+      "summary_zh": "八国集团 (Go8) 明确致力于打击反犹太主义和一切形式的种族主义，并确保我们的大学为所有学生和教职员工提供安全和包容的场所。皇家委员会审查了对澳大利亚具有深远意义的问题，包括大学对抗反犹太主义和保护社区安全和福祉的责任。"
+    },
+    {
+      "title": "Every Skill is Now an AI Skill",
+      "summary": "For many years, higher education has treated artificial intelligence as a specialised technical skill, often confined to dedicated AI units or discussed as an emerging technology topic. However, today’s reality is different. AI is no longer the responsibility of a single discipline, nor can universities afford to leave AI capability development to standalone subjects while […] The post Every Skill is Now an AI Skill appeared first on EduResearch Matters .",
+      "source": "澳大利亚教育研究协会",
+      "url": "https://blog.aare.edu.au/2026/12/18/every-skill-is-now-an-ai-skill",
+      "category": "AI与未来教育",
+      "region": "澳大利亚",
+      "published": "2026-12-18",
+      "source_type": "考试与研究机构",
+      "title_zh": "现在每项技能都是人工智能技能",
+      "summary_zh": "多年来，高等教育一直将人工智能视为一种专门的技术技能，通常仅限于专门的人工智能单位或作为新兴技术主题进行讨论。然而，今天的现实有所不同。人工智能不再是单一学科的责任，大学也不能将人工智能能力的开发留给独立的学科，而[…]帖子“现在每个技能都是人工智能技能”首先出现在 EduResearch Matters 上。"
+    },
+    {
+      "title": "performing arts shows i went to this semester!",
+      "summary": "in lieu of the post about my own adventures with singing and dancing this semester, i am going to instead show you all the programs of all the shows that i went to (in a loose definition of “went to”) over the past two weeks, and also some thoughts about them. DTancing with the stars […]",
+      "source": "麻省理工本科招生博客",
+      "url": "https://mitadmissions.org/blogs/entry/performing-arts-shows-i-went-to-this-semester",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-18",
+      "source_type": "院校发布",
+      "title_zh": "这学期我去看了表演艺术表演！",
+      "summary_zh": "我将不再发表关于我自己这个学期的歌舞冒险经历的帖子，而是向你们展示过去两周我去过的所有演出的所有节目（以“去过”的宽松定义），以及对它们的一些想法。与明星共舞 […]"
+    },
+    {
+      "source": "教育部新闻通稿",
+      "region": "中国内地",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261218_1462881.html",
+      "title": "2027年全国硕士研究生招生考试各项工作准备就绪",
+      "summary": "",
+      "published": "2026-12-18",
+      "source_type": "官方发布",
+      "category": "全球升学申请",
+      "title_zh": "2027年全国硕士研究生招生考试各项工作准备就绪",
+      "summary_zh": ""
+    },
+    {
       "title": "Policy paper: House of Lords Numeracy for Life Committee: government response",
       "summary": "The government's response to recommendations in the House of Lords Numeracy for Life Committee's 'Making it Count' report.",
       "source": "Department for Education",
@@ -60,18 +120,6 @@
       "source_type": "官方发布",
       "title_zh": "官方统计数据：英格兰照顾儿童的稳定措施：2026 年",
       "summary_zh": "2026 年 3 月 31 日 CLA 的安置和专业支持稳定性统计数据。"
-    },
-    {
-      "title": "Guidance: Holiday activities and food programme: grant allocations",
-      "summary": "Local authority allocations for the holiday activities and food programme, and local authority support for school-age childcare.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme-grant-allocations",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-18",
-      "source_type": "官方发布",
-      "title_zh": "指导：节日活动和食品计划：赠款分配",
-      "summary_zh": "地方当局为节日活动和食品计划拨款，以及地方当局为学龄儿童保育提供支持。"
     },
     {
       "title": "There is a lot for the sector to consider in the ten year plan",
@@ -147,15 +195,75 @@
     },
     {
       "title": "Year in review: What we learned in 2026",
-      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way international students research study abroad and how they make their ultimate decisions. Stealth applicants (students who remain invisible to marketing and admission… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
+      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way international students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
       "source": "ICEF Monitor",
       "url": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026",
       "category": "AI与未来教育",
       "region": "全球",
       "published": "2026-12-18",
       "source_type": "媒体与行业",
-      "title_zh": "年度回顾：2026 年我们学到了什么",
-      "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能颠覆了国际学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（对营销和录取保持隐形的学生……后年度回顾：我们在 2026 年学到的知识首先出现在 ICEF Monitor - 国际学生招生的市场情报上。"
+      "title_zh": "回顾一年：2026 年我们学到了什么",
+      "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能颠覆了国际学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（营销和招生团队看不见的人……后一年回顾：我们在 2026 年了解到的情况首先出现在 ICEF Monitor - 国际学生招生的市场情报上。"
+    },
+    {
+      "title": "First-year applications on Common App up 5% this admissions cycle",
+      "summary": "Despite the increase, the number of prospective first-year students using the online portal has held steady with last year, according to early data.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886251",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "Common App 上的第一年申请在本招生周期中增加了 5%",
+      "summary_zh": "早期数据显示，尽管有所增加，但使用该在线门户的未来一年级学生数量仍与去年持平。"
+    },
+    {
+      "title": "School choice temporary rule is unlawful, lawsuit charges",
+      "summary": "Public schools are at a disadvantage in the new federal program, NSBA and other plaintiffs in the suit against the U.S. Treasury Department say.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/school-choice-temporary-rule-is-unlawful-lawsuit-charges/886234",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "择校临时规定不合法，诉讼指控",
+      "summary_zh": "NSBA 和针对美国财政部的诉讼中的其他原告表示，公立学校在新的联邦计划中处于不利地位。"
+    },
+    {
+      "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
+      "summary": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-18/10750776.shtml",
+      "category": "考试与测评",
+      "region": "中国内地",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "2027研考准备就绪！教育部提醒广大考生诚信考试",
+      "summary_zh": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。"
+    },
+    {
+      "title": "Fake UGC-NET paper on sale on Telegram, cops question minor",
+      "summary": "打开原文查看完整内容。",
+      "source": "印度快报教育",
+      "url": "https://indianexpress.com/article/education/fake-ugc-net-paper-on-sale-on-telegram-cops-question-minor-11010633",
+      "category": "全球教育快讯",
+      "region": "印度",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "Telegram 上出售假 UGC-NET 论文，警方提出轻微问题",
+      "summary_zh": "打开原文查看完整内容。"
+    },
+    {
+      "title": "Too many graduates, or too few graduate jobs",
+      "summary": "Peter Scott argues that the growing consensus that the UK has too many graduates ignores the other side of the coin – an economy that isn’t creating enough graduate jobs",
+      "source": "英国高教观察 Wonkhe",
+      "url": "https://wonkhe.com/blogs/too-many-graduates-or-too-few-graduate-jobs",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "毕业生太多，或者毕业生就业机会太少",
+      "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
     },
     {
       "title": "Preschool Suspensions Rose 45% With Just 10 States Driving Most of the Surge",
@@ -182,6 +290,18 @@
       "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。纽约市的高中已经开始推出两场时长 45 分钟的人工智能素养课程中的第一场，涵盖该技术的基础知识以及偏见和错误信息。纽约大学纽约市学校研究联盟本周发布的一份报告表明，这可能还不够。该研究考察了教育部的探索公平性"
     },
     {
+      "title": "Lương sinh viên mới ra trường phổ biến 8-12 triệu đồng",
+      "summary": "Các vị trí việc làm ở nhóm ngành xây dựng mang lại tiền lương cao nhất cho sinh viên mới ra trường - phổ biến 12-20 triệu đồng/tháng, trong khi các ngành IT, Kế toán, Marketing, Nhân sự quanh mức 8-14 triệu.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/bang-luong-khoi-diem-sinh-vien-moi-ra-truong-o-13-nganh-nghe-cap-nhat-nhat-5157086.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-18",
+      "source_type": "媒体与行业",
+      "title_zh": "应届毕业生的平均工资为8-1200万越南盾",
+      "summary_zh": "建筑行业的工作职位为应届毕业生带来最高的薪水——通常为每月 12-2000 万越南盾，而 IT、会计、营销和人力资源行业则约为 8-1400 万越南盾。"
+    },
+    {
       "title": "The school holiday programme red flags to look for",
       "summary": "Not sure about the care your kids will be getting from the last-minute programme you booked them into? There are ways to ensure they'll be in safe hands.",
       "source": "新西兰广播电台教育",
@@ -206,40 +326,28 @@
       "summary_zh": "2026 年是全球学生市场发生重大变化的一年，招聘人员现在正在展望国际学生流动性在新的一年将如何继续发展。这一特别播客节目旨在实现这一目标，我们的共同主持人——ICEF 的 Craig Riggs 和 Martijn van de Veen——也加入了…… ICEF 后播客：2027 年国际学生招生前景首先出现在 ICEF Monitor - 国际学生招生市场情报上。"
     },
     {
-      "title": "Education groups sue to block voucher-like federal tax credit",
-      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. A coalition of education groups that includes the National School Board Association is suing to block the rollout of the Federal Scholarship Tax Credit. The voucher-like program is set to launch Jan. 1 and would represent a major federal expansion of school choice, including into states that have never had vouchers before. The lawsuit , filed Thursday by the Southern Poverty Law Center and the Ed",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/2026/12/17/education-groups-sue-to-block-federal-scholarship-tax-credit",
-      "category": "全球升学申请",
+      "title": "The New School braces for more faculty and staff layoffs",
+      "summary": "The private institution’s structural deficit is well above initial projections for this fiscal year as it wrestles with rising healthcare costs and revenue shortfalls.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/the-new-school-braces-for-more-faculty-and-staff-layoffs/886245",
+      "category": "全球教育快讯",
       "region": "美国",
       "published": "2026-12-18",
       "source_type": "媒体与行业",
-      "title_zh": "教育团体起诉阻止类似代金券的联邦税收抵免",
-      "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。包括国家学校董事会协会在内的教育团体联盟正在提起诉讼，以阻止联邦奖学金税收抵免的推出。这项类似学券的计划将于 1 月 1 日启动，这将代表联邦政府扩大学校选择范围，包括进入以前从未有过学券的州。该诉讼于周四由南方贫困法律中心和教育部提起。"
+      "title_zh": "新学院准备裁员更多教职员工",
+      "summary_zh": "这家私营机构的结构性赤字远高于本财年的最初预测，因为它正在努力应对医疗成本上升和收入短缺的问题。"
     },
     {
-      "title": "Gloriavale families consider education options as Christian school closes",
-      "summary": "Gloriavale Christian School is due to shut on Friday after the High Court dismissed the board's application for judicial review, giving effect to the Secretary for Education's decision to cancel its registration because of safety concerns.",
-      "source": "新西兰广播电台教育",
-      "url": "https://www.rnz.co.nz/news/education/3255482/gloriavale-families-consider-education-options-as-christian-school-closes",
-      "category": "全球教育快讯",
-      "region": "新西兰",
-      "published": "2026-12-18",
-      "source_type": "媒体与行业",
-      "title_zh": "基督教学校关闭后格洛丽亚维尔家庭考虑教育选择",
-      "summary_zh": "高等法院驳回了格洛丽亚维尔基督教学校的司法审查申请后，格洛丽亚维尔基督教学校将于周五关闭，教育局局长出于安全考虑取消其注册的决定生效。"
-    },
-    {
-      "title": "Is China at the forefront of a whole new era in international education?",
-      "summary": "China’s college-age population is still growing. There are roughly 80 million Chinese aged 18–22 in the country right now, and this number will continue to rise at a rate of about +2.3% annually over the next eight years. By 2034, the cohort will reach just over 91 million. Then it will plummet – and steeply.… The post Is China at the forefront of a whole new era in international education? appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/is-china-at-the-forefront-of-a-whole-new-era-in-international-education",
+      "title": "Higher education postcard: migration",
+      "summary": "This week’s card from Hugh Jones’ postbag was sent from overseas",
+      "source": "英国高教观察 Wonkhe",
+      "url": "https://wonkhe.com/blogs/higher-education-postcard-migration",
       "category": "教育行业研究",
-      "region": "全球",
+      "region": "英国",
       "published": "2026-12-18",
       "source_type": "媒体与行业",
-      "title_zh": "中国是否处于国际教育全新时代的前沿？",
-      "summary_zh": "中国的大学适龄人口仍在增长。目前中国18-22岁的人口大约有8000万，未来八年这一数字将以每年约+2.3%的速度继续增长。到 2034 年，这一群体将达到 9100 万以上。然后它就会直线下降——而且是急剧下降……这篇文章中国是否处于国际教育全新时代的前沿？首先出现在 ICEF Monitor-国际学生招生市场情报上。"
+      "title_zh": "高等教育明信片：移民",
+      "summary_zh": "本周休·琼斯邮袋中的卡片是从海外寄出的"
     },
     {
       "title": "HEPI’s last Debate Paper of the year brings together a series of book reviews",
@@ -314,148 +422,64 @@
       "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
     },
     {
-      "title": "Nilekani-led committee likely to suggest hybrid mode for NEET 2027",
-      "summary": "打开原文查看完整内容。",
-      "source": "印度快报教育",
-      "url": "https://indianexpress.com/article/education/nilekani-led-committee-likely-to-suggest-hybrid-mode-for-neet-2027-11009152",
+      "title": "Smith sisterhood: NUS student finds community at historic US women’s college",
+      "summary": "During her Student Exchange Programme (SEP) at Smith College in the United States, NUS College and Faculty of Science undergraduate Glenys Gracelynn Darmawan became part of a welcoming and empowering community that shaped her academic and personal journey, discovering new ways to learn and connecting with people from across the world.",
+      "source": "新加坡国立大学",
+      "url": "https://news.nus.edu.sg/smith-sisterhood-nus-student-finds-community-at-historic-us-womens-college",
       "category": "全球教育快讯",
-      "region": "印度",
+      "region": "新加坡",
       "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "Nilekani 领导的委员会可能会建议 NEET 2027 的混合模式",
-      "summary_zh": "打开原文查看完整内容。"
-    },
-    {
-      "title": "Providing evidence of good supervision in your tenure dossier",
-      "summary": "Highlighting career outcomes of your trainees reflects who you are as a supervisor and mentor. The post Providing evidence of good supervision in your tenure dossier appeared first on University Affairs .",
-      "source": "大学事务",
-      "url": "https://universityaffairs.ca/career-advice/providing-evidence-of-good-supervision-in-your-tenure-dossier",
-      "category": "全球教育快讯",
-      "region": "加拿大",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "在您的任期档案中提供良好监督的证据",
-      "summary_zh": "强调学员的职业成果反映了您作为主管和导师的身份。在你的任期档案中提供良好监督的证据的帖子首先出现在大学事务上。"
-    },
-    {
-      "title": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
-      "summary": "Recém-formados em medicina que ingressaram no curso por meio de programas de ações afirmativas ou que receberam bolsas de estudo do Programa Universidade para Todos (Prouni) superaram a média nacional de desempenho na edição do Exame Nacional de Avaliação da Formação Médica (Enamed) deste ano. O balanço que o Ministério da Educação (MEC) e o Instituto Nacional de Estudos e Pesquisas Educacionais (Inep) divulgaram nesta quarta-feira (16) aponta que 89% dos bolsistas do Prouni e 84% dos cotistas atingiram o desempenho mínimo exigido, enquanto a taxa média geral ficou em 73%. Notícias relacionada",
-      "source": "巴西国家通讯社教育",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026",
-      "category": "全球教育快讯",
-      "region": "巴西",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "ProUni 奖学金获得者和配额持有者在 Enamed 2026 中表现领先",
-      "summary_zh": "通过平权行动计划进入课程或获得全民大学计划 (Prouni) 奖学金的应届医学毕业生在今年的国家医学培训评估考试 (Enamed) 中超过了全国平均成绩。教育部（MEC）和国家教育研究中心（Inep）本周三（16日）公布的平衡显示，89%的Prouni奖学金获得者和84%的配额持有者达到了最低要求的表现，而总体平均率为73%。相关新闻"
-    },
-    {
-      "title": "Stockton Should Restore Segal’s Message",
-      "summary": "打开原文查看完整内容。",
-      "source": "Inside Higher Ed",
-      "url": "https://www.insidehighered.com/opinion/letters/2026/12/16/stockton-should-restore-segals-message",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "斯托克顿应该恢复西格尔的信息",
-      "summary_zh": "打开原文查看完整内容。"
-    },
-    {
-      "title": "一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
-      "summary": "中新网唐山12月17日电 题：一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750254.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
-      "summary_zh": "中新网唐山12月17日电 题：一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”"
-    },
-    {
-      "title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
-      "summary": "A teacher in Ohio said she made $3,000 in payments that her loan servicer now can’t find. A mental health advocate in Michigan said five student loan payments she made were never registered and she’s been waiting 18 months for a promised refund. A Massachusetts teacher said $5,000 was taken out of his bank account […] The post The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse appeared first on The Hechinger Report .",
-      "source": "赫金格教育报道",
-      "url": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "特朗普政府承诺修复学生贷款体系。借款人表示情况越来越糟",
-      "summary_zh": "俄亥俄州的一名教师表示，她支付了 3,000 美元，但她的贷款服务机构现在找不到她的付款信息。密歇根州的一位心理健康倡导者表示，她支付的五笔学生贷款从未登记，她已经等待了 18 个月才收到承诺的退款。马萨诸塞州一名教师表示，他的银行账户中被提取了 5,000 美元 [...] 特朗普政府承诺修复学生贷款系统。借款人表示情况正在变得更糟，这一消息首先出现在《赫钦格报告》上。"
-    },
-    {
-      "title": "House lawmakers pass amended Protect College Sports Act",
-      "summary": "The Senate, which intends to adjourn on Friday, has little time to review the House’s changes and vote on the bill.",
-      "source": "Higher Ed Dive",
-      "url": "https://www.highereddive.com/news/house-lawmakers-pass-amended-protect-college-sports-act/886116",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "众议院议员通过修订后的《保护大学体育法》",
-      "summary_zh": "参议院打算周五休会，几乎没有时间审查众议院的变化并对该法案进行投票。"
-    },
-    {
-      "title": "Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC",
-      "summary": "The Federal Trade Commission said Google violated a children’s privacy law in integrating Gemini into Google Search without parental consent.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/schools-and-parents-can-turn-off-ai-in-google-search-under-1b-settlement/886084",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "学校和家长可以在与 FTC 达成 10 亿美元和解后关闭 Google 搜索中的 AI",
-      "summary_zh": "美国联邦贸易委员会表示，谷歌在未经家长同意的情况下将 Gemini 整合到谷歌搜索中，违反了儿童隐私法。"
-    },
-    {
-      "title": "Winter Vacations Announced for Private Schools and Colleges in Islamabad",
-      "summary": "Private schools and colleges across Islamabad will observe winter vacations from December 25, 2026, to January 1, 2027, with classes … Read More The post Winter Vacations Announced for Private Schools and Colleges in Islamabad appeared first on ProPakistani .",
-      "source": "巴基斯坦教育资讯",
-      "url": "https://propakistani.pk/2026/12/17/winter-vacations-announced-for-private-schools-and-colleges-in-islamabad-2",
-      "category": "全球教育快讯",
-      "region": "巴基斯坦",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "伊斯兰堡私立学校和学院宣布寒假",
-      "summary_zh": "伊斯兰堡各地的私立学校和学院将于 2026 年 12 月 25 日至 2027 年 1 月 1 日放寒假，并上课……阅读更多 伊斯兰堡私立学校和学院宣布寒假的帖子首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "The Top 20 Education Next Articles of 2026",
-      "summary": "“Techlash” in classrooms, exposing inane edu-fads, and rediscovering what works well in education draw readers’ interest The post The Top 20 <em>Education Next</em> Articles of 2026 appeared first on Education Next .",
-      "source": "Education Next",
-      "url": "https://www.educationnext.org/top-20-education-next-articles-2026",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "2026 年 20 强教育下一篇文章",
-      "summary_zh": "课堂上的“Techlash”、揭露愚蠢的教育时尚以及重新发现教育领域的有效方法吸引了读者的兴趣 2026 年《Education Next》前 20 篇文章首先出现在 Education Next 上。"
-    },
-    {
-      "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
-      "summary": "Assignments that stretch student thinking must change at the pace of technology.",
-      "source": "EdSurge",
-      "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "source_type": "媒体与行业",
-      "title_zh": "阅读和写作之后：为什么论文总是其他东西的代理",
-      "summary_zh": "拓展学生思维的作业必须随着技术的步伐而改变。"
-    },
-    {
-      "title": "MIT Early Action Decisions Now Available Online",
-      "summary": "MIT Early Action admissions decisions for the Class of 2031 have been posted to the application portal. However, due to circumstances beyond our control, not everyone able to login to see them at the moment. Read more here about the current Slate outage here. Your decisions have been released by us, and we know that […]",
-      "source": "麻省理工本科招生博客",
-      "url": "https://mitadmissions.org/blogs/entry/mit-early-action-decisions-now-available-online-2026",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-16",
       "source_type": "院校发布",
-      "title_zh": "麻省理工学院早期行动决定现已在线提供",
-      "summary_zh": "麻省理工学院早期行动 2031 届毕业生的录取决定已发布到申请门户上。然而，由于我们无法控制的情况，目前并非所有人都能登录查看它们。在此处阅读有关当前 Slate 中断的更多信息。我们已发布您的决定，我们知道 [...]"
+      "title_zh": "史密斯姐妹情谊：新加坡国立大学学生在历史悠久的美国女子学院找到社区",
+      "summary_zh": "在美国史密斯学院的学生交换计划 (SEP) 期间，新加坡国立大学学院和理学院的本科生 Glenys Gracelynn Darmawan 成为了一个热情好客、充满力量的社区的一部分，这个社区塑造了她的学术和个人旅程，发现了学习和与世界各地的人们联系的新方法。"
+    },
+    {
+      "title": "Statutory guidance: Key stage 2 teacher assessment guidance",
+      "summary": "Guidance for schools and local authorities involved in the administration and moderation of statutory key stage 2 (KS2) teacher assessment.",
+      "source": "英格兰考试与评估署 STA",
+      "url": "https://www.gov.uk/government/publications/key-stage-2-teacher-assessment-guidance",
+      "category": "考试与测评",
+      "region": "英国",
+      "published": "2026-12-17",
+      "source_type": "官方发布",
+      "title_zh": "法定指导：关键阶段2教师评估指导",
+      "summary_zh": "为参与管理和调节法定关键阶段 2 (KS2) 教师评估的学校和地方当局提供指南。"
+    },
+    {
+      "title": "Official Statistics: Early-in-year student withdrawal notifications: academic year 2018/19 to 2026/27",
+      "summary": "In year statistics on the number of notifications of student withdrawals provided to SLC by HEPs for the purpose of student finance in AY 18/19 to 26/27",
+      "source": "英国学生贷款公司 SLC",
+      "url": "https://www.gov.uk/government/statistics/early-in-year-student-withdrawal-notifications-academic-year-201819-to-202627",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-17",
+      "source_type": "官方发布",
+      "title_zh": "官方统计：年初学生退学通知：2018/19 学年至 2026/27 学年",
+      "summary_zh": "18/19 至 26/27 年度 HEP 出于学生资助目的向 SLC 提供的学生退学通知数量的年度统计数据"
+    },
+    {
+      "title": "Nick Peacey (1942–2026): an appreciation from family and colleagues",
+      "summary": "17 December 2026 By Sarah, Caroline & Lindy Peacey, Gill Brackenbury, Nicola Grove, Jane Hurry, with contributions from John Bayley, Tony Charman, Rob Hale, Brahm Norwich and Nigel Wright Nick Peacey was a truly extraordinary man who quietly changed the worlds he touched. One lifelong commitment for him was improving life chances for vulnerable children and […]",
+      "source": "伦敦大学学院教育与社会研究所",
+      "url": "https://blogs.ucl.ac.uk/ioe/2026/12/17/nick-peacey-1942-2026-an-appreciation-from-family-and-colleagues",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-17",
+      "source_type": "院校发布",
+      "title_zh": "尼克·皮西（1942-2026）：来自家人和同事的赞赏",
+      "summary_zh": "2026 年 12 月 17 日 作者：Sarah、Caroline & Lindy Peacey、Gill Brackenbury、Nicola Grove、Jane Hurry，John Bayley、Tony Charman、Rob Hale、Brahm Norwich 和 Nigel Wright 撰稿 Nick Peacey 是一位真正非凡的人，他悄悄地改变了他所触及的世界。他一生的一项承诺是改善弱势儿童的生活机会和[...]"
+    },
+    {
+      "title": "Developing a renewed area SEND inspection framework",
+      "summary": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND). A decade on, we are beginning work to develop a …",
+      "source": "英格兰教育标准局督学博客",
+      "url": "https://educationinspection.blog.gov.uk/2026/12/17/developing-a-renewed-area-send-inspection-framework",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-17",
+      "source_type": "官方发布",
+      "title_zh": "制定新的区域 SEND 检查框架",
+      "summary_zh": "自 Ofsted 和护理质量委员会 (CQC) 开始检查当地合作伙伴对有特殊教育需求和/或残疾的儿童和青少年 (SEND) 的支持情况以来，已有 10 年了。十年过去了，我们开始致力于开发……"
     },
     {
       "title": "第二個港澳愛國主義教育基地設立",
@@ -470,6 +494,42 @@
       "summary_zh": "政務司司長陳國基今早在陝西省的延安革命紀念館，出席設立第二個港澳青少年愛國主義教育基地儀式。他在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持。 &nbsp; 他致辭時又提到，今年是紅軍長征勝利90周年，長征精神啟迪了大家，只要方向明確、意志堅定、不屈不撓、腳踏實地，依靠人民群眾，就能解決各種問題，戰勝一切挑戰。他說，長征精神放在今天的香港社會，也具有深刻的現實意義。 &nbsp; 陳國基指，香港正處於由治及興的關鍵節點。特區政府出台了香港首個五年規劃，未來五年香港會主動、全面對接國家十五五規劃，把握國家發展機遇，融入和服務國家發展大局。同時，特區政府也會進一步深化愛國主義教育、國民教育、國家安全教育，以及價值觀教育，培育德才兼備、愛國愛港、具文化自信、正確價值觀，以及世界視野的下一代。 &nbsp; 出席儀式的嘉賓包括中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任章冬梅；陝西省委常委、延安市委書記王海鵬等。政制及內地事務局局長謝小華和教育局局長蔡若蓮也有出席儀式。 &nbsp; 儀式後，陳國基和參與儀式的香港學生一同參觀延安革命紀念館內展品並互動交流。這批來自四所中學的學生，於本月15日至18日參加由教育局安排的西安、延安歷史文化探索交流團。 &nbsp; 陳國基寄語學生，在參觀延安革命紀念館、楊家嶺革命舊址等地時，親身感受當年中共中央如何在簡樸和艱苦"
     },
     {
+      "title": "Update following release of recommendations from Advisory Council on Rights, Equality and Inclusion",
+      "summary": "Universities Canada thanks Minister Miller and the Advisory Council on Rights, Equality and Inclusion for their work and the recommendations released today. We welcome the government’s continued engagement on the recommendations Universities Canada put forward […] The post Update following release of recommendations from Advisory Council on Rights, Equality and Inclusion appeared first on Universities Canada .",
+      "source": "加拿大大学协会",
+      "url": "https://univcan.ca/news/update-following-release-of-recommendations-from-advisory-council-on-rights-equality-and-inclusion",
+      "category": "全球教育快讯",
+      "region": "加拿大",
+      "published": "2026-12-16",
+      "source_type": "考试与研究机构",
+      "title_zh": "权利、平等和包容咨询委员会发布建议后的更新",
+      "summary_zh": "加拿大大学协会感谢米勒部长和权利、平等和包容咨询委员会的工作和今天发布的建议。我们欢迎政府继续参与加拿大大学联盟提出的建议[…]权利、平等和包容咨询委员会发布建议后的更新帖子首先出现在加拿大大学联盟上。"
+    },
+    {
+      "title": "CBIE and APAG Launch Inclusive Local Governance Project in Viet Nam",
+      "summary": "Ha Noi, Viet Nam, December 8, 2026 – CBIE, in partnership with the Academy of Public Administration and Governance (APAG) under the Ho Chi Minh National Academy of Politics (HCMA), officially launched... The post CBIE and APAG Launch Inclusive Local Governance Project in Viet Nam appeared first on Canadian Bureau for International Education .",
+      "source": "加拿大国际教育局 CBIE",
+      "url": "https://cbie.ca/cbie-and-apag-launch-inclusive-local-governance-project-in-viet-nam",
+      "category": "全球教育快讯",
+      "region": "加拿大",
+      "published": "2026-12-16",
+      "source_type": "考试与研究机构",
+      "title_zh": "CBIE 和 APAG 在越南启动包容性地方治理项目",
+      "summary_zh": "越南河内，2026 年 12 月 8 日 – CBIE 与胡志明国家政治学院 (HCMA) 下属的公共行政与治理学院 (APAG) 合作，正式启动... CBIE 和 APAG 在越南启动包容性地方治理项目后，首先出现在加拿大国际教育局。"
+    },
+    {
+      "title": "New Zealand's 2027 Rhodes Scholars announced",
+      "summary": "New Zealand’s 2027 Rhodes Scholars will build on their exceptional academic skills in law, policy and science in their time at the University of Oxford. Karaitiana Dennison, Seamus Lohrey and E Wen Wong were recently announced as winners of one of the most prestigious academic scholarships in the world. Karaitiana Dennison, Seamus Lohrey and E Wen Wong Karaitiana Dennison Ngāti Hauā, Raukawa, Tūwharetoa, Waitaha-a-Hei Karaitiana (Christian) Dennison plans to use his time at Oxford to complete a MPhil in Development Studies, developing analytical tools needed to lead New Zealand's next era of M",
+      "source": "新西兰大学协会",
+      "url": "https://www.universitiesnz.ac.nz/latest-news-and-publications/new-zealands-2027-rhodes-scholars-announced",
+      "category": "全球升学申请",
+      "region": "新西兰",
+      "published": "2026-12-16",
+      "source_type": "考试与研究机构",
+      "title_zh": "新西兰2027年罗德学者名单公布",
+      "summary_zh": "新西兰 2027 届罗德学者将在牛津大学期间发挥他们在法律、政策和科学方面的卓越学术技能。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong 最近被宣布为世界上最负盛名的学术奖学金之一的获得者。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong Karaitiana Dennison Ngāti Hauā、Raukawa、Tūwharetoa、Waitaha-a-Hei Karaitiana (Christian) Dennison 计划利用他在牛津大学的时间完成发展研究硕士学位，开发领导新西兰下一个 M 时代所需的分析工具。"
+    },
+    {
       "title": "2026 Wrap-up: A year in review",
       "summary": "La entrada 2026 Wrap-up: A year in review se publicó primero en EURASHE .",
       "source": "欧洲高教研究",
@@ -482,40 +542,28 @@
       "summary_zh": "条目 2026 年总结：一年回顾首先出现在 EURASHE 上。"
     },
     {
-      "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
-      "summary": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boy The international childcare provider Bright Horizons funded the criminal defence of two men accused of sexually abusing children in its nurseries. Bright Horizons is Britain’s third-biggest nursery chain. It has faced criticism and increased regulatory scrutiny after the conviction of former nursery worker Vincent Chan, who sexually abused children at a Bright Horizons nursery in north London. Continue reading...",
-      "source": "英国卫报教育",
-      "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-      "category": "全球教育快讯",
-      "region": "英国",
+      "title": "New minor in Native American and Indigenous studies builds on growing academic, co-curricular and student programs",
+      "summary": "The new minor is the latest milestone in decades of work to expand scholarship, courses and faculty expertise.",
+      "source": "普林斯顿大学",
+      "url": "https://www.princeton.edu/news/2026/12/14/new-minor-native-american-and-indigenous-studies-builds-growing-academic-co",
+      "category": "全球升学申请",
+      "region": "美国",
       "published": "2026-12-15",
-      "source_type": "媒体与行业",
-      "title_zh": "揭露：主要儿童保育组织资助恋童癖工作人员的刑事辩护",
-      "summary_zh": "Bright Horizo​​ns 资助了两名被指控在其美国托儿所内性虐待儿童的男子的辩护，其中一名男子后来因虐待一名四岁男孩而被定罪 国际托儿服务提供商 Bright Horizo​​ns 资助了两名被指控在其托儿所内性虐待儿童的男子的刑事辩护。 Bright Horizo​​ns 是英国第三大育婴连锁店。前托儿所工作人员陈文森 (Vincent Chan) 在伦敦北部的 Bright Horizo​​ns 托儿所对儿童进行性虐待，该公司被定罪后，该公司面临批评和更严格的监管审查。继续阅读..."
+      "source_type": "院校发布",
+      "title_zh": "美洲原住民和土著研究的新辅修课程建立在不断发展的学术、课外活动和学生项目的基础上",
+      "summary_zh": "新的辅修课程是几十年来扩大奖学金、课程和教师专业知识的最新里程碑。"
     },
     {
-      "title": "MYEFO cuts school disability funding",
-      "summary": "In the latest MYEFO, the government said it was looking for savings of $387.6 million on top of the $463 million announced in the May budget, as a survey reveals the depth of existing issues.",
-      "source": "澳大利亚教育评论",
-      "url": "https://www.educationreview.com.au/2026/12/myefo-cuts-school-disability-funding",
-      "category": "全球教育快讯",
-      "region": "澳大利亚",
-      "published": "2026-12-15",
-      "source_type": "媒体与行业",
-      "title_zh": "MYEFO 削减学校残疾资助",
-      "summary_zh": "在最新的 MYEFO 中，政府表示，由于一项调查揭示了现有问题的严重性，在 5 月份预算中宣布的 4.63 亿美元基础上，它正在寻求节省 3.876 亿美元。"
-    },
-    {
-      "title": "What do Cambridge’s new AI principles mean for schools?",
-      "summary": "Cambridge's new Principles for the Responsible Use of AI in Education aim to protect the productive struggle that real learning depends on, and prioritise educational purpose over technology. We spoke to Jane Mann, Chief Education Officer at Cambridge and co-author of the principles, to explore what they mean in practice for teachers and school leaders.",
-      "source": "剑桥国际教育博客",
-      "url": "https://blog.cambridgeinternational.org/what-do-cambridges-new-ai-principles-mean-for-schools",
+      "title": "A career in Canada starts with your experience, supported by the CMA Newcomer Bursary sponsored by TD",
+      "summary": "If you have lived in Canada for less than four years, you may be eligible for a 100 per cent grant on course fees for the Chartered Marketer program and the Marketing in Canada Certificate Course. “Moving to a new country and building a career here comes with many new expenses and uncertainties.” Bursary recipient […] The post A career in Canada starts with your experience, supported by the CMA Newcomer Bursary sponsored by TD appeared first on WES .",
+      "source": "世界教育服务 WES",
+      "url": "https://www.wes.org/resource-library/blog/credential-advice/a-career-in-canada-starts-with-your-experience-supported-by-the-cma-newcomer-bursary-sponsored-by-td",
       "category": "全球教育快讯",
       "region": "全球",
-      "published": "2026-12-14",
+      "published": "2026-12-15",
       "source_type": "考试与研究机构",
-      "title_zh": "剑桥的新人工智能原则对学校意味着什么？",
-      "summary_zh": "剑桥大学《在教育中负责任地使用人工智能的新原则》旨在保护真正学习所依赖的富有成效的斗争，并将教育目的置于技术之上。我们采访了剑桥大学首席教育官、这些原则的合著者 Jane Mann，探讨这些原则对教师和学校领导的实践意义。"
+      "title_zh": "在加拿大的职业生涯始于您的经验，并得到道明 (TD) 赞助的 CMA 新人助学金的支持",
+      "summary_zh": "如果您在加拿大居住的时间少于四年，您可能有资格获得特许营销人员计划和加拿大营销证书课程 100% 的课程费用补助。 “搬到一个新的国家并在这里建立职业生涯会带来许多新的费用和不确定性。”助学金获得者 [...] 加拿大的职业生涯始于您的经验，由 TD 赞助的 CMA 新人助学金支持，该帖子首先出现在 WES 上。"
     },
     {
       "title": "2027 EA Totals and Out-of-State Decisions",
@@ -542,64 +590,16 @@
       "summary_zh": "打开原文查看完整内容。"
     },
     {
-      "title": "Teaching Strategies for New Generations of University Students",
-      "summary": "Nancy Hernández García shares teaching strategies to address the educational challenges of new generations of university students, strengthen their communication and writing skills, promote autonomous learning, and contribute to their retention in university. The post Teaching Strategies for New Generations of University Students appeared first on Observatory - Institute for the Future of Education .",
-      "source": "拉美教育观察",
-      "url": "https://observatory.tec.mx/edu-news/teaching-strategies-for-new-generations-of-university-students",
-      "category": "全球教育快讯",
-      "region": "拉丁美洲",
-      "published": "2026-12-11",
-      "source_type": "媒体与行业",
-      "title_zh": "新一代大学生的教学策略",
-      "summary_zh": "南希·埃尔南德斯·加西亚分享了教学策略，以应对新一代大学生的教育挑战，加强他们的沟通和写作技能，促进自主学习，并为他们留在大学做出贡献。 《新一代大学生的教学策略》一文首先发表在未来教育观察研究所上。"
-    },
-    {
-      "title": "Changes to early years, further education and skills, independent schools, and initial teacher education inspections",
-      "summary": "Following our announcement of changes to inspections of state-funded schools, Ofsted can now clarify how these changes will also affect inspections of early years providers, further education and skills settings, and providers of initial teacher education.",
-      "source": "英格兰教育标准局 Ofsted",
-      "url": "https://www.gov.uk/government/news/changes-to-early-years-further-education-and-skills-independent-schools-and-initial-teacher-education-inspections",
-      "category": "全球教育快讯",
+      "source": "英国大学招生服务中心 UCAS",
       "region": "英国",
+      "url": "https://www.ucas.com/corporate/news-and-key-documents/news/uk-18-year-old-entry-rate-dips-despite-rising-number-of-university-and-college-acceptances",
+      "title": "UK 18-year-old entry rate dips despite rising number of university and college acceptances",
+      "summary": "",
       "published": "2026-12-10",
       "source_type": "官方发布",
-      "title_zh": "早期教育、继续教育和技能、私立学校以及初始教师教育检查的变化",
-      "summary_zh": "在我们宣布对国家资助学校的检查进行更改后，Ofsted 现在可以澄清这些更改将如何影响对早期教育提供者、继续教育和技能设置以及初始教师教育提供者的检查。"
-    },
-    {
-      "title": "A love letter to learning",
-      "summary": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
-      "source": "MIT 教育教学",
-      "url": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-10",
-      "source_type": "院校发布",
-      "title_zh": "一封写给学习的情书",
-      "summary_zh": "麻省理工学院一年级学生斯嘉丽·吉特尔森 (Scarlet Gitelson) 表示，学院的免费开放课程材料在吸引她来到校园方面发挥了重要作用。"
-    },
-    {
-      "title": "#YourStoryCounts: How did Bangladesh transform girls’ education and reduce out of school rates?",
-      "summary": "This is the story of Bangladesh, where targeted policies and changing economic opportunities have helped transform participation over the past three decades. Girls, in particular, have made remarkable gains, with more young women now completing secondary education than ever before, catching up with boys in upper secondary and overtaking them in lower secondary. As we […] The post #YourStoryCounts: How did Bangladesh transform girls’ education and reduce out of school rates? appeared first on World Education Blog .",
-      "source": "联合国教科文组织全球教育监测报告",
-      "url": "https://world-education-blog.org/2026/12/09/yourstorycounts-how-did-bangladesh-transform-girls-education-and-reduce-out-of-school-rates",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-09",
-      "source_type": "考试与研究机构",
-      "title_zh": "#YourStoryCounts：孟加拉国如何改变女童教育并降低辍学率？",
-      "summary_zh": "这就是孟加拉国的故事，过去三十年来，有针对性的政策和不断变化的经济机会帮助改变了参与程度。尤其是女孩，取得了显着的进步，现在完成中学教育的年轻女性比以往任何时候都多，在高中阶段赶上了男孩，并在初中阶段超过了男孩。正如我们[...]帖子#YourStoryCounts：孟加拉国如何改变女孩的教育并降低失学率？首先出现在世界教育博客上。"
-    },
-    {
-      "title": "Why I Gave Up My Dream of Becoming a Pilot To Become A Teacher With Peter Taylor",
-      "summary": "Reading Time: < 1 minute Leisa Grace Wilson sits down with Peter Taylor, principal of Raha International School Khalifa City Campus, to talk about the real moments that shape a leader, from growing up in […] The post Why I Gave Up My Dream of Becoming a Pilot To Become A Teacher With Peter Taylor appeared first on Teach Middle East Magazine .",
-      "source": "海湾教育杂志",
-      "url": "https://teachmiddleeastmag.com/why-i-gave-up-my-dream-of-becoming-a-pilot-to-become-a-teacher-with-peter-taylor",
-      "category": "国际学校情报",
-      "region": "中东",
-      "published": "2026-12-06",
-      "source_type": "媒体与行业",
-      "title_zh": "为什么我放弃成为飞行员的梦想而成为彼得·泰勒的老师",
-      "summary_zh": "阅读时间：< 1 分钟 莱莎·格雷斯·威尔逊 (Leisa Grace Wilson) 与拉哈国际学校哈利法城校区校长彼得·泰勒 (Peter Taylor) 坐在一起，谈论塑造领导者的真实时刻，从成长于 […] 这篇文章《为什么我放弃成为飞行员的梦想，与彼得·泰勒 (Peter Taylor) 一起成为一名教师》一文首先出现在《中东教学》杂志上。"
+      "category": "全球升学申请",
+      "title_zh": "尽管大学和学院录取数量不断增加，英国 18 岁青少年入学率却下降",
+      "summary_zh": ""
     }
   ],
   "sources": [
@@ -799,16 +799,21 @@
     }
   ],
   "collection": {
-    "feed_count": 45,
-    "successful_feed_count": 44,
-    "page_count": 2,
-    "successful_page_count": 1,
-    "collected_count": 983,
-    "unique_count": 976,
+    "feed_count": 68,
+    "successful_feed_count": 63,
+    "page_count": 5,
+    "successful_page_count": 3,
+    "collected_count": 1514,
+    "unique_count": 1504,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
-      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
+      "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
+      "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
+      "欧洲高教研究: TimeoutError: The read operation timed out",
+      "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
+      "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
