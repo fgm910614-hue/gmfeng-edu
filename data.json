@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:42:16+00:00",
+  "updated": "2026-12-18T05:34:41+00:00",
   "items": [
     {
       "title": "2026: A year of preparing learners for a changing world",
@@ -108,18 +108,6 @@
       "source_type": "官方发布",
       "title_zh": "政策文件：上议院生命计算委员会：政府的回应",
       "summary_zh": "政府对上议院生命计算委员会的“让它变得重要”报告中建议的回应。"
-    },
-    {
-      "title": "Official Statistics: Stability measures for children looked after in England: 2026",
-      "summary": "Statistics on the stability of Children Looked After (CLA) in their placement and in their professional support, for CLA on 31 March 2026.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/statistics/announcements/stability-measures-for-children-looked-after-in-england-2026",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-18",
-      "source_type": "官方发布",
-      "title_zh": "官方统计数据：英格兰照顾儿童的稳定措施：2026 年",
-      "summary_zh": "2026 年 3 月 31 日 CLA 的安置和专业支持稳定性统计数据。"
     },
     {
       "title": "There is a lot for the sector to consider in the ten year plan",
@@ -338,16 +326,16 @@
       "summary_zh": "这家私营机构的结构性赤字远高于本财年的最初预测，因为它正在努力应对医疗成本上升和收入短缺的问题。"
     },
     {
-      "title": "Higher education postcard: migration",
-      "summary": "This week’s card from Hugh Jones’ postbag was sent from overseas",
-      "source": "英国高教观察 Wonkhe",
-      "url": "https://wonkhe.com/blogs/higher-education-postcard-migration",
-      "category": "教育行业研究",
-      "region": "英国",
+      "title": "The K-12 Dive Awards for 2026",
+      "summary": "Whether they’re overseeing meteoric turnarounds, delivering supports, or building community, these leaders are setting the standard in K-12.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/the-k-12-dive-awards-for-2026/886220",
+      "category": "国际学校情报",
+      "region": "美国",
       "published": "2026-12-18",
       "source_type": "媒体与行业",
-      "title_zh": "高等教育明信片：移民",
-      "summary_zh": "本周休·琼斯邮袋中的卡片是从海外寄出的"
+      "title_zh": "2026 年 K-12 潜水奖",
+      "summary_zh": "无论是监督快速转变、提供支持还是建设社区，这些领导者都在制定 K-12 的标准。"
     },
     {
       "title": "HEPI’s last Debate Paper of the year brings together a series of book reviews",
@@ -528,6 +516,18 @@
       "source_type": "考试与研究机构",
       "title_zh": "新西兰2027年罗德学者名单公布",
       "summary_zh": "新西兰 2027 届罗德学者将在牛津大学期间发挥他们在法律、政策和科学方面的卓越学术技能。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong 最近被宣布为世界上最负盛名的学术奖学金之一的获得者。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong Karaitiana Dennison Ngāti Hauā、Raukawa、Tūwharetoa、Waitaha-a-Hei Karaitiana (Christian) Dennison 计划利用他在牛津大学的时间完成发展研究硕士学位，开发领导新西兰下一个 M 时代所需的分析工具。"
+    },
+    {
+      "source": "广东省教育考试院",
+      "region": "大湾区",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_4994747.html",
+      "title": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
+      "summary": "",
+      "published": "2026-12-16",
+      "source_type": "官方发布",
+      "category": "考试与测评",
+      "title_zh": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
+      "summary_zh": ""
     },
     {
       "title": "2026 Wrap-up: A year in review",
@@ -800,20 +800,16 @@
   ],
   "collection": {
     "feed_count": 68,
-    "successful_feed_count": 63,
+    "successful_feed_count": 66,
     "page_count": 5,
-    "successful_page_count": 3,
-    "collected_count": 1514,
-    "unique_count": 1504,
+    "successful_page_count": 4,
+    "collected_count": 1392,
+    "unique_count": 1382,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
-      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
-      "欧洲高教研究: TimeoutError: The read operation timed out",
-      "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
-      "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
