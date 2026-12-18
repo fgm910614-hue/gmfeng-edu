@@ -20,6 +20,30 @@ USER_AGENT = "GMFENG-EDU-Intelligence/1.2 (+https://edu.gmfeng.com)"
 TIMEOUT = 10
 
 FEEDS = [
+    {"name": "新加坡国立大学", "region": "新加坡", "url": "https://news.nus.edu.sg/feed/", "kind": "院校发布"},
+    {"name": "英格兰考试与评估署 STA", "region": "英国", "url": "https://www.gov.uk/government/organisations/standards-and-testing-agency.atom", "kind": "官方发布"},
+    {"name": "英国学生贷款公司 SLC", "region": "英国", "url": "https://www.gov.uk/government/organisations/student-loans-company.atom", "kind": "官方发布"},
+    {"name": "英国教育部新闻", "region": "英国", "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-education", "kind": "官方发布"},
+    {"name": "英国教育研究协会 BERA", "region": "英国", "url": "https://www.bera.ac.uk/feed", "kind": "考试与研究机构"},
+    {"name": "伦敦大学学院教育与社会研究所", "region": "英国", "url": "https://blogs.ucl.ac.uk/ioe/feed/", "kind": "院校发布"},
+    {"name": "英格兰教育标准局督学博客", "region": "英国", "url": "https://educationinspection.blog.gov.uk/feed/", "kind": "官方发布"},
+    {"name": "国际教育协会 IIE", "region": "全球", "url": "https://www.iie.org/feed/", "kind": "考试与研究机构"},
+    {"name": "美国教育测量委员会", "region": "美国", "url": "https://www.ncme.org/feed", "kind": "考试与研究机构"},
+    {"name": "普林斯顿大学", "region": "美国", "url": "https://www.princeton.edu/feed", "kind": "院校发布"},
+    {"name": "哈佛大学新闻处", "region": "美国", "url": "https://news.harvard.edu/gazette/feed/", "kind": "院校发布"},
+    {"name": "斯坦福大学", "region": "美国", "url": "https://news.stanford.edu/feed/", "kind": "院校发布"},
+    {"name": "塔夫茨大学本科招生博客", "region": "美国", "url": "https://admissions.tufts.edu/blogs/inside-admissions/rss/", "kind": "院校发布"},
+    {"name": "加拿大大学协会", "region": "加拿大", "url": "https://univcan.ca/feed/", "kind": "考试与研究机构"},
+    {"name": "加拿大国际教育局 CBIE", "region": "加拿大", "url": "https://cbie.ca/feed/", "kind": "考试与研究机构"},
+    {"name": "滑铁卢大学", "region": "加拿大", "url": "https://uwaterloo.ca/news/news/news.xml", "kind": "院校发布"},
+    {"name": "澳大利亚八校联盟", "region": "澳大利亚", "url": "https://go8.edu.au/feed/", "kind": "考试与研究机构"},
+    {"name": "澳大利亚教育研究协会", "region": "澳大利亚", "url": "https://blog.aare.edu.au/feed/", "kind": "考试与研究机构"},
+    {"name": "新西兰大学协会", "region": "新西兰", "url": "https://www.universitiesnz.ac.nz/rss.xml", "kind": "考试与研究机构"},
+    {"name": "欧洲大学基金会", "region": "欧洲", "url": "https://uni-foundation.eu/feed/", "kind": "考试与研究机构"},
+    {"name": "世界教育服务 WES", "region": "全球", "url": "https://www.wes.org/feed/", "kind": "考试与研究机构"},
+    {"name": "英国教育国际媒体 EL Gazette", "region": "全球", "url": "https://www.elgazette.com/feed/", "kind": "媒体与行业"},
+    {"name": "加拿大高教观察 HESA", "region": "加拿大", "url": "https://higheredstrategy.com/feed/", "kind": "媒体与行业"},
+
     {"name": "英格兰考试监管局 Ofqual", "region": "英国", "url": "https://www.gov.uk/government/organisations/ofqual.atom"},
     {"name": "英格兰教育标准局 Ofsted", "region": "英国", "url": "https://www.gov.uk/government/organisations/ofsted.atom"},
     {"name": "英国教育部教育博客", "region": "英国", "url": "https://educationhub.blog.gov.uk/feed/"},
@@ -70,6 +94,13 @@ FEEDS = [
 
 # These organisations publish international-school market intelligence and school-network news.
 # Their public article pages are collected directly because a stable public RSS endpoint is not exposed.
+BULLETINS = [
+    dict(name='教育部新闻通稿', region='中国内地', url='https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/'),
+    dict(name='广东省教育考试院', region='大湾区', url='https://eea.gd.gov.cn/tzgg/'),
+    dict(name='英国大学招生服务中心 UCAS', region='英国', url='https://www.ucas.com/corporate/news-and-key-documents/news'),
+]
+KINDS = {f['name']:f['kind'] for f in FEEDS if 'kind' in f}
+KINDS.update({f['name']:'官方发布' for f in BULLETINS})
 HTML_PAGES = [
     {
         "name": "ISC Research",
@@ -156,8 +187,8 @@ def relevant(x):
     name, title = x['source'], x['title']
     if name == 'UK Visas and Immigration':
         return bool(re.search(r'student|graduate visa|study visa|education sponsor|child student',title,re.I))
-    if name in ('UBC 大学新闻','剑桥大学','加州大学伯克利分校'):
-        return bool(re.search(r'\b(students?|admissions?|tuition|applicants?|scholarships?|undergraduate|curriculum|teaching|higher education|financial aid)\b', title,re.I))
+    if name in ('UBC 大学新闻','剑桥大学','加州大学伯克利分校','新加坡国立大学','普林斯顿大学','哈佛大学新闻处','斯坦福大学','滑铁卢大学'):
+        return bool(re.search(r'\b(students?|admissions?|tuition|applicants?|scholarships?|undergraduate|graduate admissions|enrolment|fellowship|bursary|curriculum|teaching|higher education|financial aid)\b', title,re.I))
     if name=='香港政府新闻网·教育与就业':
         return bool(re.search('學|教育|課程|院校|考試|文憑|升讀|教師',title))
     return not re.search('board meetings|transparency data:|corporate report:|meet (our|the team)|^meet [A-Z]|procurement|spending over|staff structure',title,re.I)
@@ -165,6 +196,10 @@ def relevant(x):
 def classify(title, summary, source=""):
     text = (title + " " + summary).lower()
     source_lower = source.lower()
+    if 'UCAS' in source or '本科招生博客' in source:
+        return '全球升学申请'
+    if source in ('广东省教育考试院','英格兰考试与评估署 STA','美国教育测量委员会'):
+        return '考试与测评'
     if '招生办' in source or '本科招生' in source or re.search('招生|收生|入學|入学|申請入讀|admissions deadline|early action|university applications?',title,re.I):
         return "全球升学申请"
     if 'Ofqual' in source or re.search('文憑試|考試|評核',title):
@@ -323,7 +358,25 @@ def fetch_url(url):
     with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
         return response.read(5_000_000)
 
+def bulletin_entries(page, raw):
+    text = raw.decode('utf-8',errors='replace')
+    base = page['url']
+    if 'ucas.com' in base:
+        pattern = r'<h3[^>]*>\s*<a href="([^"]+)"[^>]*>([^<]+)</a></h3>\s*<p[^>]*><time datetime="([^"]+)"'
+    else:
+        pattern = r'<li[^>]*>\s*<a [^>]*href="([^"]+)"[^>]*>((?:(?!</a>).)+)</a>\s*<span[^>]*>([0-9-]+)</span>'
+    entries=[]
+    for href, label, date in re.findall(pattern,text,re.S|re.I):
+        url=urljoin(base,unescape(href))
+        day=published_date(date)
+        if 5 <= len(clean(label)) <= 240 and day and urlsplit(url).netloc==urlsplit(base).netloc and url.startswith('https://'):
+            entries.append(dict(source=page['name'],region=page['region'],url=url,
+                                title=clean(label),summary='',published=day))
+    return entries
+
 def collect_html_page(page):
+    if page in BULLETINS:
+        return bulletin_entries(page,fetch_url(page['url']))
     page_url = page["url"]
     parser = LinkCollector()
     parser.feed(fetch_url(page_url).decode("utf-8", errors="replace"))
@@ -419,7 +472,7 @@ def balanced(items):
     # Reserve space for recent primary sources before high-volume feeds.
     for group in by_source.values():
         article = group[0]
-        if article['source_type'] in ('官方发布','院校发布','考试与研究机构') and article['published'] >= (today - timedelta(days=7)).isoformat():
+        if article['source_type'] in ('官方发布','院校发布','考试与研究机构') and article['published'] >= (cutoff if article['source'] in {b['name'] for b in BULLETINS} else (today - timedelta(days=7)).isoformat()):
             add(article)
     # Give same-day reports priority, rotating publishers before backfilling.
     for i in range(6):
@@ -460,9 +513,10 @@ def main():
             print(f"[WARN] {feed['name']}: {type(exc).__name__}: {exc}")
 
     successful_pages = 0
-    for page in HTML_PAGES:
+    for page in BULLETINS + HTML_PAGES:
         try:
             entries = collect_html_page(page)
+            if not entries: raise ValueError("No dated announcements")
             collected.extend(entries)
             successful_pages += 1
             print(f"[OK] {page['name']} public page: {len(entries)} entries")
@@ -496,7 +550,7 @@ def main():
             kind='考试与研究机构'
         else:
             kind='媒体与行业'
-        item['source_type']=kind
+        item['source_type']=KINDS.get(name,kind)
         item["category"] = classify(item.get("title", ""), item.get("summary", ""), item.get("source", ""))
     previous = data.get("items", [])
     data["items"] = balanced(merged.values())
@@ -508,7 +562,7 @@ def main():
     data["collection"] = {
         "feed_count": len(FEEDS),
         "successful_feed_count": successful_feeds,
-        "page_count": len(HTML_PAGES),
+        "page_count": len(HTML_PAGES)+len(BULLETINS),
         "successful_page_count": successful_pages,
         "collected_count": len(collected),
         "unique_count": len(unique),
