@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:55:10+00:00",
+  "updated": "2026-12-18T15:06:44+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -12,6 +12,19 @@
       "source_type": "官方发布",
       "category": "全球升学申请",
       "title_zh": "2027年全国硕士研究生招生考试各项工作准备就绪",
+      "summary_zh": ""
+    },
+    {
+      "source": "广东省教育考试院",
+      "region": "大湾区",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_5007137.html",
+      "title": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
+      "summary": "",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "category": "考试与测评",
+      "title_zh": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
       "summary_zh": ""
     },
     {
@@ -28,56 +41,41 @@
       "summary_zh": "国家学徒和继续教育成绩表。"
     },
     {
-      "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
-      "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
-      "source": "加州理工学院 Caltech",
-      "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
-      "category": "教育行业研究",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
-      "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
-    },
-    {
       "title": "Guidance: Register of licensed sponsors: students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
       "source": "UK Visas and Immigration",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
       "category": "全球教育快讯",
       "region": "英国",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "指导：许可赞助商名册：学生",
       "summary_zh": "获得许可在学生和儿童学生途径下资助移民学生的机构名单。"
     },
     {
-      "title": "Policy paper: Ofqual’s action plan for the prevention of qualification fraud",
-      "summary": "Ofqual sets out strengthened measures to find and tackle qualification fraud, aiming to stop people gaining certificates without doing the work to demonstrate their skills and knowledge.",
+      "title": "Qualification reform hub",
+      "summary": "Ofqual is working with government and the education sector to deliver significant changes to qualifications in England. You can find the latest updates here.",
       "source": "英格兰考试监管局 Ofqual",
-      "url": "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud",
+      "url": "https://www.gov.uk/guidance/qualification-reform-hub",
       "category": "考试与测评",
       "region": "英国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "政策文件：Ofqual 预防资格欺诈行动计划",
-      "summary_zh": "Ofqual 制定了强化措施来发现和解决资格欺诈问题，旨在阻止人们在没有完成证明其技能和知识的情况下获得证书。"
-    },
-    {
-      "title": "Statement from the Go8: Royal Commission on Antisemitism and Social Cohesion Final Report",
-      "summary": "The Group of Eight (Go8) is unequivocal in its commitment to combatting antisemitism and all forms of racism, and to ensuring our universities are safe and inclusive places for all students and staff. The Royal Commission has examined issues of profound importance to Australia, including the responsibility of universities to confront antisemitism and protect the safety and wellbeing of their communities.",
-      "source": "澳大利亚八校联盟",
-      "url": "https://go8.edu.au/go8-statement-royal-commission-on-antisemitism-and-social-cohesion-final-report",
-      "category": "全球教育快讯",
-      "region": "澳大利亚",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "八国集团声明：皇家反犹太主义和社会凝聚力委员会最终报告",
-      "summary_zh": "八国集团 (Go8) 明确致力于打击反犹太主义和一切形式的种族主义，并确保我们的大学为所有学生和教职员工提供安全和包容的场所。皇家委员会审查了对澳大利亚具有深远意义的问题，包括大学对抗反犹太主义和保护社区安全和福祉的责任。"
+      "source_type": "官方发布"
+    },
+    {
+      "title": "「家长智Net」最新推介：(影片)「玩乐充电站—为孩子成长与亲子关系充充电」家长讲座 -如何成为游戏引导者",
+      "summary": "打开原文查看完整内容。",
+      "source": "香港教育局",
+      "url": "https://www.edb.gov.hk/sc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261218.html",
+      "category": "全球教育快讯",
+      "region": "中国香港",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "「家长智Net」最新推介：(影片)「玩乐充电站—为孩子成长与亲子关系充充电」家长讲座 -如何成为游戏引导者",
+      "summary_zh": "打开原文查看完整内容。"
     },
     {
       "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
@@ -93,17 +91,28 @@
       "summary_zh": "英国首相启动了他的英国十年计划，从根本上改变了对年轻人的支持。"
     },
     {
-      "title": "Policy paper: House of Lords Numeracy for Life Committee: government response",
-      "summary": "The government's response to recommendations in the House of Lords Numeracy for Life Committee's 'Making it Count' report.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/house-of-lords-numeracy-for-life-committee-government-response",
-      "category": "全球教育快讯",
+      "title": "AI and coursework: how we can tackle this together",
+      "summary": "We're asking teachers to have an honest conversation with their students about coursework and AI, and we've built a toolkit that makes it easy.",
+      "source": "Ofqual 考试政策解读",
+      "url": "https://ofqual.blog.gov.uk/2026/11/18/ai-and-coursework-how-we-can-tackle-this-together",
+      "category": "考试与测评",
       "region": "英国",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "政策文件：上议院生命计算委员会：政府的回应",
-      "summary_zh": "政府对上议院生命计算委员会的“让它变得重要”报告中建议的回应。"
+      "source_type": "官方发布"
+    },
+    {
+      "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
+      "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
+      "source": "加州理工学院 Caltech",
+      "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
+      "category": "教育行业研究",
+      "region": "美国",
+      "published": "2026-12-18",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
+      "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
     },
     {
       "title": "Statutory guidance: Key stage 2 teacher assessment guidance",
@@ -132,6 +141,19 @@
       "summary_zh": "18/19 至 26/27 年度 HEP 出于学生资助目的向 SLC 提供的学生退学通知数量的年度统计数据"
     },
     {
+      "title": "Statement from the Go8: Royal Commission on Antisemitism and Social Cohesion Final Report",
+      "summary": "The Group of Eight (Go8) is unequivocal in its commitment to combatting antisemitism and all forms of racism, and to ensuring our universities are safe and inclusive places for all students and staff. The Royal Commission has examined issues of profound importance to Australia, including the responsibility of universities to confront antisemitism and protect the safety and wellbeing of their communities.",
+      "source": "澳大利亚八校联盟",
+      "url": "https://go8.edu.au/go8-statement-royal-commission-on-antisemitism-and-social-cohesion-final-report",
+      "category": "全球教育快讯",
+      "region": "澳大利亚",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "八国集团声明：皇家反犹太主义和社会凝聚力委员会最终报告",
+      "summary_zh": "八国集团 (Go8) 明确致力于打击反犹太主义和一切形式的种族主义，并确保我们的大学为所有学生和教职员工提供安全和包容的场所。皇家委员会审查了对澳大利亚具有深远意义的问题，包括大学对抗反犹太主义和保护社区安全和福祉的责任。"
+    },
+    {
       "title": "Every Skill is Now an AI Skill",
       "summary": "For many years, higher education has treated artificial intelligence as a specialised technical skill, often confined to dedicated AI units or discussed as an emerging technology topic. However, today’s reality is different. AI is no longer the responsibility of a single discipline, nor can universities afford to leave AI capability development to standalone subjects while […] The post Every Skill is Now an AI Skill appeared first on EduResearch Matters .",
       "source": "澳大利亚教育研究协会",
@@ -156,6 +178,17 @@
       "source_type": "考试与研究机构",
       "title_zh": "我们实际上想要维持什么？学生招生、区域能力和人才知识循环",
       "summary_zh": "本博客由埃塞克斯大学法滕·戈恩教授和西尔克·保尔曼教授撰写。教育部长露西·鲍威尔告诉议员们，副校长应该对大学的失业承担一定的责任。我们同意。大学领导和管理机构应该对他们批准的招聘预测和支出负责[…] 这篇文章我们实际上想维持什么？学生招生、区域能力和人才知识循环首先出现在HEPI上。"
+    },
+    {
+      "title": "What Is WES Digital Delivery?",
+      "summary": "As more organizations make use of secure digital records, we are introducing WES Digital Delivery. It is a new way for eligible applicants to receive, view, and share their credential evaluation online through a secure electronic transmission. This new experience gives applicants online access to their official evaluation report and provides a convenient way for […] The post What Is WES Digital Delivery? appeared first on WES .",
+      "source": "世界教育服务 WES",
+      "url": "https://www.wes.org/resource-library/blog/credential-advice/what-is-wes-digital-delivery",
+      "category": "全球教育快讯",
+      "region": "全球",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "考试与研究机构"
     },
     {
       "title": "Preparing for College: Keeping an Open Mind",
@@ -260,19 +293,6 @@
       "source_type": "官方发布",
       "title_zh": "第二個港澳愛國主義教育基地設立",
       "summary_zh": "政務司司長陳國基今早在陝西省的延安革命紀念館，出席設立第二個港澳青少年愛國主義教育基地儀式。他在儀式上致辭時感謝中央政府一直以來對香港特區政府推動愛國主義教育的支持。 &nbsp; 他致辭時又提到，今年是紅軍長征勝利90周年，長征精神啟迪了大家，只要方向明確、意志堅定、不屈不撓、腳踏實地，依靠人民群眾，就能解決各種問題，戰勝一切挑戰。他說，長征精神放在今天的香港社會，也具有深刻的現實意義。 &nbsp; 陳國基指，香港正處於由治及興的關鍵節點。特區政府出台了香港首個五年規劃，未來五年香港會主動、全面對接國家十五五規劃，把握國家發展機遇，融入和服務國家發展大局。同時，特區政府也會進一步深化愛國主義教育、國民教育、國家安全教育，以及價值觀教育，培育德才兼備、愛國愛港、具文化自信、正確價值觀，以及世界視野的下一代。 &nbsp; 出席儀式的嘉賓包括中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任章冬梅；陝西省委常委、延安市委書記王海鵬等。政制及內地事務局局長謝小華和教育局局長蔡若蓮也有出席儀式。 &nbsp; 儀式後，陳國基和參與儀式的香港學生一同參觀延安革命紀念館內展品並互動交流。這批來自四所中學的學生，於本月15日至18日參加由教育局安排的西安、延安歷史文化探索交流團。 &nbsp; 陳國基寄語學生，在參觀延安革命紀念館、楊家嶺革命舊址等地時，親身感受當年中共中央如何在簡樸和艱苦"
-    },
-    {
-      "source": "广东省教育考试院",
-      "region": "大湾区",
-      "url": "https://eea.gd.gov.cn/tzgg/content/post_4994747.html",
-      "title": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
-      "summary": "",
-      "published": "2026-12-16",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "category": "考试与测评",
-      "title_zh": "体育总局办公厅关于发布《2027年体育单招考生指南》的通告",
-      "summary_zh": ""
     },
     {
       "title": "The school belonging paradox: lessons from Poland’s PISA results",
@@ -457,17 +477,26 @@
       "summary_zh": "反堕胎活动家的律师将大学发送的七封信称为“形式的骚扰”，因为她继续在联邦法院对雇主采取行动 获取我们的突发新闻电子邮件、免费应用程序或每日新闻播客 阿德莱德大学正在调查与反堕胎活动家乔安娜·豪有关的 300 多份文件，该大学向她发送的七封不当行为信被她的律师称为“形式的骚扰”。豪于十月在联邦法院对她的雇主提起法律诉讼，指控该大学多次违反《公平工作法》并威胁她的工作"
     },
     {
-      "title": "Too many graduates, or too few graduate jobs",
-      "summary": "Peter Scott argues that the growing consensus that the UK has too many graduates ignores the other side of the coin – an economy that isn’t creating enough graduate jobs",
-      "source": "英国高教观察 Wonkhe",
-      "url": "https://wonkhe.com/blogs/too-many-graduates-or-too-few-graduate-jobs",
-      "category": "全球教育快讯",
-      "region": "英国",
+      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+      "summary": "I am not a low-tech teacher. My preservice teachers use collaborative online documents, digital discussion boards and artificial intelligence (AI) tools in our university classroom. I want them to leave my courses prepared for teaching in modern K-12 classrooms and confident in navigating emerging technologies. But one afternoon, our Wi-Fi went out. Rather than waiting for it to come back, I pulled out chart paper and markers. I expected groans. Instead, the room came alive. Students drew pictures and arrows between ideas. They debated and built on one another’s work. They stood up and moved a",
+      "source": "EdSurge",
+      "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+      "category": "国际学校情报",
+      "region": "美国",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "毕业生太多，或者毕业生就业机会太少",
-      "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
+      "summary": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access. kathryn.palmer… Fri, 12/18/2026 - 03:00 AM Inside Higher Ed spoke with the adjunct named in a New York Times opinion piece about AI agents and education. She said she thinks the author was unethical. Byline(s) Kathryn Palmer",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -505,8 +534,8 @@
       "featured_uni": true,
       "source_type": "院校发布",
       "category": "教育行业研究",
-      "summary_zh": "活动是京都大学第 21 届返校日的一部分。",
-      "title_zh": "京都大学举办国际学生交流活动：听学长学姐讲毕业后的故事"
+      "title_zh": "京都大学举办国际学生交流活动：听学长学姐讲毕业后的故事",
+      "summary_zh": "活动是京都大学第 21 届返校日的一部分。"
     },
     {
       "title": "Update following release of recommendations from Advisory Council on Rights, Equality and Inclusion",
@@ -587,32 +616,6 @@
       "summary_zh": "条目 2026 年总结：一年回顾首先出现在 EURASHE 上。"
     },
     {
-      "title": "A career in Canada starts with your experience, supported by the CMA Newcomer Bursary sponsored by TD",
-      "summary": "If you have lived in Canada for less than four years, you may be eligible for a 100 per cent grant on course fees for the Chartered Marketer program and the Marketing in Canada Certificate Course. “Moving to a new country and building a career here comes with many new expenses and uncertainties.” Bursary recipient […] The post A career in Canada starts with your experience, supported by the CMA Newcomer Bursary sponsored by TD appeared first on WES .",
-      "source": "世界教育服务 WES",
-      "url": "https://www.wes.org/resource-library/blog/credential-advice/a-career-in-canada-starts-with-your-experience-supported-by-the-cma-newcomer-bursary-sponsored-by-td",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-15",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "在加拿大的职业生涯始于您的经验，并得到道明 (TD) 赞助的 CMA 新人助学金的支持",
-      "summary_zh": "如果您在加拿大居住的时间少于四年，您可能有资格获得特许营销人员计划和加拿大营销证书课程 100% 的课程费用补助。 “搬到一个新的国家并在这里建立职业生涯会带来许多新的费用和不确定性。”助学金获得者 [...] 加拿大的职业生涯始于您的经验，由 TD 赞助的 CMA 新人助学金支持，该帖子首先出现在 WES 上。"
-    },
-    {
-      "title": "「家长智Net」最新推介：亲子秘笈之“PARENT”「家长」篇; 指定专业／界别课程资助计划 - 学士学位（包括衔接学位）课程",
-      "summary": "打开原文查看完整内容。",
-      "source": "香港教育局",
-      "url": "https://www.edb.gov.hk/sc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261211.html",
-      "category": "全球教育快讯",
-      "region": "中国香港",
-      "published": "2026-12-11",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "「家长智Net」最新推介：亲子秘笈之“PARENT”「家长」篇; 指定专业／界别课程资助计划 - 学士学位（包括衔接学位）课程",
-      "summary_zh": "打开原文查看完整内容。"
-    },
-    {
       "title": "2027 EA Totals and Out-of-State Decisions",
       "summary": "Out-of-State and International Early Action decisions will be released at 4 pm EST today, so here are some details about the overall EA applicant and admitted groups. When you log into your status page, you will see a “View Update” Read More > The post 2027 EA Totals and Out-of-State Decisions appeared first on UGA Admissions .",
       "source": "佐治亚大学招生办",
@@ -637,19 +640,6 @@
       "category": "全球升学申请",
       "title_zh": "尽管大学和学院录取数量不断增加，英国 18 岁青少年入学率却下降",
       "summary_zh": ""
-    },
-    {
-      "title": "Exceptional students awarded Chancellor’s and Narrm Scholarships",
-      "summary": "The University of Melbourne today offered its prestigious Melbourne Chancellor&rsquo;s Scholarships and Narrm Scholarships to 1113 Year 12 students, opening pathways to world-class education and life-changing opportunities.",
-      "source": "墨尔本大学",
-      "url": "https://www.unimelb.edu.au/newsroom/news/2026/december/exceptional-students-awarded-chancellors-and-narrm-scholarships",
-      "category": "全球升学申请",
-      "region": "澳大利亚",
-      "published": "2026-12-10",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "墨尔本大学向 1,113 名十二年级学生发出奖学金通知",
-      "summary_zh": "本轮涵盖墨尔本大学校长奖学金和 Narrm 奖学金，面向即将升入大学的学生。"
     }
   ],
   "sources": [
