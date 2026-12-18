@@ -451,6 +451,31 @@ def localize(items, old):
         list(pool.map(convert, items))
 
 
+def priority_order(items):
+    # Balance source authority with a daily freshness penalty.
+    def score(x):
+        weight = {'官方发布': 30, '院校发布': 16, '考试与研究机构': 14}.get(x['source_type'], 0)
+        if '博客' in x['source']:
+            weight = min(weight, 5)
+        elif re.search(r'day in the life|student life|performing arts shows', x['title'], re.I):
+            weight = 2
+        elif weight and re.search(r'招生|考试|报名|录取|签证|申请|admissions?|deadline|application|exam[s ]|student visa|entry requirements', x['title'], re.I):
+            weight += 17
+        elif '招生办' in x['source'] or 'UCAS' in x['source']:
+            weight += 10
+        return datetime.fromisoformat(x['published']).toordinal() * 14 + weight
+    ordered = sorted(items, key=score, reverse=True)
+    # Avoid a single publisher taking over the lead positions.
+    lead, rest, seen = [], [], set()
+    for x in ordered:
+        publisher = {'英国教育部新闻':'Department for Education'}.get(x['source'], x['source'])
+        if len(lead) < 6 and publisher not in seen and sum(a['region']==x['region'] for a in lead)<3 and score(x) >= score(ordered[0]) - 55:
+            lead.append(x)
+            seen.add(publisher)
+        else:
+            rest.append(x)
+    return lead + rest
+
 def balanced(items):
     from datetime import timedelta
     from collections import defaultdict
@@ -485,7 +510,7 @@ def balanced(items):
                 add(group[i])
     for x in ordered:
         add(x)
-    return sorted(picks, key=lambda x: (x['published'], x['source_type'] in ('官方发布','院校发布','考试与研究机构')), reverse=True)
+    return priority_order(picks)
 
 def main():
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
