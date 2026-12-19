@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:30:05+00:00",
+  "updated": "2026-12-19T15:32:07+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -354,7 +354,7 @@
     },
     {
       "title": "Over 100 incidents of ICE enforcement documented near schools",
-      "summary": "The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+      "summary": "The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
       "source": "K-12 Dive",
       "url": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379",
       "category": "全球教育快讯",
@@ -363,7 +363,7 @@
       "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "美国学校附近记录到逾百起移民执法行动",
-      "summary_zh": "美国国土安全部表示，它“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
+      "summary_zh": "国土安全部坚称其“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
     },
     {
       "title": "今日考研！这份提示出门前必看",
@@ -405,6 +405,19 @@
       "summary_zh": "巴西教育部18日公布招生公告。报名免费，申请人须在规定时间内通过高等教育统一入口网站在线报名。"
     },
     {
+      "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
+      "summary": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigation The University of Cambridge’s chancellor has stepped back from his duties following an investigation into allegations of sexual misconduct, which he denies. Chris Smith, who led Pembroke College from 2015-25 before being elected as the university’s ceremonial leader, has stepped back “on an interim basis” after the university confirmed it had investigated allegations “involving inappropriate staff-student relationships”. Continue reading...",
+      "source": "英国卫报教育",
+      "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "剑桥大学财政大臣因性指控退出，陷入新的争吵",
+      "summary_zh": "克里斯·史密斯（Chris Smith）“临时”辞职，并在不当行为调查后猛烈抨击副校长剑桥大学校长在对不当性行为指控进行调查后辞去职务，但他否认了这一指控。克里斯·史密斯 (Chris Smith) 曾于 2015-25 年度领导彭布罗克学院 (Pembroke College)，后来被选为该校的礼仪领袖。在学校证实已调查“涉及不当师生关系”的指控后，他“临时”退出。继续阅读..."
+    },
+    {
       "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
       "summary": "Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show. The program with Adams State University accounted for a major share of Cherry Creek’s federal Title III grant money. The […]",
       "source": "美国教育媒体 The 74",
@@ -429,19 +442,6 @@
       "source_type": "媒体与行业",
       "title_zh": "孟菲斯34所学校被列入田纳西州学业表现最差学校名单",
       "summary_zh": "田纳西州教育部门公布的低学业表现学校名单中，有34所位于孟菲斯。"
-    },
-    {
-      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "32岁母亲已有大学学历，重考医学院后入学和毕业成绩均列第一",
-      "summary_zh": "Ý Thơ 从胡志明市医药大学毕业后结婚生子，随后重返校园，在健康科学大学以第一名的成绩入学，又以第一名毕业。"
     },
     {
       "title": "Your Year in Review – No Resolutions Required",
