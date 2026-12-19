@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:32:07+00:00",
+  "updated": "2026-12-19T19:55:21+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -80,32 +80,6 @@
       "summary_zh": "假期留在洛杉矶？这里有一些值得参加的节日活动。"
     },
     {
-      "title": "Guidance: VTQ Malpractice: guide to the data submission process",
-      "summary": "Guide to the submission process.",
-      "source": "英格兰考试监管局 Ofqual",
-      "url": "https://www.gov.uk/government/publications/vtq-malpractice-guide-to-the-data-submission-process",
-      "category": "考试与测评",
-      "region": "英国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "职业技术资格（VTQ）考试违规：数据提交指南",
-      "summary_zh": "说明如何提交职业技术资格考试违规数据。"
-    },
-    {
-      "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
-      "summary": "For practitioners covered by the Information Sharing Duty, under section 16LA (s16LA) of the Children Act 2004.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "从业者速览：如何通过信息共享保护儿童",
-      "summary_zh": "适用于英国《2004年儿童法》第16LA条规定的负有信息共享义务的从业者。"
-    },
-    {
       "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
       "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
       "source": "MIT 教育教学",
@@ -182,6 +156,32 @@
       "source_type": "考试与研究机构",
       "title_zh": "周末阅读：谈论固然好，但政府会听吗？对 HEPI 政策说明 79 的回应",
       "summary_zh": "本博客由南安普顿索伦特大学高等教育政策名誉教授、前副校长罗杰·布朗 (Roger Brown) 友情撰写。他曾担任高等教育质量委员会的首席执行官、理工学院董事会的首席执行官、理工学院和学院资助委员会的秘书以及[...]的创始成员。 周末阅读：谈论很好，但政府会听吗？对 HEPI 政策说明 79 的回应首先出现在 HEPI 上。"
+    },
+    {
+      "title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
+      "summary": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving. While Pennsylvania has been a measles epicenter this year, the couple was visiting an area with few reported cases. It was only after the trip, as […]",
+      "source": "美国教育媒体 The 74",
+      "url": "https://www.the74million.org/article/holiday-travel-includes-a-new-nightmare-for-moms-measles",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "假期旅行给妈妈们带来了新的噩梦：麻疹",
+      "summary_zh": "感恩节前不久，亚历克萨·海恩斯 (Alexa Haines) 和丈夫开车带着四个月大的孩子从弗吉尼亚州的家中前往宾夕法尼亚州探望家人，当时她并没有想到麻疹。虽然宾夕法尼亚州今年是麻疹疫情中心，但这对夫妇访问的地区报告病例很少。这只是在旅行之后，因为[...]"
+    },
+    {
+      "title": "Number of school children enrolled drops",
+      "summary": "The national drop in enrolments was concentrated in state schools and due to a decline in the number of school-age children and the expansion of charter schools.",
+      "source": "新西兰广播电台教育",
+      "url": "https://www.rnz.co.nz/news/education/3278621/number-of-school-children-enrolled-drops",
+      "category": "全球教育快讯",
+      "region": "新西兰",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "入学儿童人数下降",
+      "summary_zh": "全国入学率下降主要集中在公立学校，原因是学龄儿童数量减少和特许学校扩张。"
     },
     {
       "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
@@ -288,19 +288,6 @@
       "summary_zh": "这篇报道来自美国高中生新闻项目 Firsthand，由学生选题、采访和撰写，关注公共教育经费短缺的影响。"
     },
     {
-      "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
-      "summary": "Individuals linked to a chain of private schools touting AI-powered learning are quietly forming a multistate network of scholarship organizations in an effort to collect and award funding from the new Federal Scholarship Tax Credit. Chalkbeat traced multiple nonprofit scholarship-granting organizations registered in 49 states and the District of Columbia to Andrew Price, the chief […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-education-tax-credits",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "与 AI 学校 Alpha School 有关联的人士计划借助教育税收抵免扩大办学规模",
-      "summary_zh": "据 Chalkbeat 调查，相关人士正在多个州组建奖学金机构网络，计划通过新的联邦奖学金税收抵免项目筹集和发放资金。"
-    },
-    {
       "title": "CEO fired amid leadership shakeup at Denver’s Rocky Mountain Prep charter network",
       "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Less than a year after taking the helm of Denver’s second largest charter school network, Rocky Mountain Prep, CEO Natalie Rubio was fired by the network’s board on Wednesday, according to a letter from the board chair to staff. Rubio said in an interview that she plans to sue the board for retaliation over how she was treated during her tenure. Her departure is part of a larger leadership shakeu",
       "source": "美国教育新闻 Chalkbeat",
@@ -379,19 +366,6 @@
       "summary_zh": "今天起"
     },
     {
-      "title": "WorkSafe shuts mouldy gym at Samuel Marsden Collegiate in Wellington",
-      "summary": "WorkSafe says it found \"high levels of mould\" during a surprise check.",
-      "source": "新西兰广播电台教育",
-      "url": "https://www.rnz.co.nz/news/education/3261982/worksafe-shuts-mouldy-gym-at-samuel-marsden-collegiate-in-wellington",
-      "category": "全球教育快讯",
-      "region": "新西兰",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "新西兰监管机构关停惠灵顿塞缪尔·马斯登学校发霉的体育馆",
-      "summary_zh": "新西兰工作安全局称，突击检查发现体育馆内霉菌含量过高。"
-    },
-    {
       "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
       "summary": "O Ministério da Educação (MEC) publicou nesta sexta-feira (18) o edital do processo seletivo do Sistema de Seleção Unificada (Sisu) 2027. As inscrições são gratuitas e deverão ser feitas de 19 a 23 de janeiro, exclusivamente pela internet, no Portal Único de Acesso ao Ensino Superior . Segundo o edital, participam da oferta de vagas de graduação apenas as instituições públicas de educação superior que aderiram ao processo seletivo. O ingresso é previsto para o primeiro ou o segundo semestre de 2027. Notícias relacionadas: Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026. Um em ",
       "source": "巴西国家通讯社教育",
@@ -416,32 +390,6 @@
       "source_type": "媒体与行业",
       "title_zh": "剑桥大学财政大臣因性指控退出，陷入新的争吵",
       "summary_zh": "克里斯·史密斯（Chris Smith）“临时”辞职，并在不当行为调查后猛烈抨击副校长剑桥大学校长在对不当性行为指控进行调查后辞去职务，但他否认了这一指控。克里斯·史密斯 (Chris Smith) 曾于 2015-25 年度领导彭布罗克学院 (Pembroke College)，后来被选为该校的礼仪领袖。在学校证实已调查“涉及不当师生关系”的指控后，他“临时”退出。继续阅读..."
-    },
-    {
-      "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
-      "summary": "Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show. The program with Adams State University accounted for a major share of Cherry Creek’s federal Title III grant money. The […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "美国科罗拉多州一学区挪用英语学习者专项资金支付教师读研费用",
-      "summary_zh": "记录显示，丹佛樱桃溪学区将近27万美元原本用于英语学习者的联邦资金，用于支付教师的研究生学习费用。"
-    },
-    {
-      "title": "State leaders flag 34 Memphis schools as among Tennessee’s lowest performing",
-      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Tennessee has identified 34 Memphis schools as among its lowest academic performers in the state , which could require the district to replace existing school leadership or even transfer school operations to a charter operator. In a meeting Friday, the state Board of Education identified 94 Tennessee schools, including the 34 Memphis campuses, as repeat “priority” schools. All 94 schools were on ",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/tennessee/2026/12/18/memphis-schools-drop-to-lowest-state-performance-level",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "孟菲斯34所学校被列入田纳西州学业表现最差学校名单",
-      "summary_zh": "田纳西州教育部门公布的低学业表现学校名单中，有34所位于孟菲斯。"
     },
     {
       "title": "Your Year in Review – No Resolutions Required",
@@ -533,6 +481,58 @@
       "source_type": "考试与研究机构",
       "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
+    },
+    {
+      "title": "Too many graduates, or too few graduate jobs",
+      "summary": "Peter Scott argues that the growing consensus that the UK has too many graduates ignores the other side of the coin – an economy that isn’t creating enough graduate jobs",
+      "source": "英国高教观察 Wonkhe",
+      "url": "https://wonkhe.com/blogs/too-many-graduates-or-too-few-graduate-jobs",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "毕业生太多，或者毕业生就业机会太少",
+      "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
+    },
+    {
+      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+      "summary": "I am not a low-tech teacher. My preservice teachers use collaborative online documents, digital discussion boards and artificial intelligence (AI) tools in our university classroom. I want them to leave my courses prepared for teaching in modern K-12 classrooms and confident in navigating emerging technologies. But one afternoon, our Wi-Fi went out. Rather than waiting for it to come back, I pulled out chart paper and markers. I expected groans. Instead, the room came alive. Students drew pictures and arrows between ideas. They debated and built on one another’s work. They stood up and moved a",
+      "source": "EdSurge",
+      "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+      "category": "国际学校情报",
+      "region": "美国",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "我不知道我正在教未来教师的课程：教学决策的隐藏课程",
+      "summary_zh": "我不是一个技术含量低的老师。我的职前教师在大学课堂上使用协作在线文档、数字讨论板和人工智能 (AI) 工具。我希望他们在离开我的课程时为现代 K-12 教室的教学做好准备，并对新兴技术充满信心。但有一天下午，我们的 Wi-Fi 断了。我没有等待它回来，而是拿出了图表纸和记号笔。我期待着呻吟声。相反，房间里充满了活力。学生们在想法之间画出图片和箭头。他们进行辩论并以彼此的工作为基础。他们站起来并移动了一个"
+    },
+    {
+      "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop",
+      "summary": "Fewer student and permanent arrivals pushed Australia's net overseas migration down for a third straight year in 2025/26, data from the Australian Bureau of Statistics shows. The post Australia’s net overseas migration falls for third straight year as student arrivals drop appeared first on The PIE News .",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/australias-net-overseas-migration-falls-for-third-straight-year-as-student-arrivals-drop",
+      "category": "全球教育快讯",
+      "region": "全球",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "由于学生人数下降，澳大利亚海外净移民数量连续第三年下降",
+      "summary_zh": "澳大利亚统计局的数据显示，学生和永久移民的减少导致澳大利亚 2025/26 年度海外净移民人数连续第三年下降。"
+    },
+    {
+      "title": "Year in review: What we learned in 2026",
+      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams until… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
+      "source": "ICEF Monitor",
+      "url": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026",
+      "category": "AI与未来教育",
+      "region": "全球",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "回顾一年：2026 年我们学到了什么",
+      "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能已经颠覆了学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（营销和招生团队对他们保持隐形，直到...... 后一年回顾：我们在 2026 年了解到的情况首先出现在 ICEF Monitor - 国际学生招生的市场情报中。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
