@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:19:51+00:00",
+  "updated": "2026-12-19T09:30:05+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -171,6 +171,19 @@
       "summary_zh": "发布机构鼓励教师与学生坦诚讨论在课程作业中使用人工智能的问题，并提供了相应的讨论工具包。"
     },
     {
+      "title": "WEEKEND READING: It is good to talk, but will government listen? A response to HEPI Policy Note 79",
+      "summary": "This blog was kindly authored by Roger Brown, Emeritus Professor of Higher Education Policy, and former Vice Chancellor, at Southampton Solent University. He was previously Chief Executive of the Higher Education Quality Council, Chief Executive of the Committee of Directors of Polytechnics, Secretary of the Polytechnics and Colleges Funding Council and a founding member of […] The post WEEKEND READING: It is good to talk, but will government listen? A response to HEPI Policy Note 79 appeared first on HEPI .",
+      "source": "HEPI",
+      "url": "https://www.hepi.ac.uk/2026/12/19/it-is-good-to-talk-but-will-government-listen-a-response-to-hepi-policy-note-79",
+      "category": "教育行业研究",
+      "region": "英国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "周末阅读：谈论固然好，但政府会听吗？对 HEPI 政策说明 79 的回应",
+      "summary_zh": "本博客由南安普顿索伦特大学高等教育政策名誉教授、前副校长罗杰·布朗 (Roger Brown) 友情撰写。他曾担任高等教育质量委员会的首席执行官、理工学院董事会的首席执行官、理工学院和学院资助委员会的秘书以及[...]的创始成员。 周末阅读：谈论很好，但政府会听吗？对 HEPI 政策说明 79 的回应首先出现在 HEPI 上。"
+    },
+    {
       "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
       "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
       "source": "加州理工学院 Caltech",
@@ -247,19 +260,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "现在每项技能都是人工智能技能",
       "summary_zh": "多年来，高等教育一直将人工智能视为一种专门的技术技能，通常仅限于专门的人工智能单位或作为新兴技术主题进行讨论。然而，今天的现实有所不同。人工智能不再是单一学科的责任，大学也不能将人工智能能力的开发留给独立的学科，而[…]帖子“现在每个技能都是人工智能技能”首先出现在 EduResearch Matters 上。"
-    },
-    {
-      "title": "What are we actually trying to sustain? Student recruitment, regional capacity and the talent-knowledge cycle",
-      "summary": "This blog was kindly authored by Professor Faten Ghosn and Professor Silke Paulmann, both of the University of Essex. Education Secretary Lucy Powell told MPs that vice-chancellors should take some responsibility for the job losses at their universities. We agree. University leaders and governing bodies should answer for the recruitment forecasts they approved and the spending […] The post What are we actually trying to sustain? Student recruitment, regional capacity and the talent-knowledge cycle appeared first on HEPI .",
-      "source": "HEPI",
-      "url": "https://www.hepi.ac.uk/2026/12/18/what-are-we-actually-trying-to-sustain-student-recruitment-regional-capacity-and-the-talent-knowledge-cycle",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "我们实际上想要维持什么？学生招生、区域能力和人才知识循环",
-      "summary_zh": "本博客由埃塞克斯大学法滕·戈恩教授和西尔克·保尔曼教授撰写。教育部长露西·鲍威尔告诉议员们，副校长应该对大学的失业承担一定的责任。我们同意。大学领导和管理机构应该对他们批准的招聘预测和支出负责[…] 这篇文章我们实际上想维持什么？学生招生、区域能力和人才知识循环首先出现在HEPI上。"
     },
     {
       "title": "What Is WES Digital Delivery?",
@@ -852,15 +852,16 @@
     "feed_count": 75,
     "successful_feed_count": 72,
     "page_count": 6,
-    "successful_page_count": 5,
-    "collected_count": 1564,
-    "unique_count": 1554,
+    "successful_page_count": 4,
+    "collected_count": 1525,
+    "unique_count": 1515,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
+      "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
