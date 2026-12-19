@@ -490,28 +490,40 @@ def translate_zh(text):
     if not text or len(re.findall(r'[\u4e00-\u9fff]', text)) >= max(1, len(text) * .3):
         return text
     query = urlencode(dict(client='gtx', sl='auto', tl='zh-CN', dt='t', q=text[:1200]))
-    with urllib.request.urlopen('https://translate.googleapis.com/translate_a/single?' + query, timeout=6) as response:
-        result = ''.join(seg[0] for seg in json.load(response)[0] if seg and seg[0]).strip()
-    if not re.search(r'[\u4e00-\u9fff]', result):
-        raise ValueError('No Chinese translation')
-    return result
+    backup = urlencode(dict(client='dict-chrome-ex', sl='auto', tl='zh-CN', q=text[:1200]))
+    for endpoint in ('https://translate.googleapis.com/translate_a/single?' + query,
+                     'https://clients5.google.com/translate_a/t?' + backup):
+        try:
+            with urllib.request.urlopen(endpoint, timeout=5) as response:
+                payload = json.load(response)
+            if 'clients5.' in endpoint:
+                result = payload[0] if isinstance(payload[0], str) else payload[0][0]
+            else:
+                result = ''.join(seg[0] for seg in payload[0] if seg and seg[0])
+            if isinstance(result, str) and re.search('[一-鿿]', result):
+                return result.strip()
+        except (OSError, ValueError, TypeError, IndexError, KeyError):
+            continue
+    raise ValueError('No Chinese translation')
 
 
 def localize(items, old):
     from concurrent.futures import ThreadPoolExecutor
-    cache = {(x['url'], x['title'], x.get('summary')): x for x in old}
+    cache = {x['url']: x for x in old}
     def convert(item):
-        prev = cache.get((item['url'], item['title'], item.get('summary')), {})
+        prev = cache.get(item['url'], {})
         summary = re.sub(r' The post .* appeared first on The PIE News\s*\.$', '', item.get('summary') or '')
         if summary.startswith(item['title']) and 'Byline(s)' in summary:
             summary = re.sub(r'^.*?\d+:\d+ [AP]M\s*', '', summary[len(item['title']):]).split('Byline(s)')[0].strip()
         for key, raw in [('title_zh', item['title']), ('summary_zh', summary)]:
-            if key in prev:
+            field = key.removesuffix('_zh')
+            if prev.get(field) == item.get(field) and re.search('[一-鿿]', prev.get(key) or ''):
                 item[key] = prev[key]
                 continue
             try:
                 item[key] = translate_zh(raw)
             except Exception as exc:
+                item.pop(key, None)
                 print('[WARN] translation unavailable:', key, type(exc).__name__)
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(convert, items))

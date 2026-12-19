@@ -36,7 +36,9 @@
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "替代性评估：数据提交指南",
+      "summary_zh": "介绍替代性评估数据的提交步骤。"
     },
     {
       "title": "Statutory guidance: Information sharing to safeguard children and young people",
@@ -47,7 +49,9 @@
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "法定指南：如何共享信息，保护儿童和青少年",
+      "summary_zh": "面向为儿童和青少年提供保护与福利服务的从业者及机构，说明如何履行法定信息共享义务。"
     },
     {
       "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
@@ -58,7 +62,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "普林斯顿大学大四学生露西亚·科尔韦尔获马歇尔奖学金",
+      "summary_zh": "科尔韦尔入选2027届马歇尔奖学金项目，将赴英国攻读两年研究生课程。本届共有55人入选。"
     },
     {
       "title": "I <3 LA: Winter Break Edition",
@@ -69,7 +75,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "我爱洛杉矶：寒假特辑",
+      "summary_zh": "假期留在洛杉矶？这里有一些值得参加的节日活动。"
     },
     {
       "title": "Guidance: VTQ Malpractice: guide to the data submission process",
@@ -80,7 +88,9 @@
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "职业技术资格（VTQ）考试违规：数据提交指南",
+      "summary_zh": "说明如何提交职业技术资格考试违规数据。"
     },
     {
       "title": "Promotional material: Practitioner overview: information sharing to safeguard children",
@@ -91,7 +101,9 @@
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "从业者速览：如何通过信息共享保护儿童",
+      "summary_zh": "适用于英国《2004年儿童法》第16LA条规定的负有信息共享义务的从业者。"
     },
     {
       "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
@@ -102,7 +114,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": true,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "麻省理工学院航空航天系校友带工程领导力课程的学生实践项目管理",
+      "summary_zh": "每年1月的自主活动期，航空航天系校友都会回到新罕布什尔州一处偏远的研修地，支持这门曾影响他们职业生涯的课程。"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -152,7 +166,9 @@
       "region": "英国",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "AI 与课程作业：师生如何共同应对？",
+      "summary_zh": "发布机构鼓励教师与学生坦诚讨论在课程作业中使用人工智能的问题，并提供了相应的讨论工具包。"
     },
     {
       "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
@@ -176,7 +192,9 @@
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "英国政府十年计划《英国的希望》包含哪些教育措施？",
+      "summary_zh": "政府公布了一系列措施，旨在改善儿童早期发展条件，扩大教育和培训机会，并帮助更多年轻人就业。"
     },
     {
       "title": "Statutory guidance: Key stage 2 teacher assessment guidance",
@@ -252,7 +270,9 @@
       "region": "全球",
       "published": "2026-12-18",
       "featured_uni": false,
-      "source_type": "考试与研究机构"
+      "source_type": "考试与研究机构",
+      "title_zh": "什么是 WES 数字交付服务？",
+      "summary_zh": "符合条件的申请人可以通过安全的电子渠道在线接收、查看和分享学历认证报告。"
     },
     {
       "title": "School closures and teacher cuts: How a budget shortfall hit students in Kentucky",
@@ -263,7 +283,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "学校关闭、教师裁减：预算缺口如何影响肯塔基州学生？",
+      "summary_zh": "这篇报道来自美国高中生新闻项目 Firsthand，由学生选题、采访和撰写，关注公共教育经费短缺的影响。"
     },
     {
       "title": "Leaders Tied to AI-Powered Alpha School Plan Expansion With Education Tax Credits",
@@ -274,7 +296,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "与 AI 学校 Alpha School 有关联的人士计划借助教育税收抵免扩大办学规模",
+      "summary_zh": "据 Chalkbeat 调查，相关人士正在多个州组建奖学金机构网络，计划通过新的联邦奖学金税收抵免项目筹集和发放资金。"
     },
     {
       "title": "CEO fired amid leadership shakeup at Denver’s Rocky Mountain Prep charter network",
@@ -285,7 +309,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "丹佛特许学校集团 Rocky Mountain Prep 管理层调整，首席执行官被解职",
+      "summary_zh": "这位首席执行官执掌丹佛第二大特许学校集团还不到一年。"
     },
     {
       "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
@@ -296,7 +322,9 @@
       "region": "越南",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "从班级后排到大学入学考试满分",
+      "summary_zh": "崔敏书曾经成绩垫底，整天在外闲逛。朋友的一句话让她重新振作，最终以满分考入大学。"
     },
     {
       "title": "NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector",
@@ -307,7 +335,9 @@
       "region": "巴基斯坦",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "巴基斯坦国立科技大学任命卡希夫·纳齐尔为校长",
+      "summary_zh": "巴基斯坦国立科技大学（NUST）宣布，由退役中将、工程师卡希夫·纳齐尔出任新校长。"
     },
     {
       "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
@@ -318,7 +348,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "美国联邦政府敲定上调 H-1B 等外籍员工薪资标准",
+      "summary_zh": "这是特朗普政府提高海外招聘成本的多项举措之一。相关措施在司法程序中的结果不一。"
     },
     {
       "title": "Over 100 incidents of ICE enforcement documented near schools",
@@ -329,7 +361,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "美国学校附近记录到逾百起移民执法行动",
+      "summary_zh": "美国国土安全部表示，学校并非执法目标。追踪数据显示，敏感场所附近至少发生182起执法事件，其中多数在学校附近。"
     },
     {
       "title": "今日考研！这份提示出门前必看",
@@ -353,7 +387,9 @@
       "region": "新西兰",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "新西兰监管机构关停惠灵顿塞缪尔·马斯登学校发霉的体育馆",
+      "summary_zh": "新西兰工作安全局称，突击检查发现体育馆内霉菌含量过高。"
     },
     {
       "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
@@ -364,7 +400,9 @@
       "region": "巴西",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "巴西2027年高校统一招生系统将于1月19日至23日开放报名",
+      "summary_zh": "巴西教育部18日公布招生公告。报名免费，申请人须在规定时间内通过高等教育统一入口网站在线报名。"
     },
     {
       "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
@@ -375,7 +413,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "美国科罗拉多州一学区挪用英语学习者专项资金支付教师读研费用",
+      "summary_zh": "记录显示，丹佛樱桃溪学区将近27万美元原本用于英语学习者的联邦资金，用于支付教师的研究生学习费用。"
     },
     {
       "title": "State leaders flag 34 Memphis schools as among Tennessee’s lowest performing",
@@ -386,7 +426,9 @@
       "region": "美国",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "孟菲斯34所学校被列入田纳西州学业表现最差学校名单",
+      "summary_zh": "田纳西州教育部门公布的低学业表现学校名单中，有34所位于孟菲斯。"
     },
     {
       "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
@@ -397,7 +439,9 @@
       "region": "越南",
       "published": "2026-12-19",
       "featured_uni": false,
-      "source_type": "媒体与行业"
+      "source_type": "媒体与行业",
+      "title_zh": "32岁母亲已有大学学历，重考医学院后入学和毕业成绩均列第一",
+      "summary_zh": "Ý Thơ 从胡志明市医药大学毕业后结婚生子，随后重返校园，在健康科学大学以第一名的成绩入学，又以第一名毕业。"
     },
     {
       "title": "Your Year in Review – No Resolutions Required",
