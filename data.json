@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:37:23+00:00",
+  "updated": "2026-12-19T03:13:13+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -88,17 +88,6 @@
       "source": "Department for Education",
       "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children",
       "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "官方发布"
-    },
-    {
-      "title": "Regulation: EPA qualification-level conditions and requirements",
-      "summary": "Rules and regulations for Ofqual-regulated apprenticeship end-point assessments",
-      "source": "英格兰考试监管局 Ofqual",
-      "url": "https://www.gov.uk/government/publications/epa-qualification-level-conditions-and-requirements",
-      "category": "考试与测评",
       "region": "英国",
       "published": "2026-12-19",
       "featured_uni": false,
@@ -321,6 +310,74 @@
       "source_type": "媒体与行业"
     },
     {
+      "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
+      "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, a goal that has met mixed legal success.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372",
+      "category": "教育行业研究",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Over 100 incidents of ICE enforcement documented near schools",
+      "summary": "The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "今日考研！这份提示出门前必看",
+      "summary": "今天起",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "今日考研！这份提示出门前必看",
+      "summary_zh": "今天起"
+    },
+    {
+      "title": "WorkSafe shuts mouldy gym at Samuel Marsden Collegiate in Wellington",
+      "summary": "WorkSafe says it found \"high levels of mould\" during a surprise check.",
+      "source": "新西兰广播电台教育",
+      "url": "https://www.rnz.co.nz/news/education/3261982/worksafe-shuts-mouldy-gym-at-samuel-marsden-collegiate-in-wellington",
+      "category": "全球教育快讯",
+      "region": "新西兰",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+      "summary": "O Ministério da Educação (MEC) publicou nesta sexta-feira (18) o edital do processo seletivo do Sistema de Seleção Unificada (Sisu) 2027. As inscrições são gratuitas e deverão ser feitas de 19 a 23 de janeiro, exclusivamente pela internet, no Portal Único de Acesso ao Ensino Superior . Segundo o edital, participam da oferta de vagas de graduação apenas as instituições públicas de educação superior que aderiram ao processo seletivo. O ingresso é previsto para o primeiro ou o segundo semestre de 2027. Notícias relacionadas: Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026. Um em ",
+      "source": "巴西国家通讯社教育",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+      "category": "全球教育快讯",
+      "region": "巴西",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
+      "title": "Colorado District Spent Federal English Learner Funds on Teachers’ Grad School",
+      "summary": "Denver’s Cherry Creek School District, beset by financial scandals and the resignations and firing of top administrators, spent nearly $270,000 in federal money meant for English learners to pay for teachers’ graduate studies, records show. The program with Adams State University accounted for a major share of Cherry Creek’s federal Title III grant money. The […]",
+      "source": "美国教育媒体 The 74",
+      "url": "https://www.the74million.org/article/colorado-district-spent-federal-english-learner-funds-on-teachers-grad-school",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "媒体与行业"
+    },
+    {
       "title": "State leaders flag 34 Memphis schools as among Tennessee’s lowest performing",
       "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Tennessee has identified 34 Memphis schools as among its lowest academic performers in the state , which could require the district to replace existing school leadership or even transfer school operations to a charter operator. In a meeting Friday, the state Board of Education identified 94 Tennessee schools, including the 34 Memphis campuses, as repeat “priority” schools. All 94 schools were on ",
       "source": "美国教育新闻 Chalkbeat",
@@ -332,12 +389,12 @@
       "source_type": "媒体与行业"
     },
     {
-      "title": "Chicago Public Schools tests community-led school planning as enrollment declines",
-      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. This fall, Claiborne Wade, a father of three Chicago Public Schools students, received an email from district Superintendent Macquline King with an intriguing invitation: Would he like to help reimagine what public schools could be in his neighborhood? Just months earlier, Wade had become the co-chair of the Community Action Council in Austin, a West Side neighborhood profoundly affected by enrol",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/chicago/2026/12/18/chicago-public-schools-launches-reimagining-with-community",
+      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
       "category": "全球教育快讯",
-      "region": "美国",
+      "region": "越南",
       "published": "2026-12-19",
       "featured_uni": false,
       "source_type": "媒体与行业"
@@ -432,69 +489,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
-    },
-    {
-      "title": "There is a lot for the sector to consider in the ten year plan",
-      "summary": "Could higher education see more funding come from local authorities, and a vital role in local growth plans? Do we need an AI-enabled skills course search platform? Will there be places in halls for all young people? DK finds all kinds of things in the ten year plan.",
-      "source": "英国高教观察 Wonkhe",
-      "url": "https://wonkhe.com/blogs/there-is-a-lot-for-the-sector-to-consider-in-the-ten-year-plan",
-      "category": "教育行业研究",
-      "region": "英国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "该行业在十年计划中需要考虑很多内容",
-      "summary_zh": "高等教育能否从地方当局获得更多资金，并在地方发展计划中发挥重要作用？我们需要一个支持人工智能的技能课程搜索平台吗？大厅里是否有适合所有年轻人的地方？ DK在十年计划中发现了各种各样的东西。"
-    },
-    {
-      "title": "Up to 900 schools affected by plagiarism detection service hack",
-      "summary": "Tech company Turnitin said affected schools would have been alerted by the start of this week.",
-      "source": "新西兰广播电台教育",
-      "url": "https://www.rnz.co.nz/news/education/3254278/up-to-900-schools-affected-by-plagiarism-detection-service-hack",
-      "category": "全球教育快讯",
-      "region": "新西兰",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "多达 900 所学校受到抄袭检测服务黑客攻击的影响",
-      "summary_zh": "科技公司 Turnitin 表示，受影响的学校将在本周初收到警报。"
-    },
-    {
-      "title": "South Korea may bar students with limited Korean from part-time work",
-      "summary": "The proposed rule would also apply to international students on English-taught degrees, while graduates with limited Korean could have up to two years to find work, down from three. The post South Korea may bar students with limited Korean from part-time work appeared first on The PIE News .",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/south-korea-may-bar-students-with-limited-korean-from-part-time-work",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "韩国可能禁止韩语水平有限的学生打工",
-      "summary_zh": "拟议的规则也适用于英语授课学位的国际学生，而韩语水平有限的毕业生可能有最多两年的时间找到工作，而不是三年。"
-    },
-    {
-      "title": "Year in review: What we learned in 2026",
-      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams until… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026",
-      "category": "AI与未来教育",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业"
-    },
-    {
-      "title": "First-year applications on Common App up 5% this admissions cycle",
-      "summary": "Despite the increase, the number of prospective first-year students using the online portal has held steady with last year, according to early data.",
-      "source": "Higher Ed Dive",
-      "url": "https://www.highereddive.com/news/first-year-applications-on-common-app-up-5-this-admissions-cycle/886251",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "Common App 上的第一年申请在本招生周期中增加了 5%",
-      "summary_zh": "早期数据显示，尽管有所增加，但使用该在线门户的未来一年级学生数量仍与去年持平。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -812,21 +806,17 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 69,
+    "successful_feed_count": 72,
     "page_count": 6,
-    "successful_page_count": 4,
-    "collected_count": 1691,
-    "unique_count": 1681,
+    "successful_page_count": 5,
+    "collected_count": 1564,
+    "unique_count": 1554,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
-      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
-      "欧洲高教研究: URLError: <urlopen error timed out>",
-      "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
+      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
-      "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
