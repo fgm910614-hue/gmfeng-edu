@@ -3,7 +3,7 @@ name: Update education intelligence
 
 on:
   schedule:
-    - cron: "23 */4 * * *" # Beijing 00:23, 04:23, 08:23, 12:23, 16:23, 20:23
+    - cron: "23 * * * *" # Hourly, away from the top of the hour
   push:
     branches: [main]
     paths: ["scripts/update_edu.py", ".github/workflows/update.yml"]

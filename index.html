@@ -177,8 +177,28 @@ const area=$('area').value;
 for(const [id,place,type] of shortcuts)$(id).setAttribute('aria-pressed',String(area===place&&(!type||$('kind').value===type)));
 const results=entries.filter(x=>(!$('kind').value||x[2]===$('kind').value)&&(!area||x[1]===area||zones[area]?.includes(x[1]))&&[x[0],x[1],x[2],x[3],x[5]].join(' ').toLowerCase().includes($('lookup').value.trim().toLowerCase()));$('sources').replaceChildren();$('total').textContent=results.length+' 个入口 · 升学申请与考试优先';const size=narrow.matches?6:12;const pages=Math.ceil(results.length/size);results.slice(page*size,(page+1)*size).forEach(sourceLink);$('pages').hidden=pages<2;$('prev').disabled=page===0;$('next').disabled=page+1>=pages;$('pageNum').textContent=(page+1)+' / '+pages;if(!results.length)node('p','未找到匹配的信息源。',$('sources'))}
 function turn(step){page+=step;show();if($('sources').getBoundingClientRect().top<0)$('directory').scrollIntoView()}$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);const controls=['kind','area','lookup'];for(const id of controls)$(id).oninput=()=>{page=0;show()};$('clearSource').onclick=()=>{controls.forEach(id=>$(id).value='');page=0;show()};show();fetch('edu-marks.json').then(r=>r.json()).then(m=>{marks=m;show()}).catch(()=>{})}
-monitor();setInterval(monitor,30*60*1000);fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{items=d.items;const regions=new Set([...$('region').options].map(o=>o.value));for(const x of [...items,...d.sources])if(x.region&&!regions.has(x.region)){node('option',x.region,$('region'));regions.add(x.region)};const dayCN=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
+let lastEdition='', loadingNews=false;
+function refreshNews(){
+if(loadingNews||document.hidden)return;
+loadingNews=true;
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
+if(!Array.isArray(d.items)||!d.items.length||!Date.parse(d.updated))throw Error();
+if(lastEdition && Date.parse(d.updated)<Date.parse(lastEdition))return;
+items=d.items;const regions=new Set([...$('region').options].map(o=>o.value));for(const x of [...items,...d.sources])if(x.region&&!regions.has(x.region)){node('option',x.region,$('region'));regions.add(x.region)};const dayCN=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
 const latest=items.map(x=>x.published).filter(Boolean).sort().pop();
 const countToday=items.filter(x=>x.published===dayCN).length;
 $('status').textContent=d.updated?'最近采集：'+new Date(d.updated).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false,dateStyle:'medium',timeStyle:'short'})+'（北京时间） · '+(countToday?'今日发布 '+countToday+' 篇':'最新文章：'+(latest||'暂无')):'等待首次采集';
-directory(d.sources);render()}).catch(()=>{$('status').textContent='数据读取失败，请通过网站服务器访问。';render()});</script></html>
+if(Date.now()-Date.parse(d.updated)>6*3600000)$('status').textContent+=' · 超过 6 小时未更新';
+if(!lastEdition)directory(d.sources);
+if(lastEdition!==d.updated)render(false);
+lastEdition=d.updated;
+}).catch(()=>{
+if(!lastEdition)$('status').textContent='资讯读取失败，稍后自动重试。';
+else if(!$('status').textContent.includes('刷新失败'))$('status').textContent+=' · 刷新失败，保留上次内容';
+}).finally(()=>{loadingNews=false});
+}
+monitor();refreshNews();
+setInterval(monitor,30*60*1000);
+setInterval(refreshNews,10*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshNews();monitor()}});
+</script></html>
