@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:04:07+00:00",
+  "updated": "2026-12-20T08:30:33+00:00",
   "items": [
     {
       "source": "教育部新闻通稿",
@@ -52,6 +52,19 @@
       "source_type": "官方发布",
       "title_zh": "法定指南：如何共享信息，保护儿童和青少年",
       "summary_zh": "面向为儿童和青少年提供保护与福利服务的从业者及机构，说明如何履行法定信息共享义务。"
+    },
+    {
+      "title": "WEEKEND READING: The UK needs a clearer strategy for developing and deploying postgraduate researchers",
+      "summary": "This blog was kindly authored by Fiona McBride, Senior Researcher Developer, Stefania Silvestri, Researcher Developer and James Howard Director of the Leadership, Organisational, Professional and Academic Development Academy, all of the University of Liverpool. As the purpose of the modern PhD in the UK has broadened to equip doctoral graduates to pursue careers across a […] The post WEEKEND READING: The UK needs a clearer strategy for developing and deploying postgraduate researchers appeared first on HEPI .",
+      "source": "HEPI",
+      "url": "https://www.hepi.ac.uk/2026/12/20/weekend-reading-the-uk-needs-a-clearer-strategy-for-developing-and-deploying-postgraduate-researchers",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "周末阅读：英国需要更清晰的战略来培养和部署研究生研究人员",
+      "summary_zh": "本博客由利物浦大学高级研究员 Fiona McBride、研究员 Stefania Silvestri 和领导力、组织、专业和学术发展学院主任 James Howard 友情撰写。随着英国现代博士的目的已经扩大到让博士毕业生能够跨领域追求职业生涯，《周末读物：英国需要一个更清晰的战略来发展和部署研究生研究人员》首先出现在 HEPI 上。"
     },
     {
       "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
@@ -158,19 +171,6 @@
       "summary_zh": "发布机构鼓励教师与学生坦诚讨论在课程作业中使用人工智能的问题，并提供了相应的讨论工具包。"
     },
     {
-      "title": "WEEKEND READING: It is good to talk, but will government listen? A response to HEPI Policy Note 79",
-      "summary": "This blog was kindly authored by Roger Brown, Emeritus Professor of Higher Education Policy, and former Vice Chancellor, at Southampton Solent University. He was previously Chief Executive of the Higher Education Quality Council, Chief Executive of the Committee of Directors of Polytechnics, Secretary of the Polytechnics and Colleges Funding Council and a founding member of […] The post WEEKEND READING: It is good to talk, but will government listen? A response to HEPI Policy Note 79 appeared first on HEPI .",
-      "source": "HEPI",
-      "url": "https://www.hepi.ac.uk/2026/12/19/it-is-good-to-talk-but-will-government-listen-a-response-to-hepi-policy-note-79",
-      "category": "教育行业研究",
-      "region": "英国",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "周末阅读：谈论固然好，但政府会听吗？对 HEPI 政策说明 79 的回应",
-      "summary_zh": "本博客由南安普顿索伦特大学高等教育政策名誉教授、前副校长罗杰·布朗 (Roger Brown) 友情撰写。他曾担任高等教育质量委员会的首席执行官、理工学院董事会的首席执行官、理工学院和学院资助委员会的秘书以及[...]的创始成员。 周末阅读：谈论很好，但政府会听吗？对 HEPI 政策说明 79 的回应首先出现在 HEPI 上。"
-    },
-    {
       "title": "Holiday Travel Includes a New Nightmare for Moms: Measles",
       "summary": "Alexa Haines was not thinking about measles when she and her husband drove their four-month-old baby from their home in Virginia to see family in Pennsylvania shortly before Thanksgiving. While Pennsylvania has been a measles epicenter this year, the couple was visiting an area with few reported cases. It was only after the trip, as […]",
       "source": "美国教育媒体 The 74",
@@ -208,6 +208,45 @@
       "source_type": "媒体与行业",
       "title_zh": "高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？",
       "summary_zh": "2027年全国硕士研究生招生考试今天(20日)进入第二天，全国共设考点2400多个，考场12万个。各地建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊。"
+    },
+    {
+      "title": "Ba bài toán triệu USD dậy sóng vì AI",
+      "summary": "Trong 4 tháng cuối năm 2026, ba thử thách triệu USD khiến giới toán học bế tắc suốt nhiều thập kỷ bỗng dậy sóng khi các mô hình AI được cho là đã có lời giải.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/ba-bai-toan-trieu-usd-day-song-vi-ai-5158017.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "价值 300 万美元的问题因人工智能而掀起波澜",
+      "summary_zh": "2026 年最后 4 个月，让数学界陷入数十年僵局的 300 万美元挑战突然掀起波澜，据说 AI 模型已经有了解决方案。"
+    },
+    {
+      "title": "可屏蔽安检？多家电商平台销售“藏手机神器”",
+      "summary": "全国硕士研究生招生考试正在进行，教育部也反复强调纪律红线，手机、智能手表(手环)、智能眼镜、照相扫描设备一律不得带入考点。但记者发现，在主要的几家网络电商平台，都有大量宣称可以屏蔽手机信号、逃避安检设备的产品，有的更是打出“学生藏手机神器”的广告词进行销售。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
+      "category": "考试与测评",
+      "region": "中国内地",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "可屏蔽安检？多家电商平台销售“藏手机神器”",
+      "summary_zh": "全国硕士研究生招生考试正在进行，教育部也反复强调纪律红线，手机、智能手表(手环)、智能眼镜、照相扫描设备一律不得带入考点。但记者发现，在主要的几家网络电商平台，都有大量宣称可以屏蔽手机信号、逃避安检设备的产品，有的更是打出“学生藏手机神器”的广告词进行销售。"
+    },
+    {
+      "title": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử",
+      "summary": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-5151401.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-20",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "一系列名牌大学收紧招生，违反考试规则",
+      "summary_zh": "当人工智能包围演讲厅时，澳大利亚和美国的许多学校将口头回答与论文结合起来，开设“无人工智能”写作课程，或重新设立监考室。"
     },
     {
       "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
@@ -327,19 +366,6 @@
       "summary_zh": "这位首席执行官执掌丹佛第二大特许学校集团还不到一年。"
     },
     {
-      "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
-      "summary": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-19",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "从班级后排到大学入学考试满分",
-      "summary_zh": "崔敏书曾经成绩垫底，整天在外闲逛。朋友的一句话让她重新振作，最终以满分考入大学。"
-    },
-    {
       "title": "NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector",
       "summary": "The National University of Sciences and Technology (NUST) has appointed Lt Gen (R) Engr Kashif Nazir as its new Rector. … Read More The post NUST Appoints Lt Gen (R) Engr Kashif Nazir as Rector appeared first on ProPakistani .",
       "source": "巴基斯坦教育资讯",
@@ -367,7 +393,7 @@
     },
     {
       "title": "Over 100 incidents of ICE enforcement documented near schools",
-      "summary": "The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+      "summary": "The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
       "source": "K-12 Dive",
       "url": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379",
       "category": "全球教育快讯",
@@ -376,7 +402,7 @@
       "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "美国学校附近记录到逾百起移民执法行动",
-      "summary_zh": "国土安全部坚称其“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
+      "summary_zh": "美国国土安全部表示，它“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
     },
     {
       "title": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
@@ -507,32 +533,6 @@
       "source_type": "媒体与行业",
       "title_zh": "我不知道我正在教未来教师的课程：教学决策的隐藏课程",
       "summary_zh": "我不是一个技术含量低的老师。我的职前教师在大学课堂上使用协作在线文档、数字讨论板和人工智能 (AI) 工具。我希望他们在离开我的课程时为现代 K-12 教室的教学做好准备，并对新兴技术充满信心。但有一天下午，我们的 Wi-Fi 断了。我没有等待它回来，而是拿出了图表纸和记号笔。我期待着呻吟声。相反，房间里充满了活力。学生们在想法之间画出图片和箭头。他们进行辩论并以彼此的工作为基础。他们站起来并移动了一个"
-    },
-    {
-      "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop",
-      "summary": "Fewer student and permanent arrivals pushed Australia's net overseas migration down for a third straight year in 2025/26, data from the Australian Bureau of Statistics shows. The post Australia’s net overseas migration falls for third straight year as student arrivals drop appeared first on The PIE News .",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/australias-net-overseas-migration-falls-for-third-straight-year-as-student-arrivals-drop",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "由于学生人数下降，澳大利亚海外净移民数量连续第三年下降",
-      "summary_zh": "澳大利亚统计局的数据显示，学生和永久移民的减少导致澳大利亚 2025/26 年度海外净移民人数连续第三年下降。"
-    },
-    {
-      "title": "Year in review: What we learned in 2026",
-      "summary": "AI, AI, AI Did you really think you could escape the acronym for an entire two minutes? Sorry, but no. There is no avoiding the truth that generative AI has upended the way students research study abroad and how they make their ultimate decisions. Stealth applicants (who remain invisible to marketing and admission teams until… The post Year in review: What we learned in 2026 appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026",
-      "category": "AI与未来教育",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "回顾一年：2026 年我们学到了什么",
-      "summary_zh": "AI，AI，AI 您真的认为您可以在整整两分钟内摆脱这个缩写词吗？抱歉，但是没有。无可回避的事实是，生成式人工智能已经颠覆了学生出国留学的方式以及他们做出最终决定的方式。隐形申请者（营销和招生团队对他们保持隐形，直到...... 后一年回顾：我们在 2026 年了解到的情况首先出现在 ICEF Monitor - 国际学生招生的市场情报中。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -853,8 +853,8 @@
     "successful_feed_count": 72,
     "page_count": 6,
     "successful_page_count": 4,
-    "collected_count": 1518,
-    "unique_count": 1508,
+    "collected_count": 1519,
+    "unique_count": 1509,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
