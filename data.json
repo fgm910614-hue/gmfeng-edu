@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-20T19:28:52+00:00",
+  "updated": "2026-12-20T23:45:14+00:00",
   "items": [
+    {
+      "title": "Go8 submission to ATEC discussion paper Towards a Costing and Pricing Framework for Commonwealth Supported Places in Universities",
+      "summary": "he Go8 supports the development of a transparent, evidence-based approach to university costing and pricing. However, the ATEC’s proposed framework must not become another mechanism for reducing university funding, standardising institutional delivery or redistributing an already inadequate funding pool.",
+      "source": "澳大利亚八校联盟",
+      "url": "https://go8.edu.au/go8-submission-atec-discussion-paper-towards-a-costing-and-pricing-framework-for-commonwealth-supported-places",
+      "category": "全球教育快讯",
+      "region": "澳大利亚",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "Go8 向 ATEC 讨论文件《为联邦支持的大学院校建立成本计算和定价框架》提交",
+      "summary_zh": "Go8 支持开发一种透明的、基于证据的大学成本和定价方法。然而，ATEC 提出的框架绝不能成为减少大学经费、标准化机构交付或重新分配本已不足的资金池的另一种机制。"
+    },
+    {
+      "title": "2026: The Blog of the Year",
+      "summary": "This post, by Lauren Martyn, is the most read of the year on EduResearch Matters. Lauren Martyn is a PhD researcher in educational innovation and lecturer in the School of Design and Architecture at Swinburne University. Her post was informed by her PhD research on integrated curriculum design and what makes innovative learning possible in […] The post 2026: The Blog of the Year appeared first on EduResearch Matters .",
+      "source": "澳大利亚教育研究协会",
+      "url": "https://blog.aare.edu.au/2026/12/21/2026-the-blog-of-the-year",
+      "category": "国际课程研究",
+      "region": "澳大利亚",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "2026：年度博客",
+      "summary_zh": "这篇由 Lauren Martyn 撰写的文章是 EduResearch Matters 年度阅读量最高的文章。劳伦·马丁 (Lauren Martyn) 是斯威本大学设计与建筑学院教育创新博士研究员兼讲师。她的帖子是基于她对综合课程设计以及如何使创新学习成为可能的博士研究的启发。2026 年后：年度博客首先出现在 EduResearch Matters 上。"
+    },
     {
       "source": "教育部新闻通稿",
       "region": "中国内地",
@@ -104,6 +130,45 @@
       "source_type": "媒体与行业",
       "title_zh": "大学体育改革通过国会，迎来新时代",
       "summary_zh": ""
+    },
+    {
+      "title": "Giáo dục 2026 - Chính sách dồn dập, trường lớp đổi 'hình hài'",
+      "summary": "Cả nước giảm 19.000 trường công lập nhưng có thêm hơn 100 trường nội trú biên giới, giáo viên được tăng phụ cấp song phải dạy tăng tiết..., góp phần vào bức tranh giáo dục 2026 vừa thu gọn vừa mở rộng, giữa bê bối thi cử và \"cơn khát\" sách giáo khoa.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/giao-duc-2026-chinh-sach-don-dap-truong-lop-doi-hinh-hai-5156377.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "教育 2026 - 政策力度加大，学校改变“形态”",
+      "summary_zh": "该国减少了19,000所公立学校，但有100多所边境寄宿学校。教师的津贴增加，但必须教授更多课程……在考试丑闻和对教科书的“渴求”中，导致 2026 年的教育图景既萎缩又扩大。"
+    },
+    {
+      "title": "Thủ khoa bác sĩ nội trú tự trách vì là 'gánh nặng' suốt 9 năm",
+      "summary": "Tự trách vì để bố mẹ gồng gánh suốt 9 năm học trong khi bạn bè đã đi làm, có thu nhập, Văn Dũng nghẹn ngào khi nhắc đến bố mẹ trong lễ tốt nghiệp bác sĩ nội trú.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/thu-khoa-bac-si-noi-tru-tu-trach-vi-la-ganh-nang-suot-9-nam-5158167.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "告别演说者是一名住院医生，自责9年来一直是“负担”",
+      "summary_zh": "Van Dung 责怪自己让父母承担了 9 年的学业负担，而他的朋友们都在打工赚钱，在住院医生毕业典礼上提到父母时，Van Dung 哽咽。"
+    },
+    {
+      "title": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
+      "summary": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/dai-hoc-trung-quoc-mo-loi-vao-google-scholar-wikipedia-5158203.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "中文大学开放谷歌学术、维基百科“入口”",
+      "summary_zh": "一些学校的学生和讲师可以通过特殊的访问门户在谷歌学术、维基百科等上搜索外国文献。"
     },
     {
       "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
@@ -223,19 +288,6 @@
       "summary_zh": "2027年全国硕士研究生招生考试今天(20日)进入第二天，全国共设考点2400多个，考场12万个。各地建强考试安防体系，加强对智能作弊设备检测，严防利用AI大模型实施作弊。"
     },
     {
-      "title": "Ba bài toán triệu USD dậy sóng vì AI",
-      "summary": "Trong 4 tháng cuối năm 2026, ba thử thách triệu USD khiến giới toán học bế tắc suốt nhiều thập kỷ bỗng dậy sóng khi các mô hình AI được cho là đã có lời giải.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/ba-bai-toan-trieu-usd-day-song-vi-ai-5158017.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-20",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "价值 300 万美元的问题因人工智能而掀起波澜",
-      "summary_zh": "2026 年最后 4 个月，让数学界陷入数十年僵局的 300 万美元挑战突然掀起波澜，据说 AI 模型已经有了解决方案。"
-    },
-    {
       "title": "Pakistani Students Can Spend 2 Weeks at the UN in Switzerland",
       "summary": "The United Nations (UN) has opened applications for its 65th Graduate Study Programme (GSP), offering Pakistani and other international students … Read More The post Pakistani Students Can Spend 2 Weeks at the UN in Switzerland appeared first on ProPakistani .",
       "source": "巴基斯坦教育资讯",
@@ -314,32 +366,6 @@
       "summary_zh": "18/19 至 26/27 年度 HEP 出于学生资助目的向 SLC 提供的学生退学通知数量的年度统计数据"
     },
     {
-      "title": "Statement from the Go8: Royal Commission on Antisemitism and Social Cohesion Final Report",
-      "summary": "The Group of Eight (Go8) is unequivocal in its commitment to combatting antisemitism and all forms of racism, and to ensuring our universities are safe and inclusive places for all students and staff. The Royal Commission has examined issues of profound importance to Australia, including the responsibility of universities to confront antisemitism and protect the safety and wellbeing of their communities.",
-      "source": "澳大利亚八校联盟",
-      "url": "https://go8.edu.au/go8-statement-royal-commission-on-antisemitism-and-social-cohesion-final-report",
-      "category": "全球教育快讯",
-      "region": "澳大利亚",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "八国集团声明：皇家反犹太主义和社会凝聚力委员会最终报告",
-      "summary_zh": "八国集团 (Go8) 明确致力于打击反犹太主义和一切形式的种族主义，并确保我们的大学为所有学生和教职员工提供安全和包容的场所。皇家委员会审查了对澳大利亚具有深远意义的问题，包括大学对抗反犹太主义和保护社区安全和福祉的责任。"
-    },
-    {
-      "title": "Every Skill is Now an AI Skill",
-      "summary": "For many years, higher education has treated artificial intelligence as a specialised technical skill, often confined to dedicated AI units or discussed as an emerging technology topic. However, today’s reality is different. AI is no longer the responsibility of a single discipline, nor can universities afford to leave AI capability development to standalone subjects while […] The post Every Skill is Now an AI Skill appeared first on EduResearch Matters .",
-      "source": "澳大利亚教育研究协会",
-      "url": "https://blog.aare.edu.au/2026/12/18/every-skill-is-now-an-ai-skill",
-      "category": "AI与未来教育",
-      "region": "澳大利亚",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "现在每项技能都是人工智能技能",
-      "summary_zh": "多年来，高等教育一直将人工智能视为一种专门的技术技能，通常仅限于专门的人工智能单位或作为新兴技术主题进行讨论。然而，今天的现实有所不同。人工智能不再是单一学科的责任，大学也不能将人工智能能力的开发留给独立的学科，而[…]帖子“现在每个技能都是人工智能技能”首先出现在 EduResearch Matters 上。"
-    },
-    {
       "title": "What Is WES Digital Delivery?",
       "summary": "As more organizations make use of secure digital records, we are introducing WES Digital Delivery. It is a new way for eligible applicants to receive, view, and share their credential evaluation online through a secure electronic transmission. This new experience gives applicants online access to their official evaluation report and provides a convenient way for […] The post What Is WES Digital Delivery? appeared first on WES .",
       "source": "世界教育服务 WES",
@@ -393,7 +419,7 @@
     },
     {
       "title": "Over 100 incidents of ICE enforcement documented near schools",
-      "summary": "The U.S. Department of Homeland Security says it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
+      "summary": "The Department of Homeland Security maintains that it “does not target schools.” A tracker shows at least 182 incidents near sensitive locations, a majority at schools.",
       "source": "K-12 Dive",
       "url": "https://www.k12dive.com/news/over-100-incidents-of-ice-enforcement-documented-near-schools/886379",
       "category": "全球教育快讯",
@@ -402,7 +428,7 @@
       "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "美国学校附近记录到逾百起移民执法行动",
-      "summary_zh": "美国国土安全部表示，它“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
+      "summary_zh": "国土安全部坚称其“不针对学校”。追踪器显示敏感地点附近至少发生了 182 起事件，其中大多数发生在学校。"
     },
     {
       "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
@@ -507,32 +533,6 @@
       "source_type": "媒体与行业",
       "title_zh": "毕业生太多，或者毕业生就业机会太少",
       "summary_zh": "彼得·斯科特认为，越来越多的人认为英国毕业生太多，却忽视了硬币的另一面——一个没有创造足够毕业生就业机会的经济体"
-    },
-    {
-      "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
-      "summary": "I am not a low-tech teacher. My preservice teachers use collaborative online documents, digital discussion boards and artificial intelligence (AI) tools in our university classroom. I want them to leave my courses prepared for teaching in modern K-12 classrooms and confident in navigating emerging technologies. But one afternoon, our Wi-Fi went out. Rather than waiting for it to come back, I pulled out chart paper and markers. I expected groans. Instead, the room came alive. Students drew pictures and arrows between ideas. They debated and built on one another’s work. They stood up and moved a",
-      "source": "EdSurge",
-      "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
-      "category": "国际学校情报",
-      "region": "美国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "我不知道我正在教未来教师的课程：教学决策的隐藏课程",
-      "summary_zh": "我不是一个技术含量低的老师。我的职前教师在大学课堂上使用协作在线文档、数字讨论板和人工智能 (AI) 工具。我希望他们在离开我的课程时为现代 K-12 教室的教学做好准备，并对新兴技术充满信心。但有一天下午，我们的 Wi-Fi 断了。我没有等待它回来，而是拿出了图表纸和记号笔。我期待着呻吟声。相反，房间里充满了活力。学生们在想法之间画出图片和箭头。他们进行辩论并以彼此的工作为基础。他们站起来并移动了一个"
-    },
-    {
-      "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop",
-      "summary": "Fewer student and permanent arrivals pushed Australia's net overseas migration down for a third straight year in 2025/26, data from the Australian Bureau of Statistics shows. The post Australia’s net overseas migration falls for third straight year as student arrivals drop appeared first on The PIE News .",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/australias-net-overseas-migration-falls-for-third-straight-year-as-student-arrivals-drop",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "由于学生人数下降，澳大利亚海外净移民数量连续第三年下降",
-      "summary_zh": "澳大利亚统计局的数据显示，学生和永久移民的减少导致澳大利亚 2025/26 年度海外净移民人数连续第三年下降。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -850,17 +850,16 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 71,
+    "successful_feed_count": 72,
     "page_count": 6,
     "successful_page_count": 4,
-    "collected_count": 1460,
-    "unique_count": 1450,
+    "collected_count": 1520,
+    "unique_count": 1510,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
-      "越南快讯教育: HTTPError: HTTP Error 503: Service Unavailable",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
