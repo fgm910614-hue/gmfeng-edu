@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:00:32+00:00",
+  "updated": "2026-12-22T11:54:33+00:00",
   "items": [
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -8,11 +8,37 @@
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
       "category": "全球教育快讯",
       "region": "英国",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "featured_uni": false,
       "source_type": "官方发布",
       "title_zh": "英国更新学生签证担保资质院校及机构名册",
       "summary_zh": "获得许可在学生和儿童学生途径下资助移民学生的机构名单。"
+    },
+    {
+      "title": "Guidance: Postgraduate teaching apprenticeships: funding manual",
+      "summary": "Postgraduate teaching apprenticeship funding manual for initial teacher training (ITT) places for schools and ITT providers.",
+      "source": "Department for Education",
+      "url": "https://www.gov.uk/government/publications/postgraduate-teaching-apprenticeships-funding-manual",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-22",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "指导：研究生教学学徒：资助手册",
+      "summary_zh": "为学校和 ITT 提供商提供初始教师培训 (ITT) 名额的研究生教学学徒资助手册。"
+    },
+    {
+      "title": "SLC issues New Year scam warning to students",
+      "summary": "The Student Loans Company (SLC) is reminding students to be alert ahead of January Maintenance Loan payments.",
+      "source": "英国学生贷款公司 SLC",
+      "url": "https://www.gov.uk/government/news/slc-issues-new-year-scam-warning-to-students",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-22",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "SLC向学生发出新年诈骗警告",
+      "summary_zh": "学生贷款公司（SLC）提醒学生在一月份维持贷款付款之前保持警惕。"
     },
     {
       "source": "广东省教育考试院",
@@ -41,6 +67,19 @@
       "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
     },
     {
+      "title": "A final PhD milestone for 2026: Abdessamad El Amri",
+      "summary": "22.12.26 - Abdessamad El Amri has successfully defended his doctoral thesis, marking an important milestone in his academic journey through the 100 PhDs for Africa programme. His research focused on the design of functional porous organic materials for the selective extraction of gold from electronic waste, exploring new approaches to precious metal recovery and contributing to the development of more sustainable resource management strategies. Electronic waste represents an important secondary source of valuable metals, including gold. However, recovering these resources efficiently remains a",
+      "source": "洛桑联邦理工学院 EPFL",
+      "url": "https://actu.epfl.ch/news/a-final-phd-milestone-for-2026-abdessamad-el-amri",
+      "category": "全球教育快讯",
+      "region": "瑞士",
+      "published": "2026-12-22",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "2026 年最后一个博士学位里程碑：Abdessamad El Amri",
+      "summary_zh": "26.12.26 - Abdessamad El Amri 成功通过了他的博士论文答辩，这标志着他通过非洲 100 名博士项目的学术历程中的一个重要里程碑。他的研究重点是设计用于从电子废物中选择性提取金的功能性多孔有机材料，探索贵金属回收的新方法，并为制定更可持续的资源管理策略做出贡献。电子废物是包括黄金在内的有价值金属的重要二次来源。然而，有效地回收这些资源仍然是一个难题"
+    },
+    {
       "title": "Regulating engineering and manufacturing V Levels at subject level",
       "summary": "We are consulting on the content of our Subject Level Conditions related to V Levels in the engineering and manufacturing sector, to be first taught from September 2028.",
       "source": "英格兰考试监管局 Ofqual",
@@ -54,17 +93,30 @@
       "summary_zh": "我们正在咨询与工程和制造领域 V Level 相关的科目水平条件的内容，该科目将于 2028 年 9 月首次教授。"
     },
     {
-      "title": "Independent report: Independent review into antisemitism in schools and colleges",
-      "summary": "Sir David Bell’s report on the findings from his independent review into antisemitism in schools and colleges in England.",
-      "source": "Department for Education",
-      "url": "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges",
+      "title": "What does a tertiary education system mean for educator development?",
+      "summary": "This blog was kindly authored by Dr Clare Matysova, Research Fellow at Glasgow School of Art. The role of educators in supporting diverse learner journeys Across the UK and internationally, tertiary education policy increasingly recognises the diversity of learners and learner journeys. Learners are combining work and study, returning to education later in life, building […] The post What does a tertiary education system mean for educator development? appeared first on HEPI .",
+      "source": "HEPI",
+      "url": "https://www.hepi.ac.uk/2026/12/22/what-does-a-tertiary-education-system-mean-for-educator-development",
       "category": "全球教育快讯",
       "region": "英国",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "独立报告：对学校和学院反犹太主义的独立审查",
-      "summary_zh": "大卫·贝尔爵士关于他对英格兰学校和大学反犹太主义的独立审查结果的报告。"
+      "source_type": "考试与研究机构",
+      "title_zh": "高等教育体系对教育工作者的发展意味着什么？",
+      "summary_zh": "本博客由格拉斯哥艺术学院研究员 Clare Matysova 博士友情撰写。教育工作者在支持多样化学习者旅程中的作用 在英国和国际上，高等教育政策越来越认识到学习者和学习者旅程的多样性。学习者正在将工作和学习结合起来，在以后的生活中重返教育，建立[...]帖子高等教育体系对教育者发展意味着什么？首先出现在 HEPI 上。"
+    },
+    {
+      "title": "how to cook dinner for thirty of your friends",
+      "summary": "1. go to brothers’ marketplace that’s the bougie expensive grocery store in kendall square. yes, it’s expensive, but it’s really close by and it’s not your money you’re spending. send a message to your floor’s group chat that you’re borrowing one of the carts in order to get stuff back easily. wander the aisles. buy […]",
+      "source": "麻省理工本科招生博客",
+      "url": "https://mitadmissions.org/blogs/entry/how-to-cook-dinner-for-thirty-of-your-friends",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-22",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "如何为你的三十个朋友做晚餐",
+      "summary_zh": "1. 去兄弟市场，那是肯德尔广场的 bougie 昂贵杂货店。是的，它很贵，但它真的很近，而且你花的不是你的钱。向所在楼层的群聊发送一条消息，告知您正在借用一辆推车，以便轻松取回物品。在过道里闲逛。买 […]"
     },
     {
       "title": "Go8 submission to ATEC discussion paper Towards a Costing and Pricing Framework for Commonwealth Supported Places in Universities",
@@ -91,19 +143,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "2026：年度博客",
       "summary_zh": "这篇由 Lauren Martyn 撰写的文章是 EduResearch Matters 年度阅读量最高的文章。劳伦·马丁 (Lauren Martyn) 是斯威本大学设计与建筑学院教育创新博士研究员兼讲师。她的帖子是基于她对综合课程设计以及如何使创新学习成为可能的博士研究的启发。2026 年后：年度博客首先出现在 EduResearch Matters 上。"
-    },
-    {
-      "title": "If small courses go, inequalities grow: the case for regional collaboration in healthcare professional education",
-      "summary": "This blog was kindly authored by Professor Rich Clancy-Kyle, Professor of Allied Health & Nursing, Faculty of Public, Professional & Community Studies, Plymouth Marjon University University leaders are making unenviable choices that will shape the regions their institutions serve for years. It’s an inescapable truth that institutional survival is at stake and financial sustainability must […] The post If small courses go, inequalities grow: the case for regional collaboration in healthcare professional education appeared first on HEPI .",
-      "source": "HEPI",
-      "url": "https://www.hepi.ac.uk/2026/12/21/if-small-courses-go-inequalities-grow-the-case-for-regional-collaboration-in-healthcare-professional-education",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-21",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "如果取消小型课程，不平等就会加剧：医疗保健专业教育区域合作的案例",
-      "summary_zh": "本博客由普利茅斯马洪大学公共、专业和社区研究学院联合健康与护理学教授 Rich Clancy-Kyle 教授友情撰写 大学领导者正在做出一些令人羡慕的选择，这将影响其机构多年来所服务的地区。这是一个不可避免的事实，机构生存受到威胁，财务可持续性必须[...]如果小型课程消失，不平等就会加剧：医疗保健专业教育区域合作的案例首先出现在 HEPI 上。"
     },
     {
       "title": "Districts Still Waiting on Feds to Act on Investigations of Staff Misconduct",
@@ -262,6 +301,19 @@
       "summary_zh": ""
     },
     {
+      "title": "Only 18% of Singapore graduates 'very confident' their education prepares them for the AI-era workplace",
+      "summary": "Suria News Online, 19 December 2026",
+      "source": "新加坡国立大学",
+      "url": "https://news.nus.edu.sg/only-18-of-singapore-graduates-very-confident-their-education-prepares-them-for-the-ai-era-workplace",
+      "category": "全球教育快讯",
+      "region": "新加坡",
+      "published": "2026-12-20",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "只有 18% 的新加坡毕业生“非常有信心”他们的教育能够帮助他们为人工智能时代的工作场所做好准备",
+      "summary_zh": "Suria 新闻在线，2026 年 12 月 19 日"
+    },
+    {
       "title": "UBC graduates help power B.C.’s multibillion-dollar film and TV industry",
       "summary": "Pushing the economy forward: From makeup artists to producers to screenwriters, UBC graduates bolster the talent pipeline for B.C.’s film and television industry.",
       "source": "UBC 大学新闻",
@@ -314,19 +366,6 @@
       "summary_zh": "由资深教育行业专家主持的关于学校 RISE 接收质量的系列网络研讨会。"
     },
     {
-      "title": "I gave a TED Talk at MIT [twice]",
-      "summary": "Tldr; I gave a TEDx Talk, and then gave it again for my friends. Both are linked here. Watch the one I did for just my friends, I think I did a better job there. Blog Below! A Month Before the TED Talk: In a blog I have yet-to-finish, titled “I made the MIT […]",
-      "source": "麻省理工本科招生博客",
-      "url": "https://mitadmissions.org/blogs/entry/how-i-gave-a-ted-talk-at-mit-twice",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-20",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "我在麻省理工学院做了一次 TED 演讲 [两次]",
-      "summary_zh": "太棒了；我做了一次 TEDx 演讲，然后又为我的朋友们做了一次。两者都在这里链接。看看我为我的朋友做的那个，我认为我在那里做得更好。下面的博客！ TED 演讲前一个月：在我尚未完成的博客中，标题为“我创造了麻省理工学院 [...]"
-    },
-    {
       "title": "「家长智Net」最新推介：(影片)「玩乐充电站—为孩子成长与亲子关系充充电」家长讲座 -如何成为游戏引导者",
       "summary": "打开原文查看完整内容。",
       "source": "香港教育局",
@@ -351,19 +390,6 @@
       "source_type": "官方发布",
       "title_zh": "AI 与课程作业：师生如何共同应对？",
       "summary_zh": "发布机构鼓励教师与学生坦诚讨论在课程作业中使用人工智能的问题，并提供了相应的讨论工具包。"
-    },
-    {
-      "title": "PEL PhD Thesis - Mr. Amin Darvishzadeh",
-      "summary": "21.12.26 - On Solid State Transformers: Application of Resonant Conversion Mr. Amin Darvishzadeh has successfully defended his Ph.D. thesis, titled \"On Solid State Transformers: Application of Resonant Conversion\". The examination committee was composed of Prof. Jonas Huber (ETHZ, Switzerland), Prof. Levy Costa (TU/e, Netherlands), Dr. Marko Petkovic (Hitachi Energy, Switzerland), and was supported by Prof. Mario Paolone (EPFL, Switzerland). The thesis focuses on applying and improving resonant DC-DC converters inside non-modular (monolithic) and modular realizations of Solid-State Transformer",
-      "source": "洛桑联邦理工学院 EPFL",
-      "url": "https://actu.epfl.ch/news/pel-phd-thesis-mr-amin-darvishzadeh",
-      "category": "全球教育快讯",
-      "region": "瑞士",
-      "published": "2026-12-21",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "PEL 博士论文 - Amin Darvishzadeh 先生",
-      "summary_zh": "21.12.26 - 关于固态变压器：谐振转换的应用 Amin Darvishzadeh 先生已成功完成博士学位答辩。论文题目为“固态变压器：谐振转换的应用”。审查委员会由 Jonas Huber 教授（瑞士联邦理工学院）、Levy Costa 教授（荷兰 TU/e）、Marko Petkovic 博士（瑞士日立能源）组成，并得到 Mario Paolone 教授（瑞士洛桑联邦理工学院）的支持。本论文的重点是在固态变压器的非模块化（单片）和模块化实现中应用和改进谐振 DC-DC 转换器"
     },
     {
       "title": "Music Lecturer Brings Forgotten Music to Life Through Student Collaboration",
@@ -403,19 +429,6 @@
       "source_type": "官方发布",
       "title_zh": "法定指导：关键阶段2教师评估指导",
       "summary_zh": "为参与管理和调节法定关键阶段 2 (KS2) 教师评估的学校和地方当局提供指南。"
-    },
-    {
-      "title": "Official Statistics: Early-in-year student withdrawal notifications: academic year 2018/19 to 2026/27",
-      "summary": "In year statistics on the number of notifications of student withdrawals provided to SLC by HEPs for the purpose of student finance in AY 18/19 to 26/27",
-      "source": "英国学生贷款公司 SLC",
-      "url": "https://www.gov.uk/government/statistics/early-in-year-student-withdrawal-notifications-academic-year-201819-to-202627",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "官方统计：年初学生退学通知：2018/19 学年至 2026/27 学年",
-      "summary_zh": "18/19 至 26/27 年度 HEP 出于学生资助目的向 SLC 提供的学生退学通知数量的年度统计数据"
     },
     {
       "title": "What Is WES Digital Delivery?",
@@ -468,19 +481,6 @@
       "source_type": "院校发布",
       "title_zh": "我爱洛杉矶：寒假特辑",
       "summary_zh": "假期留在洛杉矶？这里有一些值得参加的节日活动。"
-    },
-    {
-      "title": "Smith sisterhood: NUS student finds community at historic US women’s college",
-      "summary": "During her Student Exchange Programme (SEP) at Smith College in the United States, NUS College and Faculty of Science undergraduate Glenys Gracelynn Darmawan became part of a welcoming and empowering community that shaped her academic and personal journey, discovering new ways to learn and connecting with people from across the world.",
-      "source": "新加坡国立大学",
-      "url": "https://news.nus.edu.sg/smith-sisterhood-nus-student-finds-community-at-historic-us-womens-college",
-      "category": "全球教育快讯",
-      "region": "新加坡",
-      "published": "2026-12-17",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "史密斯姐妹情谊：新加坡国立大学学生在历史悠久的美国女子学院找到社区",
-      "summary_zh": "在美国史密斯学院的学生交换计划 (SEP) 期间，新加坡国立大学学院和理学院的本科生 Glenys Gracelynn Darmawan 成为了一个热情好客、充满力量的社区的一部分，这个社区塑造了她的学术和个人旅程，发现了学习和与世界各地的人们联系的新方法。"
     },
     {
       "title": "How a century of educational gains may have helped reduce dementia in America",
@@ -850,20 +850,21 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 70,
+    "successful_feed_count": 68,
     "page_count": 6,
-    "successful_page_count": 3,
-    "collected_count": 1483,
-    "unique_count": 1472,
+    "successful_page_count": 4,
+    "collected_count": 1664,
+    "unique_count": 1653,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
+      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "澳大利亚八校联盟: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
+      "欧洲高教研究: URLError: <urlopen error timed out>",
       "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
-      "教育部新闻通稿 page: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
       "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
