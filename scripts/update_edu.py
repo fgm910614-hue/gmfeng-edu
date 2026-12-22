@@ -543,13 +543,24 @@ def priority_order(items):
             weight += 17
         elif '招生办' in x['source'] or 'UCAS' in x['source']:
             weight += 10
+        title = x['title'].lower()
+        if re.search(r'报名|招生|录取|学费|考期|考试时间|签证|延期|截止|deadline|tuition|financial aid|visa|licensed sponsors|entry requirements|application(s)? (open|close)|exam (date|schedule)', title):
+            weight += 39
+        elif re.search(r'政策|教育部|资助|regulation|funding|education policy|school closures', title):
+            weight += 16
+        if re.search(r'december grads|music lecturer|commencement|graduat(e|es|ion) (ceremony|help)|alumni|webinar|thesis|year in review|winter break|wins .*scholarship|concert|年度回顾', title):
+            weight -= 37
+        if '考试准备' in title or '准备就绪' in title:
+            weight -= 32
+        if 'tuition' in title or 'student visa' in title:
+            weight += 19
         return datetime.fromisoformat(x['published']).toordinal() * 14 + weight
     ordered = sorted(items, key=score, reverse=True)
     # Avoid a single publisher taking over the lead positions.
     lead, rest, seen = [], [], set()
     for x in ordered:
         publisher = {'英国教育部新闻':'Department for Education'}.get(x['source'], x['source'])
-        if len(lead) < 6 and publisher not in seen and sum(a['region']==x['region'] for a in lead)<3 and score(x) >= score(ordered[0]) - 55:
+        if len(lead) < 6 and publisher not in seen and sum(a['region']==x['region'] for a in lead)<3 and score(x) >= score(ordered[0]) - 32:
             lead.append(x)
             seen.add(publisher)
         else:

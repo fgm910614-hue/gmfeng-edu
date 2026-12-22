@@ -1,5 +1,6 @@
 """Check date mentions, not eligibility or deadline semantics."""
 import json,re,calendar
+from official_rows import sat,ucas
 from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -43,14 +44,19 @@ def mentions(text,day):
 
 def main():
     today=datetime.now(zone).date().isoformat()
-    if target.exists():
-        previous=json.loads(target.read_text())
-        if previous['checked']==today and all(v=='match' for v in previous['checks'].values()):
-            return
+    previous=json.loads(target.read_text()) if target.exists() else {}
     ids=sorted({e[1] for e in events})
     with ThreadPoolExecutor(5) as pool:
         pages=dict(zip(ids,pool.map(read,ids)))
     if not any(pages.values()):raise RuntimeError('No official pages available')
     checks={i+'-'+day:('match' if mentions(pages[i],day) else 'missing' if pages[i] else 'unavailable') for day,i,*_ in events}
-    target.write_text(json.dumps(dict(checked=today,checks=checks),indent=2)+'\n')
+    groups=previous.get('groups',{})
+    for i,parse in [('3',ucas),('6',sat)]:
+        try:
+            rows=parse(pages[i])
+        except ValueError:
+            rows=[]
+        if rows:
+            groups[i]={'checked':today,'rows':rows}
+    target.write_text(json.dumps(dict(checked=today,checks=checks,groups=groups),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()

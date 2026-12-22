@@ -2,45 +2,6 @@
   "updated": "2026-12-21T23:10:43+00:00",
   "items": [
     {
-      "title": "UBC graduates help power B.C.’s multibillion-dollar film and TV industry",
-      "summary": "Pushing the economy forward: From makeup artists to producers to screenwriters, UBC graduates bolster the talent pipeline for B.C.’s film and television industry.",
-      "source": "UBC 大学新闻",
-      "url": "https://news.ubc.ca/2026/12/ubc-graduates-help-power-b-c-s-multibillion-dollar-film-and-tv-industry",
-      "category": "全球教育快讯",
-      "region": "加拿大",
-      "published": "2026-12-22",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "UBC 毕业生帮助推动 BC 省价值数十亿美元的电影和电视产业",
-      "summary_zh": "推动经济发展：从化妆师到制片人再到编剧，UBC 毕业生为 BC 省的电影和电视行业提供了人才储备。"
-    },
-    {
-      "title": "At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others",
-      "summary": "Over 850 undergraduate and graduate students received diplomas at this year's event. The post At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others appeared first on Berkeley News .",
-      "source": "加州大学伯克利分校",
-      "url": "https://news.berkeley.edu/2026/12/21/at-winter-commencement-2026-graduates-are-encouraged-to-honor-their-kuleana-and-illuminate-others",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-22",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "在 2026 年冬季毕业典礼上，鼓励毕业生“纪念他们的 kuleana”并照亮他人",
-      "summary_zh": "超过 850 名本科生和研究生在今年的活动中获得了文凭。这篇文章在 2026 年冬季毕业典礼上鼓励毕业生“尊重他们的 kuleana”并照亮他人，该帖子首先出现在《伯克利新闻》上。"
-    },
-    {
-      "title": "Cornell education equips December grads to tackle big problems",
-      "summary": "Nearly 500 graduates and 1,700 friends and family celebrated at the 24th December Recognition Ceremony on Dec. 20.",
-      "source": "康奈尔大学",
-      "url": "https://news.cornell.edu/stories/2026/12/cornell-education-equips-december-grads-tackle-big-problems",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-22",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "康奈尔大学教育培养十二月毕业生解决重大问题的能力",
-      "summary_zh": "12 月 20 日，近 500 名毕业生和 1,700 名朋友和家人参加了 12 月 24 日表彰仪式。"
-    },
-    {
       "title": "Guidance: Register of licensed sponsors: students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
       "source": "UK Visas and Immigration",
@@ -50,21 +11,34 @@
       "published": "2026-12-21",
       "featured_uni": false,
       "source_type": "官方发布",
-      "title_zh": "指导：许可赞助商名册：学生",
+      "title_zh": "英国更新学生签证担保资质院校及机构名册",
       "summary_zh": "获得许可在学生和儿童学生途径下资助移民学生的机构名单。"
     },
     {
-      "title": "Reception quality webinar series",
-      "summary": "Series of webinars on RISE reception quality in schools led by senior education sector experts.",
-      "source": "英国教育部新闻",
-      "url": "https://www.gov.uk/government/case-studies/reception-quality-webinar-series",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-21",
+      "source": "广东省教育考试院",
+      "region": "大湾区",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_5007137.html",
+      "title": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
+      "summary": "",
+      "published": "2026-12-18",
       "featured_uni": false,
       "source_type": "官方发布",
-      "title_zh": "接待质量网络研讨会系列",
-      "summary_zh": "由资深教育行业专家主持的关于学校 RISE 接收质量的系列网络研讨会。"
+      "category": "考试与测评",
+      "title_zh": "广东公布 2027 年 4 月、10 月自学考试课程、时间及教材安排",
+      "summary_zh": ""
+    },
+    {
+      "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
+      "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
+      "source": "加州理工学院 Caltech",
+      "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
+      "category": "教育行业研究",
+      "region": "美国",
+      "published": "2026-12-18",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
+      "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
     },
     {
       "title": "Regulating engineering and manufacturing V Levels at subject level",
@@ -91,32 +65,6 @@
       "source_type": "官方发布",
       "title_zh": "独立报告：对学校和学院反犹太主义的独立审查",
       "summary_zh": "大卫·贝尔爵士关于他对英格兰学校和大学反犹太主义的独立审查结果的报告。"
-    },
-    {
-      "title": "PEL PhD Thesis - Mr. Amin Darvishzadeh",
-      "summary": "21.12.26 - On Solid State Transformers: Application of Resonant Conversion Mr. Amin Darvishzadeh has successfully defended his Ph.D. thesis, titled \"On Solid State Transformers: Application of Resonant Conversion\". The examination committee was composed of Prof. Jonas Huber (ETHZ, Switzerland), Prof. Levy Costa (TU/e, Netherlands), Dr. Marko Petkovic (Hitachi Energy, Switzerland), and was supported by Prof. Mario Paolone (EPFL, Switzerland). The thesis focuses on applying and improving resonant DC-DC converters inside non-modular (monolithic) and modular realizations of Solid-State Transformer",
-      "source": "洛桑联邦理工学院 EPFL",
-      "url": "https://actu.epfl.ch/news/pel-phd-thesis-mr-amin-darvishzadeh",
-      "category": "全球教育快讯",
-      "region": "瑞士",
-      "published": "2026-12-21",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "PEL 博士论文 - Amin Darvishzadeh 先生",
-      "summary_zh": "21.12.26 - 关于固态变压器：谐振转换的应用 Amin Darvishzadeh 先生已成功完成博士学位答辩。论文题目为“固态变压器：谐振转换的应用”。审查委员会由 Jonas Huber 教授（瑞士联邦理工学院）、Levy Costa 教授（荷兰 TU/e）、Marko Petkovic 博士（瑞士日立能源）组成，并得到 Mario Paolone 教授（瑞士洛桑联邦理工学院）的支持。本论文的重点是在固态变压器的非模块化（单片）和模块化实现中应用和改进谐振 DC-DC 转换器"
-    },
-    {
-      "title": "Music Lecturer Brings Forgotten Music to Life Through Student Collaboration",
-      "summary": "Students explore 19th-century manuscripts by Beethoven, Mendelssohn and Joseph Mayseder to discover how historical sources are transformed into modern scholarly editions.",
-      "source": "曼彻斯特大学",
-      "url": "https://www.manchester.ac.uk/about/news/music-lecturer-brings-forgotten-music-to-life-through-student-collaboration",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-21",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "音乐讲师通过学生合作将被遗忘的音乐带入生活",
-      "summary_zh": "学生们探索贝多芬、门德尔松和约瑟夫·梅塞德 19 世纪的手稿，了解历史资料如何转化为现代学术版本。"
     },
     {
       "title": "Go8 submission to ATEC discussion paper Towards a Costing and Pricing Framework for Commonwealth Supported Places in Universities",
@@ -314,43 +262,56 @@
       "summary_zh": ""
     },
     {
-      "source": "广东省教育考试院",
-      "region": "大湾区",
-      "url": "https://eea.gd.gov.cn/tzgg/content/post_5007137.html",
-      "title": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
-      "summary": "",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "category": "考试与测评",
-      "title_zh": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
-      "summary_zh": ""
-    },
-    {
-      "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
-      "summary": "Colwell will pursue two years of graduate study in the United Kingdom. She is among 55 Marshall Scholars selected for the 2027 cohort.",
-      "source": "普林斯顿大学",
-      "url": "https://www.princeton.edu/news/2026/12/18/princeton-senior-lucia-colwell-wins-marshall-scholarship",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-19",
+      "title": "UBC graduates help power B.C.’s multibillion-dollar film and TV industry",
+      "summary": "Pushing the economy forward: From makeup artists to producers to screenwriters, UBC graduates bolster the talent pipeline for B.C.’s film and television industry.",
+      "source": "UBC 大学新闻",
+      "url": "https://news.ubc.ca/2026/12/ubc-graduates-help-power-b-c-s-multibillion-dollar-film-and-tv-industry",
+      "category": "全球教育快讯",
+      "region": "加拿大",
+      "published": "2026-12-22",
       "featured_uni": true,
       "source_type": "院校发布",
-      "title_zh": "普林斯顿大学大四学生露西亚·科尔韦尔获马歇尔奖学金",
-      "summary_zh": "科尔韦尔入选2027届马歇尔奖学金项目，将赴英国攻读两年研究生课程。本届共有55人入选。"
+      "title_zh": "UBC 毕业生帮助推动 BC 省价值数十亿美元的电影和电视产业",
+      "summary_zh": "推动经济发展：从化妆师到制片人再到编剧，UBC 毕业生为 BC 省的电影和电视行业提供了人才储备。"
     },
     {
-      "title": "I <3 LA: Winter Break Edition",
-      "summary": "We share some fun activities throughout the holiday season throughout Los Angeles!",
-      "source": "南加州大学招生办",
-      "url": "https://www.admissionblog.usc.edu/p/i-3-la-winter-break-edition",
-      "category": "全球升学申请",
+      "title": "At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others",
+      "summary": "Over 850 undergraduate and graduate students received diplomas at this year's event. The post At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others appeared first on Berkeley News .",
+      "source": "加州大学伯克利分校",
+      "url": "https://news.berkeley.edu/2026/12/21/at-winter-commencement-2026-graduates-are-encouraged-to-honor-their-kuleana-and-illuminate-others",
+      "category": "全球教育快讯",
       "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": false,
+      "published": "2026-12-22",
+      "featured_uni": true,
       "source_type": "院校发布",
-      "title_zh": "我爱洛杉矶：寒假特辑",
-      "summary_zh": "假期留在洛杉矶？这里有一些值得参加的节日活动。"
+      "title_zh": "在 2026 年冬季毕业典礼上，鼓励毕业生“纪念他们的 kuleana”并照亮他人",
+      "summary_zh": "超过 850 名本科生和研究生在今年的活动中获得了文凭。这篇文章在 2026 年冬季毕业典礼上鼓励毕业生“尊重他们的 kuleana”并照亮他人，该帖子首先出现在《伯克利新闻》上。"
+    },
+    {
+      "title": "Cornell education equips December grads to tackle big problems",
+      "summary": "Nearly 500 graduates and 1,700 friends and family celebrated at the 24th December Recognition Ceremony on Dec. 20.",
+      "source": "康奈尔大学",
+      "url": "https://news.cornell.edu/stories/2026/12/cornell-education-equips-december-grads-tackle-big-problems",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-22",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "康奈尔大学教育培养十二月毕业生解决重大问题的能力",
+      "summary_zh": "12 月 20 日，近 500 名毕业生和 1,700 名朋友和家人参加了 12 月 24 日表彰仪式。"
+    },
+    {
+      "title": "Reception quality webinar series",
+      "summary": "Series of webinars on RISE reception quality in schools led by senior education sector experts.",
+      "source": "英国教育部新闻",
+      "url": "https://www.gov.uk/government/case-studies/reception-quality-webinar-series",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "接待质量网络研讨会系列",
+      "summary_zh": "由资深教育行业专家主持的关于学校 RISE 接收质量的系列网络研讨会。"
     },
     {
       "title": "I gave a TED Talk at MIT [twice]",
@@ -364,19 +325,6 @@
       "source_type": "院校发布",
       "title_zh": "我在麻省理工学院做了一次 TED 演讲 [两次]",
       "summary_zh": "太棒了；我做了一次 TEDx 演讲，然后又为我的朋友们做了一次。两者都在这里链接。看看我为我的朋友做的那个，我认为我在那里做得更好。下面的博客！ TED 演讲前一个月：在我尚未完成的博客中，标题为“我创造了麻省理工学院 [...]"
-    },
-    {
-      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
-      "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
-      "source": "MIT 教育教学",
-      "url": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "麻省理工学院航空航天系校友带工程领导力课程的学生实践项目管理",
-      "summary_zh": "每年1月的自主活动期，航空航天系校友都会回到新罕布什尔州一处偏远的研修地，支持这门曾影响他们职业生涯的课程。"
     },
     {
       "title": "「家长智Net」最新推介：(影片)「玩乐充电站—为孩子成长与亲子关系充充电」家长讲座 -如何成为游戏引导者",
@@ -405,17 +353,30 @@
       "summary_zh": "发布机构鼓励教师与学生坦诚讨论在课程作业中使用人工智能的问题，并提供了相应的讨论工具包。"
     },
     {
-      "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
-      "summary": "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income families. \"Caltech's continued preeminence depends on our ability to recruit students of exceptional talent and promise, irrespective of their financial circumstances,\" says Caltech President Ray Jayawardhana, the Sonja and William Davidow Presidential Chair and professor of astronomy. \"We have a responsibi",
-      "source": "加州理工学院 Caltech",
-      "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
-      "category": "教育行业研究",
-      "region": "美国",
-      "published": "2026-12-18",
+      "title": "PEL PhD Thesis - Mr. Amin Darvishzadeh",
+      "summary": "21.12.26 - On Solid State Transformers: Application of Resonant Conversion Mr. Amin Darvishzadeh has successfully defended his Ph.D. thesis, titled \"On Solid State Transformers: Application of Resonant Conversion\". The examination committee was composed of Prof. Jonas Huber (ETHZ, Switzerland), Prof. Levy Costa (TU/e, Netherlands), Dr. Marko Petkovic (Hitachi Energy, Switzerland), and was supported by Prof. Mario Paolone (EPFL, Switzerland). The thesis focuses on applying and improving resonant DC-DC converters inside non-modular (monolithic) and modular realizations of Solid-State Transformer",
+      "source": "洛桑联邦理工学院 EPFL",
+      "url": "https://actu.epfl.ch/news/pel-phd-thesis-mr-amin-darvishzadeh",
+      "category": "全球教育快讯",
+      "region": "瑞士",
+      "published": "2026-12-21",
       "featured_uni": true,
       "source_type": "院校发布",
-      "title_zh": "加州理工学院宣布：2027–28 学年本科学费维持不变",
-      "summary_zh": "校方表示，这项决定是减轻学生就读负担的措施之一。"
+      "title_zh": "PEL 博士论文 - Amin Darvishzadeh 先生",
+      "summary_zh": "21.12.26 - 关于固态变压器：谐振转换的应用 Amin Darvishzadeh 先生已成功完成博士学位答辩。论文题目为“固态变压器：谐振转换的应用”。审查委员会由 Jonas Huber 教授（瑞士联邦理工学院）、Levy Costa 教授（荷兰 TU/e）、Marko Petkovic 博士（瑞士日立能源）组成，并得到 Mario Paolone 教授（瑞士洛桑联邦理工学院）的支持。本论文的重点是在固态变压器的非模块化（单片）和模块化实现中应用和改进谐振 DC-DC 转换器"
+    },
+    {
+      "title": "Music Lecturer Brings Forgotten Music to Life Through Student Collaboration",
+      "summary": "Students explore 19th-century manuscripts by Beethoven, Mendelssohn and Joseph Mayseder to discover how historical sources are transformed into modern scholarly editions.",
+      "source": "曼彻斯特大学",
+      "url": "https://www.manchester.ac.uk/about/news/music-lecturer-brings-forgotten-music-to-life-through-student-collaboration",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-21",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "音乐讲师通过学生合作将被遗忘的音乐带入生活",
+      "summary_zh": "学生们探索贝多芬、门德尔松和约瑟夫·梅塞德 19 世纪的手稿，了解历史资料如何转化为现代学术版本。"
     },
     {
       "title": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?",
@@ -470,19 +431,6 @@
       "summary_zh": "符合条件的申请人可以通过安全的电子渠道在线接收、查看和分享学历认证报告。"
     },
     {
-      "title": "Your Year in Review – No Resolutions Required",
-      "summary": "The key to a successful blog post: know your audience! Here we have high-achieving high schoolers, Counselor of the Year-level professionals, PTA-card-carrying parents… in short, people with to-do lists. Am I close? I bet I am. We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions. It may be […]",
-      "source": "佐治亚理工招生办",
-      "url": "https://sites.gatech.edu/admission-blog/2026/12/17/your-year-in-review-no-resolutions-required",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "回顾这一年——无需决议",
-      "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
-    },
-    {
       "title": "2026: A year of preparing learners for a changing world",
       "summary": "打开原文查看完整内容。",
       "source": "剑桥国际教育博客",
@@ -494,6 +442,32 @@
       "source_type": "考试与研究机构",
       "title_zh": "2026 年：让学习者为不断变化的世界做好准备的一年",
       "summary_zh": "打开原文查看完整内容。"
+    },
+    {
+      "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
+      "summary": "Colwell will pursue two years of graduate study in the United Kingdom. She is among 55 Marshall Scholars selected for the 2027 cohort.",
+      "source": "普林斯顿大学",
+      "url": "https://www.princeton.edu/news/2026/12/18/princeton-senior-lucia-colwell-wins-marshall-scholarship",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "普林斯顿大学大四学生露西亚·科尔韦尔获马歇尔奖学金",
+      "summary_zh": "科尔韦尔入选2027届马歇尔奖学金项目，将赴英国攻读两年研究生课程。本届共有55人入选。"
+    },
+    {
+      "title": "I <3 LA: Winter Break Edition",
+      "summary": "We share some fun activities throughout the holiday season throughout Los Angeles!",
+      "source": "南加州大学招生办",
+      "url": "https://www.admissionblog.usc.edu/p/i-3-la-winter-break-edition",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "我爱洛杉矶：寒假特辑",
+      "summary_zh": "假期留在洛杉矶？这里有一些值得参加的节日活动。"
     },
     {
       "title": "Smith sisterhood: NUS student finds community at historic US women’s college",
@@ -546,6 +520,19 @@
       "source_type": "考试与研究机构",
       "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
+    },
+    {
+      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
+      "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
+      "source": "MIT 教育教学",
+      "url": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-19",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "麻省理工学院航空航天系校友带工程领导力课程的学生实践项目管理",
+      "summary_zh": "每年1月的自主活动期，航空航天系校友都会回到新罕布什尔州一处偏远的研修地，支持这门曾影响他们职业生涯的课程。"
     },
     {
       "title": "Developing a renewed area SEND inspection framework",
@@ -611,6 +598,19 @@
       "source_type": "考试与研究机构",
       "title_zh": "新西兰2027年罗德学者名单公布",
       "summary_zh": "新西兰 2027 届罗德学者将在牛津大学期间发挥他们在法律、政策和科学方面的卓越学术技能。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong 最近被宣布为世界上最负盛名的学术奖学金之一的获得者。 Karaitiana Dennison、Seamus Lohrey 和 E Wen Wong Karaitiana Dennison Ngāti Hauā、Raukawa、Tūwharetoa、Waitaha-a-Hei Karaitiana (Christian) Dennison 计划利用他在牛津大学的时间完成发展研究硕士学位，开发领导新西兰下一个 M 时代所需的分析工具。"
+    },
+    {
+      "title": "Your Year in Review – No Resolutions Required",
+      "summary": "The key to a successful blog post: know your audience! Here we have high-achieving high schoolers, Counselor of the Year-level professionals, PTA-card-carrying parents… in short, people with to-do lists. Am I close? I bet I am. We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions. It may be […]",
+      "source": "佐治亚理工招生办",
+      "url": "https://sites.gatech.edu/admission-blog/2026/12/17/your-year-in-review-no-resolutions-required",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-17",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "回顾这一年——无需决议",
+      "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
     },
     {
       "title": "What’s driving decline in public school enrollment?",

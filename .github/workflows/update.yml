@@ -33,7 +33,8 @@ jobs:
           python-version: "3.12"
 
       - name: Collect education feeds
-        run: python scripts/update_edu.py
+        run: |
+          python scripts/update_edu.py || (sleep 20 && python scripts/update_edu.py)
 
       - name: Commit updated data
         run: |

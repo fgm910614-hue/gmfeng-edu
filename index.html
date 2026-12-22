@@ -108,7 +108,8 @@ let limit=10;function render(reset=true){if(reset)limit=10; $('news').replaceChi
 const options=(id,list)=>[...new Set(list)].forEach(v=>node('option',v,$(id)));
 const examSources={"ACT":["ACT 国际考点","全球",null,null,"https://www.act.org/content/dam/act/unsecured/documents/pdfs/Test-Date-Schedule-International-2026-2027.pdf"],"AP":["College Board","全球",null,null,"https://apcentral.collegeboard.org/exam-administration-ordering-scores/exam-dates"],"Edexcel":["培生爱德思 IAL","全球",null,null,"https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-International-Advanced-Levels/ial-january-2027-final.pdf"],"Cambridge":["剑桥国际 · 第五考区","全球",null,null,"https://www.cambridgeinternational.org/Images/766283-june-2027-zone-5-timetable.pdf"],"DSE":["香港考评局","中国香港",null,null,"https://www.hkeaa.edu.hk/DocLibrary/Circulars/HKDSE/HKDSE_Finalised_Examination_Timetable_for_2027_Examination.pdf"],"ibpdf":["IB · 学校转载考表","全球",null,null,"https://mhsib.weebly.com/uploads/1/3/8/5/138557084/may_2027_final_examination_schedule.pdf"],"EJU":["日本学生支援机构","日本",null,null,"https://www.jasso.go.jp/ryugaku/eju/about/eju_guide/2027.html"]};
 const examDates=[["03-06","6","SAT 考试日","按准考证所列当地时间到场。"],["05-01","6","SAT 考试日","按准考证所列当地时间到场。"],["06-05","6","SAT 考试日","按准考证所列当地时间到场。"],["05-21","6","6 月 5 日 SAT 常规报名截止","截止时间按美国东部时间计算。"],["01-15","ACT","2 月 ACT 国际场常规报名截止","加报及照片上传另有期限。"],["02-12","ACT","ACT 国际场 · 12–13 日","两天为可选考试窗口，实际场次以考点为准。","02-13"],["03-05","ACT","4 月 ACT 国际场常规报名截止","加报及照片上传另有期限。"],["04-02","ACT","ACT 国际场 · 2–3 日","两天为可选考试窗口，实际场次以考点为准。","04-03"],["05-14","ACT","6 月 ACT 国际场常规报名截止","加报及照片上传另有期限。"],["06-11","ACT","ACT 国际场 · 11–12 日","两天为可选考试窗口，实际场次以考点为准。","06-12"],["06-11","ACT","7 月 ACT 国际场常规报名截止","加报及照片上传另有期限。"],["07-09","ACT","ACT 国际场 · 9–10 日","两天为可选考试窗口，实际场次以考点为准。","07-10"],["04-06","DSE","DSE · 视觉艺术","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["04-08","DSE","DSE · 中国语文卷一、二","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["04-09","DSE","DSE · 英国语文卷一、二","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["04-10","DSE","DSE · 英国语文卷三 · 聆听及综合能力","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["04-12","DSE","DSE · 数学必修部分卷一、二","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["04-13","DSE","DSE · 公民与社会发展","香港中学文凭考试，其他科目及入场安排见考评局时间表。"],["01-08","Edexcel","A-Level · 纯数学 P1","国际 A-Level 一月考季，试卷 WMA11。"],["01-13","Edexcel","A-Level · 纯数学 P2","国际 A-Level 一月考季，试卷 WMA12。"],["01-15","Edexcel","A-Level · 纯数学 P3","国际 A-Level 一月考季，试卷 WMA13。"],["01-19","Edexcel","A-Level · 纯数学 P4","国际 A-Level 一月考季，试卷 WMA14。"],["04-28","Cambridge","AS / A-Level · 纯数学 1（13）","数学 9709，限第五考区。请核对报考卷号。"],["05-07","Cambridge","AS / A-Level · 力学（43）、统计 2（63）、纯数学 2（23）","数学 9709，限第五考区。请核对报考卷号。"],["05-11","Cambridge","AS / A-Level · 统计 1（53）","数学 9709，限第五考区。请核对报考卷号。"],["05-14","Cambridge","AS / A-Level · 纯数学 3（33）","数学 9709，限第五考区。请核对报考卷号。"],["05-03","AP","AP 常规考试 · 第一周","5 月 3–7 日，各科开考时间按学校所在地查询。","05-07"],["05-10","AP","AP 常规考试 · 第二周","5 月 10–14 日，延迟考试另有安排。","05-14"],["04-23","ibpdf","IB 五月考季 · 4 月 23 日至 5 月 18 日","DP / CP 各考区，首日为校本课程等科目。具体场次请向学校确认。","05-18"],["06-20","EJU","EJU 日本留学考试 · 第一次","海外考点请查当地承办机构。"],["11-14","EJU","EJU 日本留学考试 · 第二次","海外考点请查当地承办机构。"]].map(([d,i,title,note,end])=>[d,i,'考试',title,note,end]);
-const calendarRows=events.concat(examDates).sort((a,b)=>a[0].localeCompare(b[0]));
+const baseRows=events.concat(examDates).sort((a,b)=>a[0].localeCompare(b[0]));
+let calendarRows=baseRows;
 const sourceFor=i=>examSources[i]||extra[i];
 options('where',calendarRows.map(e=>sourceFor(e[1])[1]));
 options('exam',['SAT','ACT','A-Level','AP','IB','DSE','EJU']);
@@ -119,8 +120,17 @@ async function refreshAgenda(){
     if(!response.ok)throw Error();
     const data=await response.json();
     dateChecks=data.checks;
+    const groups=data.groups||{};
+    const live=Object.values(groups).flatMap(g=>g.rows.map(row=>{
+      const copy=row.slice();
+      if(g.checked!==data.checked)copy[4]+=' 上次读取：'+g.checked+'，请复核。';
+      return copy;
+    }));
+    calendarRows=baseRows.filter(([day,id])=>id!=='6'||!groups['6']?.rows.length)
+      .concat(live).sort((a,b)=>a[0].localeCompare(b[0]));
+    for(const row of live)dateChecks[row[1]+'-'+row[0]]='match';
     const pending=events.filter(([day,i])=>dateChecks[i+'-'+day]!=='match').length;
-    $('dateCheck').textContent='原有申请与报名节点比对：'+data.checked.replaceAll('-','.')+' · '+(pending?pending+' 项待复核':'按当地日期排列');
+    $('dateCheck').textContent='申请与报名日期比对：'+data.checked.replaceAll('-','.')+' · '+(pending?pending+' 项待复核':'按当地日期排列');
   }catch{
     $('dateCheck').textContent='核对记录暂不可用 · 请查看官网';
   }
@@ -163,8 +173,14 @@ function sourceLink([name,region,type,desc,url]){
  if(!/^https:\/\//.test(url))return;
  const a=node('a','',$('sources'));a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.className='resource';
  const label=name.split(' · ')[0],abbr=label.match(/\b[A-Z]{2,5}\b/)?.[0]||label.slice(0,2).toUpperCase();
- const logo=node('span',abbr.slice(0,4),a);logo.className='seal';const src=marks[new URL(url).hostname];
- if(src){const img=node('img','',logo);img.alt='';img.onerror=()=>img.remove();img.src=src}
+ const host=new URL(url).hostname;
+ const badge={'ielts.org':['IELTS','#be1230'],'www.ibo.org':['IB','#005589'],'qualifications.pearson.com':['P','#006b75'],'join.hkust.edu.hk':['HKUST','#003565']}[host];
+ const logo=node('span',badge?.[0]||abbr.slice(0,4),a);logo.className='seal';
+ logo.setAttribute('aria-hidden','true');
+ logo.style.background=badge?.[1]||'#e3ebe2';
+ if(badge){logo.style.color='white';logo.style.fontSize=badge[0].length>3?'9px':'16px';logo.style.fontWeight='900'}
+ const src=host==='ielts.org'||!badge?marks[host]:null;
+ if(src){const img=node('img','',logo);img.alt='';img.onerror=()=>img.remove();if(host==='ielts.org'){img.style.background=badge[1];img.style.padding='3px'}img.src=src}
  const body=node('div','',a);node('strong',name,body);node('small',region+' · '+type,body);node('p',desc,body);
 }
 options('kind',entries.map(x=>x[2]));options('area',entries.map(x=>x[1]));let page=0;const narrow=matchMedia('(max-width:740px)');narrow.onchange=()=>{page=0;show()};

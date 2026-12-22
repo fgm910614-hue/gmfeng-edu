@@ -2,10 +2,13 @@ name: Check application dates
 on:
   schedule:
     - cron: "11 16,22,4,10 * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/check_dates.py"]
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: update-education-intelligence
+concurrency: education-calendar
 jobs:
   dates:
     runs-on: ubuntu-latest
