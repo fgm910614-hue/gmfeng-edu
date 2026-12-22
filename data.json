@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:10:43+00:00",
+  "updated": "2026-12-22T03:51:48+00:00",
   "items": [
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -236,17 +236,17 @@
       "summary_zh": ""
     },
     {
-      "title": "Still No Clear Plan to Stabilize Louisiana Teacher Pay After Months of Study",
-      "summary": "A monthslong study of Louisiana’s public school funding formula has not provided a clear path toward stabilizing funding for K-12 faculty and staff salaries next school year. Teachers and support staff face losing stipends of $2,000 and $1,000, respectively, that they’ve received four years in a row. Gov. Jeff Landry and state lawmakers will need […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/still-no-clear-plan-to-stabilize-louisiana-teacher-pay-after-months-of-study",
-      "category": "国际学校情报",
-      "region": "美国",
+      "title": "If OfS pulls the for-profit plug, someone will have to pay",
+      "summary": "As DfE and the Treasury argue over money for universities, Jim Dickinson finds almost every large franchise partner fails OfS’s own registration test",
+      "source": "英国高教观察 Wonkhe",
+      "url": "https://wonkhe.com/blogs/if-ofs-pulls-the-for-profit-plug-someone-will-have-to-pay",
+      "category": "全球教育快讯",
+      "region": "英国",
       "published": "2026-12-22",
       "featured_uni": false,
       "source_type": "媒体与行业",
-      "title_zh": "经过几个月的研究，仍然没有明确的计划来稳定路易斯安那州教师的工资",
-      "summary_zh": "对路易斯安那州公立学校资助公式长达数月的研究并未提供稳定下学年 K-12 教职员工工资资金的明确途径。教师和后勤人员分别面临着 2,000 美元和 1,000 美元的损失，这是他们连续四年收到的。州长杰夫·兰德里和州立法者将需要[...]"
+      "title_zh": "如果 OfS 停止营利性活动，就必须有人付出代价",
+      "summary_zh": "当教育部和财政部就大学资金问题争论不休时，吉姆·迪金森发现几乎所有大型特许经营合作伙伴都未能通过 OfS 自己的注册测试"
     },
     {
       "source": "教育部新闻通稿",
@@ -852,9 +852,9 @@
     "feed_count": 75,
     "successful_feed_count": 72,
     "page_count": 6,
-    "successful_page_count": 3,
-    "collected_count": 1512,
-    "unique_count": 1501,
+    "successful_page_count": 4,
+    "collected_count": 1525,
+    "unique_count": 1514,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
@@ -862,7 +862,6 @@
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
-      "ISC Research page: ValueError: No dated announcements",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
