@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:51:48+00:00",
+  "updated": "2026-12-22T04:00:32+00:00",
   "items": [
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -850,17 +850,20 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 72,
+    "successful_feed_count": 70,
     "page_count": 6,
-    "successful_page_count": 4,
-    "collected_count": 1525,
-    "unique_count": 1514,
+    "successful_page_count": 3,
+    "collected_count": 1483,
+    "unique_count": 1472,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "海湾教育杂志: ParseError: not well-formed (invalid token): line 1, column 119",
+      "联合国教科文组织全球教育监测报告: ParseError: not well-formed (invalid token): line 1, column 119",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
+      "教育部新闻通稿 page: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
       "广东省教育考试院 page: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
