@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:31:17+00:00",
+  "updated": "2026-12-23T00:37:27+00:00",
   "items": [
     {
       "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
@@ -167,6 +167,7 @@
       "published": "2026-12-23",
       "featured_uni": false,
       "source_type": "媒体与行业",
+      "title_zh": "印第安纳州启蒙运动倡导者加入诉讼，挑战特朗普撤销联邦标准",
       "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。支持印第安纳州启蒙计划的非营利组织已加入一项联邦诉讼，质疑特朗普政府放松绩效标准管制的努力。印第安纳州启蒙协会 (Indiana Head Start Association) 周二签署了一份修订后的投诉书，针对美国卫生与公众服务部 (Department of Health and Human Services) 12 月的一项规定，该规定废除了 1,400 多项联邦启蒙计划 (Head Start) 成功指标，并以"
     },
     {
@@ -196,6 +197,58 @@
       "summary_zh": "《保护大学体育法案》于 12 月 20 日获得参议院以 71 比 27 的绝对多数通过。该法案将把“国际学生运动员”的比例限制在球队名单的 20%，运动员人数少于 10 人的球队不得超过 1 人。"
     },
     {
+      "title": "USC ordered to pay $25M in damages over rankings scandal",
+      "summary": "A jury found the University of Southern California liable for defrauding students through doctored rankings of its education programs.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/usc-ordered-to-pay-25m-in-damages-over-rankings-scandal/886661",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "南加州大学因排名丑闻被责令支付 2500 万美元的赔偿金",
+      "summary_zh": "陪审团发现南加州大学有责任通过篡改其教育项目排名来欺骗学生。"
+    },
+    {
+      "title": "Trump’s changes to Head Start standards draw legal challenge",
+      "summary": "Supporters of the new rule say it will reduce red tape, but plaintiffs argue it will lead to larger class sizes, lower quality, and reduced access for underserved populations.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/trumps-changes-to-head-start-standards-draw-legal-challenge/886649",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "特朗普对启蒙标准的改变引发了法律挑战",
+      "summary_zh": "新规则的支持者表示，它将减少繁文缛节，但原告认为，这将导致班级规模扩大、质量下降，并减少服务不足人群的入学机会。"
+    },
+    {
+      "title": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
+      "summary": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không tế bào.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "越南教授荣获电信行业著名奖项",
+      "summary_zh": "贝尔法斯特女王大学的 Ngo Quoc Hien 教授因其在无细胞多天线系统方面的工作而获得“通信进步领域永恒的影响力论文”奖。"
+    },
+    {
+      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
+      "summary": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Ba",
+      "source": "巴西国家通讯社教育",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+      "category": "全球教育快讯",
+      "region": "巴西",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "巴西人成为拉丁美洲第一位聋盲教师",
+      "summary_zh": "那是1992年，这座城市是巴伊亚南部的伊塔布纳。桑德拉·法里亚斯怀孕六个月，生下了两个女孩：珍妮 (Janinne) 和杰西卡 (Jéssica)。由于早产，珍妮成了聋哑人。为了寻找可以帮助孩子成长的专业人士，一家人搬到了萨尔瓦多。这一举动决定了整个家族的命运。三十四年后，贾宁·皮雷斯·法里亚斯成为拉丁美洲第一个获得大师称号的先天性完全聋盲人。 12月14日，他的论文答辩在西巴联邦大学举行"
+    },
+    {
       "title": "How AI Is Forcing Us to Rethink the High School Experience",
       "summary": "Class Disrupted is an education podcast featuring author Michael Horn and Futre’s Diane Tavenner in conversation with educators, school leaders, students and other members of school communities as they investigate the challenges facing the education system in the aftermath of the pandemic — and where we should go from here. Find every episode by bookmarking […]",
       "source": "美国教育媒体 The 74",
@@ -207,6 +260,45 @@
       "source_type": "媒体与行业",
       "title_zh": "人工智能如何迫使我们重新思考高中经历",
       "summary_zh": "Class Disrupted 是一个教育播客，作者迈克尔·霍恩 (Michael Horn) 和 Futre 的黛安·塔文纳 (Diane Tavenner) 与教育工作者、学校领导、学生和学校社区的其他成员进行对话，调查大流行后教育系统面临的挑战，以及我们应该何去何从。通过添加书签查找每一集[...]"
+    },
+    {
+      "title": "115,000 current and former CPS students impacted in data breach of former telehealth provider",
+      "summary": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Personal information for 115,000 current and former Chicago Public Schools students was compromised in a September security breach that involved Hazel Health, which used to provide free virtual therapy to high schoolers. The security breach, which the district announced Tuesday, was one of multiple incidents tied to Hazel Health, which provides telehealth services at more than 200 school district",
+      "source": "美国教育新闻 Chalkbeat",
+      "url": "https://www.chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "115,000 名现任和前任 CPS 学生因前远程医疗提供商的数据泄露而受到影响",
+      "summary_zh": "您是否知道像 Google 这样的搜索引擎正在改变您查看新闻的方式？单击此处并选中我们名称旁边的框，将 Chalkbeat 的宝贵教育报道置于您的源顶部。 9 月份发生的一次安全漏洞涉及 115,000 名芝加哥公立学校现任和前任学生的个人信息，该漏洞涉及 Hazel Health，该公司过去为高中生提供免费虚拟治疗。该学区周二宣布的安全漏洞是与 Hazel Health 相关的多起事件之一，该公司为 200 多个学区提供远程医疗服务"
+    },
+    {
+      "title": "Antioch slams settlement offer from coalition that would remove the university’s top leaders",
+      "summary": "The university and Coalition for the Common Good are trying to resolve their power struggle — but the gulf between them isn’t going away.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/antioch-slams-settlement-offer-from-coalition-that-would-remove-the-univers/886650",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "安条克猛烈抨击联盟提出的和解提议，该提议将罢免该大学的高层领导人",
+      "summary_zh": "大学和共同利益联盟正在努力解决他们的权力斗争，但他们之间的鸿沟并没有消失。"
+    },
+    {
+      "title": "MagicSchool AI’s ‘security incident’ and what it means for ed tech ahead",
+      "summary": "A K-12 cybersecurity expert says data breaches at ed tech firms are likely to grow as cyberattacks driven by artificial intelligence become more prevalent.",
+      "source": "K-12 Dive",
+      "url": "https://www.k12dive.com/news/magicschool-ais-security-incident-and-what-it-means-for-ed-tech-ahead/886631",
+      "category": "国际学校情报",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "MagicSchool AI 的“安全事件”及其对未来教育技术的意义",
+      "summary_zh": "一位 K-12 网络安全专家表示，随着人工智能驱动的网络攻击变得更加普遍，教育科技公司的数据泄露事件可能会增加。"
     },
     {
       "title": "how to cook dinner for thirty of your friends",
@@ -259,97 +351,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "2026：年度博客",
       "summary_zh": "这篇由 Lauren Martyn 撰写的文章是 EduResearch Matters 年度阅读量最高的文章。劳伦·马丁 (Lauren Martyn) 是斯威本大学设计与建筑学院教育创新博士研究员兼讲师。她的帖子是基于她对综合课程设计以及如何使创新学习成为可能的博士研究的启发。2026 年后：年度博客首先出现在 EduResearch Matters 上。"
-    },
-    {
-      "title": "Judge orders Energy Department to restore University of California grants",
-      "summary": "The Friday ruling came after the federal agency said in court that it had targeted grants specifically in Democratic states.",
-      "source": "Higher Ed Dive",
-      "url": "https://www.highereddive.com/news/judge-orders-energy-department-to-restore-university-of-california-grants/886517",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "法官命令能源部恢复加州大学拨款",
-      "summary_zh": "周五的裁决是在联邦机构在法庭上表示其专门针对民主党州提供拨款之后作出的。"
-    },
-    {
-      "title": "Seclusion banned in Missouri district after DOJ investigation",
-      "summary": "The Special School District of St. Louis County will offer student counseling and other remedies, under a settlement agreement.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/seclusion-banned-in-missouri-district-after-doj-investigation/886458",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "美国司法部调查后密苏里州禁止隔离",
-      "summary_zh": "根据和解协议，圣路易斯县特殊学区将提供学生咨询和其他补救措施。"
-    },
-    {
-      "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-      "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-      "summary_zh": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——"
-    },
-    {
-      "title": "Nữ sinh đạt điểm cao nhất HV Kỹ thuật quân sự nhưng lỡ ngôi thủ khoa",
-      "summary": "Thấu hiểu ý nghĩa của liên lạc thông suốt khi bố thường xuyên ra khơi, Huyền gắn bó hơn với ngành Thông tin, tốt nghiệp với điểm cao nhất Học viện Kỹ thuật quân sự năm nay.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/nu-sinh-dat-diem-cao-nhat-hv-ky-thuat-quan-su-nhung-lo-ngoi-thu-khoa-5158377.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "女学生在军事工程学院取得最高分却错过了告别演说",
-      "summary_zh": "当她的父亲经常出海时，她明白了沟通顺畅的意义，Huyen 对信息行业更加执着，今年以最高分从军事技术学院毕业。"
-    },
-    {
-      "title": "Punjab Announces Winter Vacations for Colleges",
-      "summary": "The Punjab Higher Education Department has announced winter vacations for all public and private colleges across the province from December … Read More The post Punjab Announces Winter Vacations for Colleges appeared first on ProPakistani .",
-      "source": "巴基斯坦教育资讯",
-      "url": "https://propakistani.pk/2026/12/21/punjab-announces-winter-vacations-for-colleges-3",
-      "category": "教育行业研究",
-      "region": "巴基斯坦",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "旁遮普邦宣布大学寒假",
-      "summary_zh": "旁遮普高等教育部宣布从 12 月起全省所有公立和私立大学放寒假……阅读更多 旁遮普宣布大学放寒假的帖子首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "Inep divulga resultados individuais do Encceja 2026",
-      "summary": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026. Também foram disponibilizados os resultados do exame destinado às pessoas privadas de liberdade e aos jovens que cumprem medida socioeducativa (Encceja PPL). Notícias relacionadas: Inep divulga gabarito oficial do Encceja 2026; saiba como conferir. Para conferir seu desempenho, o candidato deve acessar a Página do Participante, disponível no Sistema Encceja . O",
-      "source": "巴西国家通讯社教育",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
-      "category": "全球教育快讯",
-      "region": "巴西",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "Inep 发布了 Encceja 2026 的个人成绩",
-      "summary_zh": "国家教育研究所 Anísio Teixeira (Inep) 于本周一 (21 日) 公布了 2026 年国家青少年和成人能力认证考试 (Encceja) 的个人成绩。针对被剥夺自由者和接受社会教育措施的青少年 (Encceja PPL) 的考试结果也已公布。相关新闻：Inep发布Encceja 2026官方答卷；了解如何检查。要检查他们的表现，候选人必须访问 Encceja 系统上的参与者页面。这"
-    },
-    {
-      "title": "If OfS pulls the for-profit plug, someone will have to pay",
-      "summary": "As DfE and the Treasury argue over money for universities, Jim Dickinson finds almost every large franchise partner fails OfS’s own registration test",
-      "source": "英国高教观察 Wonkhe",
-      "url": "https://wonkhe.com/blogs/if-ofs-pulls-the-for-profit-plug-someone-will-have-to-pay",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "如果 OfS 停止营利性活动，就必须有人付出代价",
-      "summary_zh": "当教育部和财政部就大学资金问题争论不休时，吉姆·迪金森发现几乎所有大型特许经营合作伙伴都未能通过 OfS 自己的注册测试"
     },
     {
       "source": "教育部新闻通稿",
