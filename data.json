@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:52:00+00:00",
+  "updated": "2026-12-24T23:09:33+00:00",
   "items": [
     {
       "title": "Happy Holidays!",
@@ -54,6 +54,19 @@
       "summary_zh": "联邦规划部长阿赫桑·伊克巴尔 (Ahsan Iqbal) 指示巴基斯坦电视台 (PTV) 制作有关知名人物的历史剧系列，包括……阅读更多 阿赫桑·伊克巴尔 (Ahsan Iqbal) 宣布推出新剧系列的 PTV 复兴计划的帖子首先出现在 ProPakistani 上。"
     },
     {
+      "title": "2026，教育直面重构",
+      "summary": "编者按",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "2026，教育直面重构",
+      "summary_zh": "编者按"
+    },
+    {
       "title": "Guidance: Register of licensed sponsors: students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
       "source": "UK Visas and Immigration",
@@ -78,19 +91,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "WES 更新学历评估政策，印度三年制学士学位如何认定？",
       "summary_zh": "印度许多学士学位课程为三年制。世界教育服务机构（WES）介绍了评估政策调整对这类学位申请人的影响。"
-    },
-    {
-      "title": "职教报考升温，热度中看变化",
-      "summary": "中国经济网记者 王跃跃",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "职教报考升温，热度中看变化",
-      "summary_zh": "中国经济网记者 王跃跃"
     },
     {
       "title": "College Closure Tracker",
@@ -130,6 +130,19 @@
       "source_type": "媒体与行业",
       "title_zh": "美国教育部对美国心理学会认证部门实施限制",
       "summary_zh": "教育部以对反犹太主义的担忧为由，禁止心理学认证机构批准新项目，并施加了新的报告要求。"
+    },
+    {
+      "title": "AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting",
+      "summary": "AI tools added an estimated 128,193 fake citations to research papers in 2025, according to a new study published in … Read More The post AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting appeared first on ProPakistani .",
+      "source": "巴基斯坦教育资讯",
+      "url": "https://propakistani.pk/2026/12/24/ai-is-inventing-research-sources-and-famous-scientists-are-quietly-benefiting",
+      "category": "全球教育快讯",
+      "region": "巴基斯坦",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "AI正在发明研究资源，著名科学家正在悄然受益",
+      "summary_zh": "根据发表在 … 上的一项新研究，人工智能工具估计在 2025 年为研究论文添加了 128,193 条虚假引用。 阅读更多 人工智能正在发明研究资源，著名科学家正在悄悄受益，该帖子首先出现在 ProPakistani 上。"
     },
     {
       "title": "\"Smart Parent Net\" Recommendation: (Video) 小啡豆大任務 – 遊戲犯規王(Chinese version only)",
@@ -637,19 +650,6 @@
       "source_type": "院校发布",
       "title_zh": "百年教育普及如何影响美国痴呆症患病率？",
       "summary_zh": "加州大学洛杉矶分校牵头的研究估算，教育水平提升可能使较早几代人的患病率降低多达四分之一。"
-    },
-    {
-      "title": "The school belonging paradox: lessons from Poland’s PISA results",
-      "summary": "By Piotr Mikiewicz, Associate Professor and Head of the Research Team for Sociology of Education and Education Policy, DSW Ideis … More",
-      "source": "OECD 教育与技能",
-      "url": "https://oecdedutoday.com/the-school-belonging-paradox-lessons-from-polands-pisa-results",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
-      "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
     }
   ],
   "sources": [
@@ -850,16 +850,15 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 71,
+    "successful_feed_count": 72,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1554,
-    "unique_count": 1543,
+    "collected_count": 1576,
+    "unique_count": 1565,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "澳大利亚八校联盟: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
