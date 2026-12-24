@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-24T10:45:37+00:00",
+  "updated": "2026-12-24T17:52:00+00:00",
   "items": [
+    {
+      "title": "Happy Holidays!",
+      "summary": "Happy Holidays from The Blog Squad!",
+      "source": "南加州大学招生办",
+      "url": "https://www.admissionblog.usc.edu/p/happy-holidays",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "节日快乐！",
+      "summary_zh": "博客小队祝您节日快乐！"
+    },
+    {
+      "title": "Screen Time, Phone Bans & Mental Health: Students Take On ‘The Anxious Generation’",
+      "summary": "The pages are highlighted and flagged with sticky notes, the desks arranged in a circle. And the students get right into it. The students at Denver’s East High School are discussing Jonathan Haidt’s influential book “The Anxious Generation,” which they’ve just finished reading for AP English Language and Composition. Haidt’s 2024 polemic against the harms […]",
+      "source": "美国教育媒体 The 74",
+      "url": "https://www.the74million.org/article/screen-time-phone-bans-mental-health-students-take-on-the-anxious-generation",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "屏幕时间、电话禁令和心理健康：学生们面对“焦虑的一代”",
+      "summary_zh": "页面被突出显示并用便签标记，桌子排列成一个圆圈。学生们立即投入其中。丹佛东高中的学生们正在讨论乔纳森·海特 (Jonathan Haidt) 的颇具影响力的书《焦虑的一代》(The Anxious Generation)，他们刚刚读完 AP 英语语言和作文课程。 Haidt 2024 年针对危害的争论 [...]"
+    },
+    {
+      "title": "Một năm AI khuấy đảo giới toán học",
+      "summary": "Từ bài toán Erdős 80 năm tuổi đến loạt bài toán triệu USD, AI khuấy đảo toàn bộ ngành toán học năm 2026, buộc giới nghiên cứu đối diện những câu hỏi \"sống còn\".",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "人工智能震撼数学世界的一年",
+      "summary_zh": "从80年前的Erdős问题到一系列价值百万美元的问题，人工智能将在2026年撼动整个数学行业，迫使研究人员面对“至关重要”的问题。"
+    },
+    {
+      "title": "Ahsan Iqbal Announces PTV Revival Plan With New Drama Series",
+      "summary": "Federal Minister for Planning Ahsan Iqbal has directed Pakistan Television (PTV) to produce historical drama series on prominent figures, including … Read More The post Ahsan Iqbal Announces PTV Revival Plan With New Drama Series appeared first on ProPakistani .",
+      "source": "巴基斯坦教育资讯",
+      "url": "https://propakistani.pk/2026/12/24/ahsan-iqbal-announces-ptv-revival-plan-with-new-drama-series",
+      "category": "全球教育快讯",
+      "region": "巴基斯坦",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "阿赫桑·伊克巴尔 (Ahsan Iqbal) 宣布 PTV 复兴计划，推出新剧集",
+      "summary_zh": "联邦规划部长阿赫桑·伊克巴尔 (Ahsan Iqbal) 指示巴基斯坦电视台 (PTV) 制作有关知名人物的历史剧系列，包括……阅读更多 阿赫桑·伊克巴尔 (Ahsan Iqbal) 宣布推出新剧系列的 PTV 复兴计划的帖子首先出现在 ProPakistani 上。"
+    },
     {
       "title": "Guidance: Register of licensed sponsors: students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
@@ -67,19 +119,6 @@
       "summary_zh": "经过数月争议，宾夕法尼亚州将再次尝试调整州统考的分数线。"
     },
     {
-      "title": "Địa phương đầu tiên 'chốt' môn thứ ba thi lớp 10 năm 2027",
-      "summary": "Đà Nẵng thông báo chọn Ngoại ngữ làm môn thi thứ ba vào lớp 10 năm 2027, gồm tiếng Anh, Pháp hoặc Nhật, tối 23/12.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/mon-thu-ba-thi-lop-10-o-da-nang-2027-la-mon-nao-5159498.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "越南岘港公布 2027 年十年级入学考试第三门科目",
-      "summary_zh": "岘港宣布，2027 年十年级入学考试第三门科目为外语，考生可选择英语、法语或日语。"
-    },
-    {
       "title": "ED Restricts APA Accreditation Arm",
       "summary": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
       "source": "Inside Higher Ed",
@@ -91,32 +130,6 @@
       "source_type": "媒体与行业",
       "title_zh": "美国教育部对美国心理学会认证部门实施限制",
       "summary_zh": "教育部以对反犹太主义的担忧为由，禁止心理学认证机构批准新项目，并施加了新的报告要求。"
-    },
-    {
-      "title": "It's Not Too Late to Apply: A Quick Guide to Starting (and Finishing) Your USC App",
-      "summary": "Still have USC on your mind? Winter break is a great time to finalize your application by our final January 10th deadline.",
-      "source": "南加州大学招生办",
-      "url": "https://www.admissionblog.usc.edu/p/its-not-too-late-to-apply-a-quick-dce",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-23",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "南加州大学本科申请指南：如何在 1 月 10 日前完成申请",
-      "summary_zh": "您还想念南加州大学吗？寒假是在 1 月 10 日最后期限之前完成申请的好时机。"
-    },
-    {
-      "title": "Colorado Governor OK’s 35 Organizations for Federal Education Tax Credit Donations",
-      "summary": "Gov. Jared Polis released Thursday an initial list of 35 Colorado scholarship-granting organizations he has OK’d to participate in a new Trump-backed education tax credit. Polis, the first Democratic governor to opt into the Federal Scholarship Tax Credit, approved a mix of organizations focused on supporting public and private schools, including the Colorado Public Schools […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/colorado-governor-oks-35-organizations-for-federal-education-tax-credit-donations",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "科罗拉多州州长同意 35 个联邦教育税收抵免组织捐赠",
-      "summary_zh": "州长贾里德·波利斯 (Jared Polis) 周四公布了他同意参与特朗普支持的新教育税收抵免的 35 个科罗拉多州奖学金授予组织的初步名单。波利斯是第一位选择联邦奖学金税收抵免的民主党州长，批准了一系列专注于支持公立和私立学校的组织，包括科罗拉多州公立学校 [...]"
     },
     {
       "title": "\"Smart Parent Net\" Recommendation: (Video) 小啡豆大任務 – 遊戲犯規王(Chinese version only)",
@@ -197,19 +210,6 @@
       "summary_zh": "到 2028 年 6 月，近 900 所漏水学校有望得到修复。"
     },
     {
-      "title": "Punjab to Audit Private Schools Over 10% Free Education Quota",
-      "summary": "The Punjab Assembly’s Public Accounts Committee (PAC-III) has ordered strict enforcement of the Punjab Free and Compulsory Education Act, 2014. … Read More The post Punjab to Audit Private Schools Over 10% Free Education Quota appeared first on ProPakistani .",
-      "source": "巴基斯坦教育资讯",
-      "url": "https://propakistani.pk/2026/12/24/punjab-to-audit-private-schools-over-10-free-education-quota",
-      "category": "全球教育快讯",
-      "region": "巴基斯坦",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "旁遮普邦将审核超过10%免费教育配额的私立学校",
-      "summary_zh": "旁遮普议会公共账目委员会 (PAC-III) 已下令严格执行 2014 年《旁遮普免费义务教育法》。 … 阅读更多 旁遮普对私立学校超过 10% 免费教育配额进行审计的帖子首先出现在 ProPakistani 上。"
-    },
-    {
       "title": "Mumbai, Chennai — and beyond? UWA’s India play",
       "summary": "UWA Chancellor Diane Smith-Gander tells The PIE how its Mumbai and Chennai campuses will be shaped by student demand and local employer needs, why Indian students could spend a semester or year in Perth, and why UWA has seen particular interest in sport from Hyderabad. The post Mumbai, Chennai — and beyond? UWA’s India play appeared first on The PIE News .",
       "source": "The PIE News",
@@ -221,71 +221,6 @@
       "source_type": "媒体与行业",
       "title_zh": "孟买、钦奈以及其他地区？西澳大学的印度比赛",
       "summary_zh": "西澳大学校长黛安·史密斯-甘德 (Diane Smith-Gander) 向 PIE 介绍了孟买和金奈校区将如何根据学生需求和当地雇主的需求进行设计、印度学生为何可以在珀斯度过一个学期或一年，以及为什么西澳大学对海得拉巴的体育运动特别感兴趣。"
-    },
-    {
-      "title": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
-      "summary": "央广网重庆12月23日消息(记者陈静 朱清 实习记者杨文杰)冬天的重庆天亮得慢。清晨6点50分，丰都县高家镇还罩着雾，阳光没上山脊，车灯先从雾里照过来。当天的第一班“希望专线”到站了，10多个孩子背着书包排队上专车。",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753996.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
-      "summary_zh": "央广网重庆12月23日消息(记者陈静 朱清 实习记者杨文杰)冬天的重庆天亮得慢。清晨6点50分，丰都县高家镇还罩着雾，阳光没上山脊，车灯先从雾里照过来。当天的第一班“希望专线”到站了，10多个孩子背着书包排队上专车。"
-    },
-    {
-      "title": "A Bronx mom trusted NYC schools with her autistic daughter. Instead, she got 911 calls.",
-      "summary": "This is the third story in a three-part series. Read parts one and two here. And keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Stephanie Seijo loved her neighborhood school. She went to P.S. 204 in the 1990s, when it felt like a haven amid the burnt-out buildings of the West Bronx. Her two eldest kids and one of her twins thrived there too, she said. But the other twin, Za’Nyah, is on the autism spectrum and has developmental delays. In third grade, she was still struggling with numbers and the alphabet. School and",
-      "source": "美国教育新闻 Chalkbeat",
-      "url": "https://www.chalkbeat.org/newyork/2026/12/23/district-75-schools-concentrate-students-with-emotional-disabilities",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "布朗克斯区的一位妈妈信任纽约市的学校，带着她患有自闭症的女儿。相反，她接到了 911 电话。",
-      "summary_zh": "这是三部分系列中的第三个故事。在这里阅读第一部分和第二部分。单击此处并选中我们名称旁边的复选框，将 Chalkbeat 的宝贵教育报道保留在您的源的顶部。斯蒂芬妮 Seijo 喜欢她附近的学校。她去了 P.S. 204 在 20 世纪 90 年代，当时感觉就像是西布朗克斯烧毁的建筑中的一个避风港。她说，她的两个最大的孩子和一个双胞胎也在那里茁壮成长。但另一对双胞胎扎尼亚 (Za'Nyah) 患有自闭症，并且发育迟缓。三年级时，她仍在与数字和字母作斗争。学校和"
-    },
-    {
-      "title": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
-      "summary": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "孤儿作为告别演说者从军事技术学院毕业",
-      "summary_zh": "塔奇在五年级时成为孤儿，看到他的大哥努力维持生计以养活自己和其他三个兄弟姐妹，他决心通过大学入学考试，现在成为军事技术学院的告别演说者。"
-    },
-    {
-      "title": "Opinion: Big Tech Is Paying Billions, But Will Children See a Dime?",
-      "summary": "When TikTok agreed to pay $300 million to settle a federal lawsuit alleging that the company failed to protect children’s privacy, families might reasonably have expected that money to go toward protecting children. Instead, as The New York Times recently reported, the settlement funds were directed to a National Park Service account used to finance […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/big-tech-is-paying-billions-but-will-children-see-a-dime",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "观点：大型科技公司正在支付数十亿美元，但孩子们能看到一毛钱吗？",
-      "summary_zh": "当 TikTok 同意支付 3 亿美元来解决一项指控该公司未能保护儿童隐私的联邦诉讼时，家庭可能合理地预期这笔钱将用于保护儿童。相反，正如《纽约时报》最近报道的那样，和解资金被转入国家公园管理局的一个账户，用于资助 […]"
-    },
-    {
-      "title": "How to bring writing front and center in the early grades",
-      "summary": "Students need authentic writing opportunities to grow their skills, say two education experts.",
-      "source": "K-12 Dive",
-      "url": "https://www.k12dive.com/news/how-to-bring-writing-front-and-center-in-the-early-grades/886671",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "如何在低年级将写作放在首位",
-      "summary_zh": "两位教育专家表示，学生需要真实的写作机会来提高他们的技能。"
     },
     {
       "title": "Prof Lim Chwee Teck conferred inaugural BES Fellowship",
@@ -312,6 +247,45 @@
       "source_type": "院校发布",
       "title_zh": "滑铁卢学生在人工智能黑客马拉松中大放异彩",
       "summary_zh": "2026 年 12 月 23 日星期三 12:00:00 +0000 在加拿大-印度人工智能黑客马拉松上，滑铁卢学生团队展示了人工智能在解决紧迫的医疗保健挑战方面的力量。标签： 艺术、工程、数学"
+    },
+    {
+      "title": "USC ordered to pay $25M in damages over rankings scandal",
+      "summary": "A jury found the University of Southern California liable for defrauding students through doctored rankings of its education programs.",
+      "source": "Higher Ed Dive",
+      "url": "https://www.highereddive.com/news/usc-ordered-to-pay-25m-in-damages-over-rankings-scandal/886661",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "南加州大学因排名丑闻被责令支付 2500 万美元的赔偿金",
+      "summary_zh": "陪审团发现南加州大学有责任通过篡改其教育项目排名来欺骗学生。"
+    },
+    {
+      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+      "summary": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
+      "source": "EdSurge",
+      "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "在您做好准备之前就开始，以及 2026 年“本周与 EdSurge”的其他建议",
+      "summary_zh": "聆听了今年的最佳剧集，教育工作者讨论了检查人工智能评分器、尊重家庭语言、支持新教师等等。"
+    },
+    {
+      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
+      "summary": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de mestra. A defesa de sua dissertação ocorreu em 14 de dezembro, na Universidade Federal do Oeste da Ba",
+      "source": "巴西国家通讯社教育",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+      "category": "全球教育快讯",
+      "region": "巴西",
+      "published": "2026-12-23",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "巴西人成为拉丁美洲第一位聋盲教师",
+      "summary_zh": "那是1992年，这座城市是巴伊亚南部的伊塔布纳。桑德拉·法里亚斯怀孕六个月，生下了两个女孩：珍妮 (Janinne) 和杰西卡 (Jéssica)。由于早产，珍妮成了聋哑人。为了寻找可以帮助孩子成长的专业人士，一家人搬到了萨尔瓦多。这一举动决定了整个家族的命运。三十四年后，贾宁·皮雷斯·法里亚斯成为拉丁美洲第一个获得大师称号的先天性完全聋盲人。 12月14日，他的论文答辩在西巴联邦大学举行"
     },
     {
       "title": "Revised direction issued to North and West Northamptonshire Unitary Authorities: February 2022",
@@ -431,6 +405,32 @@
       "summary_zh": "本博客由格拉斯哥艺术学院研究员 Clare Matysova 博士友情撰写。教育工作者在支持多样化学习者旅程中的作用 在英国和国际上，高等教育政策越来越认识到学习者和学习者旅程的多样性。学习者正在将工作和学习结合起来，在以后的生活中重返教育，建立[...]帖子高等教育体系对教育者发展意味着什么？首先出现在 HEPI 上。"
     },
     {
+      "title": "If OfS pulls the for-profit plug, someone will have to pay",
+      "summary": "As DfE and the Treasury argue over money for universities, Jim Dickinson finds almost every large franchise partner fails OfS’s own registration test",
+      "source": "英国高教观察 Wonkhe",
+      "url": "https://wonkhe.com/blogs/if-ofs-pulls-the-for-profit-plug-someone-will-have-to-pay",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-22",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "如果 OfS 停止营利性活动，就必须有人付出代价",
+      "summary_zh": "当教育部和财政部就大学资金问题争论不休时，吉姆·迪金森发现几乎所有大型特许经营合作伙伴都未能通过 OfS 自己的注册测试"
+    },
+    {
+      "title": "Academics launch international education events company with AI-powered recruitment model",
+      "summary": "UniMeet is a new international education events company that uses AI to help universities identify and engage with prospective students ahead of the recruitment fairs it will host beginning in 2027. The Italy-based company has announced fairs, school visits, and networking events for 2027 in the Western Balkans and Brazil. It also plans to offer… The post Academics launch international education events company with AI-powered recruitment model appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
+      "source": "ICEF Monitor",
+      "url": "https://monitor.icef.com/2026/12/academics-launch-international-education-events-company-with-ai-powered-recruitment-model",
+      "category": "教育行业研究",
+      "region": "全球",
+      "published": "2026-12-22",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "学者们推出采用人工智能驱动的招聘模式的国际教育活动公司",
+      "summary_zh": "UniMeet 是一家新的国际教育活动公司，利用人工智能帮助大学在 2027 年开始举办的招聘会之前识别并吸引潜在学生。这家总部位于意大利的公司已宣布 2027 年将在西巴尔干和巴西举办招聘会、学校参观和社交活动。它还计划提供……学术界推出国际教育活动后公司采用人工智能驱动的招聘模式，首先出现在ICEF Monitor - 国际学生招聘的市场情报上。"
+    },
+    {
       "title": "Regulating engineering and manufacturing V Levels at subject level",
       "summary": "We are consulting on the content of our Subject Level Conditions related to V Levels in the engineering and manufacturing sector, to be first taught from September 2028.",
       "source": "英格兰考试监管局 Ofqual",
@@ -494,6 +494,32 @@
       "source_type": "院校发布",
       "title_zh": "普林斯顿大学大四学生露西亚·科尔韦尔获马歇尔奖学金",
       "summary_zh": "科尔韦尔入选2027届马歇尔奖学金项目，将赴英国攻读两年研究生课程。本届共有55人入选。"
+    },
+    {
+      "title": "How to make the most out of EL Gazette",
+      "summary": "As we head into the new year, it feels like the perfect time for a quick recap on how to make the best use of the EL Gazette website. Our […]",
+      "source": "英国教育国际媒体 EL Gazette",
+      "url": "https://www.elgazette.com/how-to-make-the-most-out-of-el-gazette",
+      "category": "全球教育快讯",
+      "region": "全球",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "如何充分利用 EL Gazette",
+      "summary_zh": "当我们进入新的一年时，感觉是快速回顾一下如何充分利用 EL Gazette 网站的最佳时机。我们的 […]"
+    },
+    {
+      "title": "A Provocative Critique of Runaway Legalism",
+      "summary": "A legal scholar makes the “abundance” case for unleashing bureaucracy. Should ed reformers follow suit? The post A Provocative Critique of Runaway Legalism appeared first on Education Next .",
+      "source": "Education Next",
+      "url": "https://www.educationnext.org/a-provocative-critique-of-runaway-legalism",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-21",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "对失控的法制主义的挑衅性批判",
+      "summary_zh": "一位法律学者为释放官僚主义提出了“丰富”的理由。教育改革者应该效仿吗？文章《对失控的法制主义的挑衅性批判》首先出现在“教育下一步”上。"
     },
     {
       "source": "教育部新闻通稿",
@@ -624,32 +650,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
-    },
-    {
-      "title": "Your Year in Review – No Resolutions Required",
-      "summary": "The key to a successful blog post: know your audience! Here we have high-achieving high schoolers, Counselor of the Year-level professionals, PTA-card-carrying parents… in short, people with to-do lists. Am I close? I bet I am. We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions. It may be […]",
-      "source": "佐治亚理工招生办",
-      "url": "https://sites.gatech.edu/admission-blog/2026/12/17/your-year-in-review-no-resolutions-required",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "回顾这一年——无需决议",
-      "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
-    },
-    {
-      "source": "英国大学招生服务中心 UCAS",
-      "region": "英国",
-      "url": "https://www.ucas.com/corporate/news-and-key-documents/news/uk-18-year-old-entry-rate-dips-despite-rising-number-of-university-and-college-acceptances",
-      "title": "UK 18-year-old entry rate dips despite rising number of university and college acceptances",
-      "summary": "",
-      "published": "2026-12-10",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "category": "全球升学申请",
-      "title_zh": "尽管大学和学院录取数量不断增加，英国 18 岁青少年入学率却下降",
-      "summary_zh": ""
     }
   ],
   "sources": [
@@ -850,15 +850,16 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 72,
+    "successful_feed_count": 71,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1577,
-    "unique_count": 1566,
+    "collected_count": 1554,
+    "unique_count": 1543,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
+      "澳大利亚八校联盟: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
