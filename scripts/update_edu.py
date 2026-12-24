@@ -530,42 +530,30 @@ def localize(items, old):
 
 
 def priority_order(items):
-    # Balance source authority with a daily freshness penalty.
+    # Reserve the opening positions for today's most consequential developments.
+    today = datetime.now(BEIJING).date().isoformat()
     def score(x):
-        weight = {'官方发布': 30, '院校发布': 16, '考试与研究机构': 14}.get(x['source_type'], 0)
-        if x['source'] in CAMPUS_NAMES and re.search(r'tuition|scholarship|admission|financial aid|deadline',x['title'],re.I):
-            weight += 11
-        if '博客' in x['source']:
-            weight = min(weight, 5)
-        elif re.search(r'day in the life|student life|performing arts shows', x['title'], re.I):
-            weight = 2
-        elif weight and re.search(r'招生|考试|报名|录取|签证|申请|admissions?|deadline|application|exam[s ]|student visa|entry requirements', x['title'], re.I):
-            weight += 17
-        elif '招生办' in x['source'] or 'UCAS' in x['source']:
-            weight += 10
-        title = x['title'].lower()
-        if re.search(r'报名|招生|录取|学费|考期|考试时间|签证|延期|截止|deadline|tuition|financial aid|visa|licensed sponsors|entry requirements|application(s)? (open|close)|exam (date|schedule)', title):
-            weight += 39
-        elif re.search(r'政策|教育部|资助|regulation|funding|education policy|school closures', title):
-            weight += 16
-        if re.search(r'december grads|music lecturer|commencement|graduat(e|es|ion) (ceremony|help)|alumni|webinar|thesis|year in review|winter break|wins .*scholarship|concert|年度回顾', title):
-            weight -= 37
-        if '考试准备' in title or '准备就绪' in title:
-            weight -= 32
-        if 'tuition' in title or 'student visa' in title:
-            weight += 19
-        return datetime.fromisoformat(x['published']).toordinal() * 14 + weight
-    ordered = sorted(items, key=score, reverse=True)
-    # Avoid a single publisher taking over the lead positions.
+        title = x['title'].casefold()
+        points = {'官方发布':12,'院校发布':9,'考试与研究机构':8}.get(x['source_type'],0)
+        if re.search(r'deadline|admission|apply|applications?|tuition|financial aid|visa|licensed sponsors|entry requirements|evaluation policy|scholarship|招生|报考|报名|学费|申请|签证|录取|奖学金|截止|学历认证',title):
+            points += 50
+        elif re.search(r'考试|考期|分数线|高考|闭校|大学关闭|accreditation|college closure|cut scores|exam(s|ination)?\b|state tests|thi lớp',title):
+            points += 36
+        elif re.search(r'education policy|funding|tax credit|regulation|政策|资助|教育部',title):
+            points += 18
+        if re.search(r'childcare|early years|statistical release|webinar|revised direction|concert|winter break|alumni|graduation|year in review|校园生活|毕业典礼', title):
+            points -= 25
+        return points
+    by_priority = sorted(items,key=score,reverse=True)
     lead, rest, seen = [], [], set()
-    for x in ordered:
-        publisher = {'英国教育部新闻':'Department for Education'}.get(x['source'], x['source'])
-        if len(lead) < 6 and publisher not in seen and sum(a['region']==x['region'] for a in lead)<3 and score(x) >= score(ordered[0]) - 32:
+    for x in by_priority:
+        if x['published']==today and x['source'] not in seen and len(lead)<5:
             lead.append(x)
-            seen.add(publisher)
+            seen.add(x['source'])
         else:
             rest.append(x)
-    return lead + rest
+    rest.sort(key=lambda x:(datetime.fromisoformat(x['published']).toordinal()*26+score(x),x['published']),reverse=True)
+    return lead+rest
 
 def balanced(items):
     from datetime import timedelta
