@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:09:33+00:00",
+  "updated": "2026-12-25T03:16:13+00:00",
   "items": [
     {
       "title": "Happy Holidays!",
@@ -29,7 +29,7 @@
     },
     {
       "title": "Một năm AI khuấy đảo giới toán học",
-      "summary": "Từ bài toán Erdős 80 năm tuổi đến loạt bài toán triệu USD, AI khuấy đảo toàn bộ ngành toán học năm 2026, buộc giới nghiên cứu đối diện những câu hỏi \"sống còn\".",
+      "summary": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026 buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?.",
       "source": "越南快讯教育",
       "url": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
       "category": "全球教育快讯",
@@ -38,7 +38,7 @@
       "featured_uni": false,
       "source_type": "媒体与行业",
       "title_zh": "人工智能震撼数学世界的一年",
-      "summary_zh": "从80年前的Erdős问题到一系列价值百万美元的问题，人工智能将在2026年撼动整个数学行业，迫使研究人员面对“至关重要”的问题。"
+      "summary_zh": "2026 年，价值 400 万美元的数学问题被人工智能“打断”，迫使数学家面临历史上最严峻的问题：如果机器能做所有事情，它们还能做什么？"
     },
     {
       "title": "Ahsan Iqbal Announces PTV Revival Plan With New Drama Series",
@@ -132,6 +132,19 @@
       "summary_zh": "教育部以对反犹太主义的担忧为由，禁止心理学认证机构批准新项目，并施加了新的报告要求。"
     },
     {
+      "title": "Cả nước giảm 140 trường cao đẳng, trung cấp sau sáp nhập",
+      "summary": "Cả nước hiện có 204 trường cao đẳng, trung cấp do các bộ và địa phương quản lý, giảm 140 cơ sở, tức 40,7%.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/ca-nuoc-giam-140-truong-cao-dang-trung-cap-sau-sap-nhap-5159544.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "合并后全国减少大中专140所",
+      "summary_zh": "全国现有部属普通高等学校204所，减少140所，下降40.7%。"
+    },
+    {
       "title": "AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting",
       "summary": "AI tools added an estimated 128,193 fake citations to research papers in 2025, according to a new study published in … Read More The post AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting appeared first on ProPakistani .",
       "source": "巴基斯坦教育资讯",
@@ -143,6 +156,71 @@
       "source_type": "媒体与行业",
       "title_zh": "AI正在发明研究资源，著名科学家正在悄然受益",
       "summary_zh": "根据发表在 … 上的一项新研究，人工智能工具估计在 2025 年为研究论文添加了 128,193 条虚假引用。 阅读更多 人工智能正在发明研究资源，著名科学家正在悄悄受益，该帖子首先出现在 ProPakistani 上。"
+    },
+    {
+      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
+      "summary": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下：",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754585.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
+      "summary_zh": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下："
+    },
+    {
+      "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
+      "summary": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "男学生“携带”微软25,000美元奖金",
+      "summary_zh": "Quoc Viet 并非信息技术专业，他发现了两个独立的安全漏洞，并获得了微软总计 25,000 美元的奖金。"
+    },
+    {
+      "title": "五问五答详解《“学位+急需高层次人才培养专项”管理办法（试行）》",
+      "summary": "国务院学位委员会办公室(教育部学位管理与研究生教育司)负责人就《“学位+急需高层次人才培养专项”管理办法(试行)》答记者问",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754590.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "五问五答详解《“学位+急需高层次人才培养专项”管理办法（试行）》",
+      "summary_zh": "国务院学位委员会办公室(教育部学位管理与研究生教育司)负责人就《“学位+急需高层次人才培养专项”管理办法(试行)》答记者问"
+    },
+    {
+      "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+      "summary": "近日，国务院学位委员会印发《“学位+急需高层次人才培养专项”管理办法(试行)》。这意味着，面向博士、硕士研究生的人才培养模式又多了一种新探索。什么是“学位+急需高层次人才培养专项”？有哪些特点？",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+      "summary_zh": "近日，国务院学位委员会印发《“学位+急需高层次人才培养专项”管理办法(试行)》。这意味着，面向博士、硕士研究生的人才培养模式又多了一种新探索。什么是“学位+急需高层次人才培养专项”？有哪些特点？"
+    },
+    {
+      "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
+      "summary": "大学生用AI给AI生成论文降AI率",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754555.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
+      "summary_zh": "大学生用AI给AI生成论文降AI率"
     },
     {
       "title": "\"Smart Parent Net\" Recommendation: (Video) 小啡豆大任務 – 遊戲犯規王(Chinese version only)",
@@ -431,19 +509,6 @@
       "summary_zh": "当教育部和财政部就大学资金问题争论不休时，吉姆·迪金森发现几乎所有大型特许经营合作伙伴都未能通过 OfS 自己的注册测试"
     },
     {
-      "title": "Academics launch international education events company with AI-powered recruitment model",
-      "summary": "UniMeet is a new international education events company that uses AI to help universities identify and engage with prospective students ahead of the recruitment fairs it will host beginning in 2027. The Italy-based company has announced fairs, school visits, and networking events for 2027 in the Western Balkans and Brazil. It also plans to offer… The post Academics launch international education events company with AI-powered recruitment model appeared first on ICEF Monitor - Market intelligence for international student recruitment .",
-      "source": "ICEF Monitor",
-      "url": "https://monitor.icef.com/2026/12/academics-launch-international-education-events-company-with-ai-powered-recruitment-model",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "学者们推出采用人工智能驱动的招聘模式的国际教育活动公司",
-      "summary_zh": "UniMeet 是一家新的国际教育活动公司，利用人工智能帮助大学在 2027 年开始举办的招聘会之前识别并吸引潜在学生。这家总部位于意大利的公司已宣布 2027 年将在西巴尔干和巴西举办招聘会、学校参观和社交活动。它还计划提供……学术界推出国际教育活动后公司采用人工智能驱动的招聘模式，首先出现在ICEF Monitor - 国际学生招聘的市场情报上。"
-    },
-    {
       "title": "Regulating engineering and manufacturing V Levels at subject level",
       "summary": "We are consulting on the content of our Subject Level Conditions related to V Levels in the engineering and manufacturing sector, to be first taught from September 2028.",
       "source": "英格兰考试监管局 Ofqual",
@@ -507,32 +572,6 @@
       "source_type": "院校发布",
       "title_zh": "普林斯顿大学大四学生露西亚·科尔韦尔获马歇尔奖学金",
       "summary_zh": "科尔韦尔入选2027届马歇尔奖学金项目，将赴英国攻读两年研究生课程。本届共有55人入选。"
-    },
-    {
-      "title": "How to make the most out of EL Gazette",
-      "summary": "As we head into the new year, it feels like the perfect time for a quick recap on how to make the best use of the EL Gazette website. Our […]",
-      "source": "英国教育国际媒体 EL Gazette",
-      "url": "https://www.elgazette.com/how-to-make-the-most-out-of-el-gazette",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-21",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "如何充分利用 EL Gazette",
-      "summary_zh": "当我们进入新的一年时，感觉是快速回顾一下如何充分利用 EL Gazette 网站的最佳时机。我们的 […]"
-    },
-    {
-      "title": "A Provocative Critique of Runaway Legalism",
-      "summary": "A legal scholar makes the “abundance” case for unleashing bureaucracy. Should ed reformers follow suit? The post A Provocative Critique of Runaway Legalism appeared first on Education Next .",
-      "source": "Education Next",
-      "url": "https://www.educationnext.org/a-provocative-critique-of-runaway-legalism",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-21",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "对失控的法制主义的挑衅性批判",
-      "summary_zh": "一位法律学者为释放官僚主义提出了“丰富”的理由。教育改革者应该效仿吗？文章《对失控的法制主义的挑衅性批判》首先出现在“教育下一步”上。"
     },
     {
       "source": "教育部新闻通稿",
@@ -611,45 +650,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "2026 年：让学习者为不断变化的世界做好准备的一年",
       "summary_zh": "打开原文查看完整内容。"
-    },
-    {
-      "title": "Statutory guidance: Key stage 2 teacher assessment guidance",
-      "summary": "Guidance for schools and local authorities involved in the administration and moderation of statutory key stage 2 (KS2) teacher assessment.",
-      "source": "英格兰考试与评估署 STA",
-      "url": "https://www.gov.uk/government/publications/key-stage-2-teacher-assessment-guidance",
-      "category": "考试与测评",
-      "region": "英国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "法定指导：关键阶段2教师评估指导",
-      "summary_zh": "为参与管理和调节法定关键阶段 2 (KS2) 教师评估的学校和地方当局提供指南。"
-    },
-    {
-      "title": "Developing a renewed area SEND inspection framework",
-      "summary": "It's 10 years since Ofsted and the Care Quality Commission (CQC) began inspecting how well local area partnerships support children and young people with special educational needs and/or disabilities (SEND). A decade on, we are beginning work to develop a …",
-      "source": "英格兰教育标准局督学博客",
-      "url": "https://educationinspection.blog.gov.uk/2026/12/17/developing-a-renewed-area-send-inspection-framework",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "制定新的区域 SEND 检查框架",
-      "summary_zh": "自 Ofsted 和护理质量委员会 (CQC) 开始检查当地合作伙伴对有特殊教育需求和/或残疾的儿童和青少年 (SEND) 的支持情况以来，已有 10 年了。十年过去了，我们开始致力于开发……"
-    },
-    {
-      "title": "How a century of educational gains may have helped reduce dementia in America",
-      "summary": "A UCLA-led study estimates prevalence of the disease could have been lowered by up to a quarter for earlier generations.",
-      "source": "加州大学洛杉矶分校 UCLA",
-      "url": "https://newsroom.ucla.edu/stories/how-a-century-of-educational-gains-may-have-helped-reduce-dementia-in-america",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-17",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "百年教育普及如何影响美国痴呆症患病率？",
-      "summary_zh": "加州大学洛杉矶分校牵头的研究估算，教育水平提升可能使较早几代人的患病率降低多达四分之一。"
     }
   ],
   "sources": [
@@ -853,8 +853,8 @@
     "successful_feed_count": 72,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1576,
-    "unique_count": 1565,
+    "collected_count": 1580,
+    "unique_count": 1569,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
