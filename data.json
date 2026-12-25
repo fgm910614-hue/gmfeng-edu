@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:54:09+00:00",
+  "updated": "2026-12-25T23:06:37+00:00",
   "items": [
     {
       "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
@@ -13,19 +13,6 @@
       "source_type": "媒体与行业",
       "title_zh": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
       "summary_zh": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下："
-    },
-    {
-      "title": "Cả nước giảm 140 trường cao đẳng, trung cấp sau sáp nhập",
-      "summary": "Cả nước hiện có 204 trường cao đẳng, trung cấp do các bộ và địa phương quản lý, giảm 140 cơ sở, tức 40,7%.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/ca-nuoc-giam-140-truong-cao-dang-trung-cap-sau-sap-nhap-5159544.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-25",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "越南院校合并后，专科及中等职业学校减少 140 所",
-      "summary_zh": "全国现有部属普通高等学校204所，减少140所，下降40.7%。"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -52,6 +39,19 @@
       "source_type": "考试与研究机构",
       "title_zh": "WES 更新学历评估政策，印度三年制学士学位如何认定？",
       "summary_zh": "印度许多学士学位课程为三年制。世界教育服务机构（WES）介绍了评估政策调整对这类学位申请人的影响。"
+    },
+    {
+      "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
+      "summary": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-26",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "越来越多的美国学生逃课去硅谷工作",
+      "summary_zh": "由于害怕被人工智能浪潮抛在后面，一些学生整个学期都缺席，去硅谷工作，只在考试季节飞回学校。"
     },
     {
       "title": "Screen Time, Phone Bans & Mental Health: Students Take On ‘The Anxious Generation’",
@@ -143,19 +143,6 @@
       "source_type": "官方发布",
       "title_zh": "法定指导：信息共享以保护儿童和青少年",
       "summary_zh": "为儿童和青少年提供保护和福利服务的从业者和组织的法定信息共享职责指导。"
-    },
-    {
-      "title": "The Fourth Dimension of Art",
-      "summary": "This semester I took CMS.306 (Making Comics and Sequential Art). It ended up being my favorite but also one of my most time-consuming classes. I’m really glad I took it, though I’m not sure if it was the best semester for me to have done so, given that I already had a pretty heavy workload […]",
-      "source": "麻省理工本科招生博客",
-      "url": "https://mitadmissions.org/blogs/entry/the-fourth-dimension-of-art",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "艺术的第四维度",
-      "summary_zh": "这学期我学习了CMS.306（漫画制作和连续艺术）。它最终成为我最喜欢的课程，但也是我最耗时的课程之一。我真的很高兴我接受了它，尽管我不确定这对我来说是否是最好的学期，因为我已经有相当繁重的工作量[…]"
     },
     {
       "title": "Teacher math anxiety lowers student achievement, study says",
@@ -626,6 +613,19 @@
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
     },
     {
+      "title": "Turning the world blue (one university at a time)",
+      "summary": "Queen’s commits to water conservation, joining the international Blue Community network. The post Turning the world blue (one university at a time) appeared first on University Affairs .",
+      "source": "大学事务",
+      "url": "https://universityaffairs.ca/news/turning-the-world-blue-one-university-at-a-time",
+      "category": "全球教育快讯",
+      "region": "加拿大",
+      "published": "2026-12-17",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "让世界变蓝（一次一所大学）",
+      "summary_zh": "女王大学致力于节约用水，加入国际蓝色社区网络。文章《Turning the world blue》（一次一所大学）首先出现在《大学事务》上。"
+    },
+    {
       "title": "Your Year in Review – No Resolutions Required",
       "summary": "The key to a successful blog post: know your audience! Here we have high-achieving high schoolers, Counselor of the Year-level professionals, PTA-card-carrying parents… in short, people with to-do lists. Am I close? I bet I am. We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions. It may be […]",
       "source": "佐治亚理工招生办",
@@ -639,17 +639,17 @@
       "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
     },
     {
-      "title": "Happy Holidays!",
-      "summary": "Happy Holidays from The Blog Squad!",
-      "source": "南加州大学招生办",
-      "url": "https://www.admissionblog.usc.edu/p/happy-holidays",
+      "title": "happy holidays!!",
+      "summary": "I am back home for winter break, and I am trying to make the most out of it. After three months of being in Boston I was happy to be welcomed by the humidity of Florida; I am terrified of the cold that awaits me on my return (but I am very excited for the […]",
+      "source": "麻省理工本科招生博客",
+      "url": "https://mitadmissions.org/blogs/entry/happy-holidays-2",
       "category": "全球升学申请",
       "region": "美国",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "featured_uni": false,
       "source_type": "院校发布",
-      "title_zh": "节日快乐！",
-      "summary_zh": "博客小队祝您节日快乐！"
+      "title_zh": "节日快乐！！",
+      "summary_zh": "我回到家过寒假，我正在努力充分利用它。在波士顿呆了三个月后，我很高兴受到佛罗里达州潮湿天气的欢迎。我很害怕回来后等待我的寒冷（但我对[...]感到非常兴奋"
     }
   ],
   "sources": [
