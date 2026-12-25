@@ -530,29 +530,34 @@ def localize(items, old):
 
 
 def priority_order(items):
-    # Reserve the opening positions for today's most consequential developments.
-    today = datetime.now(BEIJING).date().isoformat()
+    today = datetime.now(BEIJING).date()
     def score(x):
         title = x['title'].casefold()
+        age = (today - datetime.fromisoformat(x['published']).date()).days
         points = {'官方发布':12,'院校发布':9,'考试与研究机构':8}.get(x['source_type'],0)
-        if re.search(r'deadline|admission|apply|applications?|tuition|financial aid|visa|licensed sponsors|entry requirements|evaluation policy|scholarship|招生|报考|报名|学费|申请|签证|录取|奖学金|截止|学历认证',title):
-            points += 50
-        elif re.search(r'考试|考期|分数线|高考|闭校|大学关闭|accreditation|college closure|cut scores|exam(s|ination)?\b|state tests|thi lớp',title):
-            points += 36
-        elif re.search(r'education policy|funding|tax credit|regulation|政策|资助|教育部',title):
-            points += 18
+        if re.search(r'happy holidays|season.s greetings|merry christmas|drama series|holiday greetings|节日快乐|圣诞快乐',title):
+            return -500-age
+        if re.search(r'管理办法|学位委员会|人才培养专项|学位政策|招生简章|延期|截止|deadline|entry requirements|application(s)? (open|close)',title):
+            points += 78
+        elif re.search(r'admission|apply|applications?|tuition|financial aid|visa|licensed sponsors|evaluation policy|scholarship|招生|报考|报名|学费|申请|签证|录取|奖学金|学历认证',title):
+            points += 58
+        elif re.search(r'考试|考期|分数线|高考|闭校|大学关闭|accreditation|college closure|cut scores|exam(s|ination)?\b|state tests|thi lớp|sáp nhập',title):
+            points += 45
+        elif re.search(r'education policy|funding|tax credit|regulation|政策|资助|教育部|phone bans|scam warning',title):
+            points += 25
         if re.search(r'childcare|early years|statistical release|webinar|revised direction|concert|winter break|alumni|graduation|year in review|校园生活|毕业典礼', title):
-            points -= 25
-        return points
-    by_priority = sorted(items,key=score,reverse=True)
+            points -= 34
+        return points - 26*age + (12 if age==0 and points>=25 else 0)
+
+    ordered=sorted(items,key=lambda x:(score(x),x['published']),reverse=True)
     lead, rest, seen = [], [], set()
-    for x in by_priority:
-        if x['published']==today and x['source'] not in seen and len(lead)<5:
+    for x in ordered:
+        source=x['source']
+        if len(lead)<5 and source not in seen and score(x)>=10:
             lead.append(x)
-            seen.add(x['source'])
+            seen.add(source)
         else:
             rest.append(x)
-    rest.sort(key=lambda x:(datetime.fromisoformat(x['published']).toordinal()*26+score(x),x['published']),reverse=True)
     return lead+rest
 
 def balanced(items):
