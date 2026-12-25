@@ -66,7 +66,46 @@ section{margin:48px 0;scroll-margin-top:20px}h2{font-size:29px;letter-spacing:-1
 .resource:hover .seal{border-color:var(--red)}
 @media(max-width:740px){#hkApply{margin-left:0}#directory .picker{padding:9px;gap:6px}#sources{gap:0 14px}.resource{grid-template-columns:30px minmax(0,1fr);gap:8px;padding:13px 0}.seal{width:30px;height:30px;font-size:10px}.seal img{padding:3px}.resource strong{font-size:14px}.resource:after{top:11px}.resource p{font-size:12px}}
 @media(max-width:520px){#sources{grid-template-columns:1fr}.resource{grid-template-columns:34px minmax(0,1fr);padding:10px 0;align-items:center;gap:11px}.resource:after{top:10px}.resource small{margin:1px 0}.seal{width:34px;height:34px}}
-#hkWatch{padding:12px 16px;margin:12px 0;background:rgba(95,123,89,.09);font-size:14px;line-height:1.75}#hkWatch summary{cursor:pointer;font-weight:650}#hkWatch a{display:block;padding:6px 0;border-top:1px solid rgba(80,100,80,.18)}#news .notice{border-left:3px solid #ad4b31;padding-left:16px;background:rgba(173,75,49,.04)}.origin{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.origin button{font-size:13px;padding:7px 12px}.origin button[aria-pressed=true]{background:#263b35;color:#fff;border-color:#263b35}</style></head>
+#hkWatch{padding:12px 16px;margin:12px 0;background:rgba(95,123,89,.09);font-size:14px;line-height:1.75}#hkWatch summary{cursor:pointer;font-weight:650}#hkWatch a{display:block;padding:6px 0;border-top:1px solid rgba(80,100,80,.18)}#news .notice{border-left:3px solid #ad4b31;padding-left:16px;background:rgba(173,75,49,.04)}.origin{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.origin button{font-size:13px;padding:7px 12px}.origin button[aria-pressed=true]{background:#263b35;color:#fff;border-color:#263b35}</style><style>
+/* GMFENG / Atelier */
+:root{--display:"Futura PT",Futura,"Century Gothic","Avenir Next","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;--copy:"Futura PT",Futura,"Century Gothic","Avenir Next","Helvetica Neue",Arial,"PingFang SC Light","PingFang SC","Microsoft YaHei Light","Noto Sans SC","Microsoft YaHei",sans-serif;--sans:var(--display);--serif:var(--display)}
+:root:not([data-theme=dark]){--paper:#f7f6f0;--bg:var(--paper);--ink:#1d2822;--line:#c9cdc3;--accent:#755338;--muted:#59665b;--sub:#465147;--soft:#e1e4da;--side:var(--soft);--hover:#eceee6}
+body,button,input,select{font-family:var(--display);-webkit-font-smoothing:antialiased}
+::selection{background:#bdc8b7;color:#1d2822}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+body{background:var(--paper);color:var(--ink);--green:var(--ink);--red:var(--accent);--line:#c9cdc3;--muted:#59665b}
+header,main,footer{width:92%}
+header{min-height:92px;border-bottom:1px solid var(--line);margin-bottom:clamp(22px,1.9vw,36px)}
+.logo{font:700 32px/1 var(--display);letter-spacing:.035em;white-space:nowrap}
+.logo b{letter-spacing:.035em;color:var(--muted)}
+.hero,#apply,#directory .picker{background:var(--soft)}
+.hero svg{filter:saturate(.6)}
+.intro{padding:clamp(30px,3.8vw,64px) 0 clamp(30px,3.8vw,64px) 7%}
+h1{font-weight:600;letter-spacing:0;line-height:1.24}
+h2{font-size:clamp(28px,2.65vw,42px);font-weight:500;letter-spacing:0}
+.label{font-weight:450;letter-spacing:.12em;color:var(--muted)}
+section{margin-block:clamp(46px,4.6vw,76px)}
+#nav{background:none;border-block:1px solid var(--line);padding:0}
+#nav button{padding:13px 10px;border-radius:0;background:none;color:var(--ink);border-bottom:2px solid transparent}
+#nav button:is(.active,:hover,[aria-pressed=true]){border-color:var(--ink);color:var(--ink);background:none}
+#news h3,#agenda h3,.resource strong{font-weight:600;letter-spacing:0;line-height:1.42}
+#news .item p,.intro p,#agenda .item p,.resource p{font-family:var(--copy);font-weight:300;color:var(--sub)}
+#news .item p{line-height:1.8;max-width:65em}
+#directory .picker>*{background:var(--paper)}
+.seal{border-radius:5px}
+nav{flex-wrap:wrap}
+@media(max-width:740px){
+ header,main,footer{width:90%}
+ header{min-height:0;margin-bottom:18px}
+ .logo{font-size:24px}
+ .intro{padding:24px 18px 0}
+ h1{font-size:clamp(27px,7vw,36px)}
+ h2{font-size:24px}
+ section{margin-block:36px}
+ #nav button{padding:9px 0}
+}
+</style></head>
 <body id="top"><header><a class="logo" href="/">GMFENG <b>EDU</b></a><nav aria-label="主导航"><a href="#latest">最新情报</a><a href="#apply">申请时间轴</a><a href="#directory">信息来源</a><a href="https://gmfeng.com/">返回主站 ↗</a></nav></header>
 <main><div class="hero"><div class="intro"><div class="label">GMFENG / 全球教育</div><h1>全球教育情报站</h1><p>国际教育 · 全球升学 · 招生动态 · 教育政策</p><small id="status" role="status">正在读取资讯…</small></div>
 <svg aria-hidden="true" viewBox="0 0 540 270" preserveAspectRatio="xMidYMax meet" fill="#263b35">
