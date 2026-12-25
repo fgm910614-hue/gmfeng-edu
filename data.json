@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:16:13+00:00",
+  "updated": "2026-12-25T05:50:32+00:00",
   "items": [
     {
       "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
@@ -132,32 +132,6 @@
       "summary_zh": "教育部以对反犹太主义的担忧为由，禁止心理学认证机构批准新项目，并施加了新的报告要求。"
     },
     {
-      "title": "Một năm AI khuấy đảo giới toán học",
-      "summary": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026 buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-25",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "人工智能震撼数学世界的一年",
-      "summary_zh": "2026 年，价值 400 万美元的数学问题被人工智能“打断”，迫使数学家面临历史上最严峻的问题：如果机器能做所有事情，它们还能做什么？"
-    },
-    {
-      "title": "2026，教育直面重构",
-      "summary": "编者按",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-25",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "2026，教育直面重构",
-      "summary_zh": "编者按"
-    },
-    {
       "title": "AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting",
       "summary": "AI tools added an estimated 128,193 fake citations to research papers in 2025, according to a new study published in … Read More The post AI Is Inventing Research Sources, and Famous Scientists Are Quietly Benefiting appeared first on ProPakistani .",
       "source": "巴基斯坦教育资讯",
@@ -171,6 +145,19 @@
       "summary_zh": "根据发表在 … 上的一项新研究，人工智能工具估计在 2025 年为研究论文添加了 128,193 条虚假引用。 阅读更多 人工智能正在发明研究资源，著名科学家正在悄悄受益，该帖子首先出现在 ProPakistani 上。"
     },
     {
+      "title": "Một năm AI khuấy đảo giới toán học",
+      "summary": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026 buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "人工智能震撼数学世界的一年",
+      "summary_zh": "2026 年，价值 400 万美元的数学问题被人工智能“打断”，迫使数学家面临历史上最严峻的问题：如果机器能做所有事情，它们还能做什么？"
+    },
+    {
       "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
       "summary": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD.",
       "source": "越南快讯教育",
@@ -182,6 +169,19 @@
       "source_type": "媒体与行业",
       "title_zh": "男学生“携带”微软25,000美元奖金",
       "summary_zh": "Quoc Viet 并非信息技术专业，他发现了两个独立的安全漏洞，并获得了微软总计 25,000 美元的奖金。"
+    },
+    {
+      "title": "2026，教育直面重构",
+      "summary": "编者按",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "2026，教育直面重构",
+      "summary_zh": "编者按"
     },
     {
       "title": "大学生用AI给AI生成论文降AI率？教授各出奇招引导规范使用AI",
