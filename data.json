@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:06:37+00:00",
+  "updated": "2026-12-26T02:22:01+00:00",
   "items": [
     {
       "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
@@ -13,6 +13,19 @@
       "source_type": "媒体与行业",
       "title_zh": "越来越多的美国学生逃课去硅谷工作",
       "summary_zh": "由于害怕被人工智能浪潮抛在后面，一些学生整个学期都缺席，去硅谷工作，只在考试季节飞回学校。"
+    },
+    {
+      "title": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
+      "summary": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ 9,6 tỷ đồng.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-26",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "义安男学生成绩全部为A，获得96亿越南盾的奖学金",
+      "summary_zh": "作为学校足球队的队长，凭借着全 A 的记分牌和对飞机的热情，Nguyen Huu Khoa 在早期录取轮中赢得了圣母大学的门票，并获得了 96 亿越南盾的资助。"
     },
     {
       "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
@@ -626,19 +639,6 @@
       "summary_zh": "女王大学致力于节约用水，加入国际蓝色社区网络。文章《Turning the world blue》（一次一所大学）首先出现在《大学事务》上。"
     },
     {
-      "title": "Your Year in Review – No Resolutions Required",
-      "summary": "The key to a successful blog post: know your audience! Here we have high-achieving high schoolers, Counselor of the Year-level professionals, PTA-card-carrying parents… in short, people with to-do lists. Am I close? I bet I am. We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions. It may be […]",
-      "source": "佐治亚理工招生办",
-      "url": "https://sites.gatech.edu/admission-blog/2026/12/17/your-year-in-review-no-resolutions-required",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "院校发布",
-      "title_zh": "回顾这一年——无需决议",
-      "summary_zh": "成功博客文章的关键：了解您的受众！这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。我们正在接近一些人可能认为是奥运会级别的待办事项清单季节：新年决心。这可能是[…]"
-    },
-    {
       "title": "happy holidays!!",
       "summary": "I am back home for winter break, and I am trying to make the most out of it. After three months of being in Boston I was happy to be welcomed by the humidity of Florida; I am terrified of the cold that awaits me on my return (but I am very excited for the […]",
       "source": "麻省理工本科招生博客",
@@ -850,16 +850,19 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 72,
+    "successful_feed_count": 69,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1582,
-    "unique_count": 1571,
+    "collected_count": 1542,
+    "unique_count": 1531,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
+      "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
+      "澳大利亚八校联盟: URLError: <urlopen error [Errno 101] Network is unreachable>",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
+      "欧洲高教研究: URLError: <urlopen error timed out>",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
