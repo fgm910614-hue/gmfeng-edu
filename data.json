@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:22:01+00:00",
+  "updated": "2026-12-26T03:13:04+00:00",
   "items": [
     {
       "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
@@ -39,6 +39,19 @@
       "source_type": "媒体与行业",
       "title_zh": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
       "summary_zh": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下："
+    },
+    {
+      "title": "KVS Admissions 2027: Class 1, Balvatika registration to begin January 4",
+      "summary": "打开原文查看完整内容。",
+      "source": "印度快报教育",
+      "url": "https://indianexpress.com/article/education/kvs-admission-2027-class-1-balvatika-registration-date-complete-schedule-documents-required-eligibility-11020747",
+      "category": "全球教育快讯",
+      "region": "印度",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "KVS 2027 年招生：1 级 Balvatika 注册将于 1 月 4 日开始",
+      "summary_zh": "打开原文查看完整内容。"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -626,19 +639,6 @@
       "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
     },
     {
-      "title": "Turning the world blue (one university at a time)",
-      "summary": "Queen’s commits to water conservation, joining the international Blue Community network. The post Turning the world blue (one university at a time) appeared first on University Affairs .",
-      "source": "大学事务",
-      "url": "https://universityaffairs.ca/news/turning-the-world-blue-one-university-at-a-time",
-      "category": "全球教育快讯",
-      "region": "加拿大",
-      "published": "2026-12-17",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "让世界变蓝（一次一所大学）",
-      "summary_zh": "女王大学致力于节约用水，加入国际蓝色社区网络。文章《Turning the world blue》（一次一所大学）首先出现在《大学事务》上。"
-    },
-    {
       "title": "happy holidays!!",
       "summary": "I am back home for winter break, and I am trying to make the most out of it. After three months of being in Boston I was happy to be welcomed by the humidity of Florida; I am terrified of the cold that awaits me on my return (but I am very excited for the […]",
       "source": "麻省理工本科招生博客",
@@ -850,18 +850,16 @@
   ],
   "collection": {
     "feed_count": 75,
-    "successful_feed_count": 69,
+    "successful_feed_count": 71,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1542,
-    "unique_count": 1531,
+    "collected_count": 1766,
+    "unique_count": 1755,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "英国教育研究协会 BERA: ParseError: mismatched tag: line 93, column 2",
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
-      "澳大利亚八校联盟: URLError: <urlopen error [Errno 101] Network is unreachable>",
-      "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
       "欧洲高教研究: URLError: <urlopen error timed out>",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
