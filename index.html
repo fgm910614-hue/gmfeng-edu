@@ -136,8 +136,15 @@ nav{flex-wrap:wrap}
 .switches button,.saveList{background:#faf9f2ba;color:#293d35;border:1px solid #293d3526;border-radius:22px;padding:6px 12px;font-size:12px}
 .switches button:hover,.saveList:hover{background:#fff}
 #nextDate{border:0;border-radius:0;display:block;width:fit-content;margin-top:18px;border-top:1px solid #34463d40;padding:12px 0 0;background:none;color:#34463d;font-size:14px;text-align:left;line-height:1.55}
-.pin{background:none;color:var(--muted);font-size:13px;padding:6px 0;text-align:left;display:block}
-.pin[aria-pressed=true],.pin:hover,#nextDate:hover{color:#995336}
+#agenda h3:has(.pin),#news h3:has(.pin){display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-width:0}
+#news h3 a{min-width:0;overflow-wrap:anywhere}
+#news .pin,#agenda .pin{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;min-width:36px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#607166;transition:background .2s,color .2s}
+#agenda .pin{margin-block:-6px}
+#news .pin:hover,#agenda .pin:hover{background:#32453510;color:#273d32}
+.pin:focus-visible{outline:2px solid #876044;outline-offset:1px}
+#news .pin[aria-pressed=true],#agenda .pin[aria-pressed=true]{color:#8e5135}
+.pin[aria-pressed=true] svg{fill:currentColor}
+#nextDate:hover{color:#995336}
 .resource,.item{transition:background .24s}
 .resource:hover,.item:hover{background:#9da89914}
 #savedBox{width:min(90vw,540px);max-height:75vh;background:var(--paper);color:var(--ink);border:none;padding:26px}
@@ -195,13 +202,14 @@ function syncPins(){
  document.querySelectorAll('.saveList').forEach(b=>b.textContent='我的收藏 · '+saves.size);
  document.querySelectorAll('.pin').forEach(b=>{
  const on=saves.has(b.dataset.key);
- b.textContent=on?'★ 已收藏':'☆ 收藏';b.setAttribute('aria-pressed',String(on))});
+ b.title=on?'取消收藏':'收藏';b.setAttribute('aria-pressed',String(on))});
 }
 function storeSaves(){try{localStorage.setItem('edu-saved-v1',JSON.stringify([...saves]))}catch{}syncPins()}
 function pin(parent,title,url,meta,day=''){
  if(!/^https:\/\//.test(url))return;
  const key=day?url+'|'+title:url;
- const b=node('button','',parent);b.className='pin';b.dataset.key=key;
+ const b=node('button','',parent);b.className='pin';
+ b.innerHTML='<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v16.7L12 17l-6.5 4.2Z"/></svg>';b.dataset.key=key;
  b.setAttribute('aria-label','收藏：'+title);
  b.onclick=()=>{if(saves.has(key))saves.delete(key);else saves.set(key,{title,url,meta,day});storeSaves()};
 }
@@ -217,7 +225,7 @@ function showSaved(){
  if(!$('savedBox').open)$('savedBox').showModal()
 }
 document.querySelectorAll('.saveList').forEach(b=>b.onclick=showSaved);
-function card(parent,title,desc,url,meta){const d=node('article','',parent);d.className='item';const m=node('small','',d);if(Array.isArray(meta)){node('strong',meta[1],m);node('span',meta[0]+' · '+meta[2],m);node('span',meta[3],m)}else m.textContent=meta;const h=node('h3','',d);const a=node('a',title,h);if(/^https:\/\//.test(url)){a.href=url;a.target='_blank';a.rel='noopener noreferrer'}if(Array.isArray(meta)){desc=(desc||'').replace(/ The post .* appeared first on The PIE News\s*\.$/i,'');if(desc.startsWith(title)&&desc.includes('Byline(s)'))desc=desc.slice(title.length).replace(/^.*?\d+:\d+ [AP]M\s*/,'').split('Byline(s)')[0].trim()}if(desc)node('p',desc,d);if(parent.id==='news')pin(m,title,url,meta[0]+' · '+meta[3])}const hku={title:'港大国际课程本科申请：如何核实线上笔试邀请？',source:'申请提醒 · 待核实',region:'中国香港',category:'全球升学申请',published:'2026-12-17 提醒',url:'https://admissions.hku.hk/apply/international-qualifications/interview',summary:'香港大学官网列出的是面试安排，暂未查到面向所有国际课程本科申请人的统一加试公告。请查收申请邮箱、垃圾邮件及申请系统通知。若收到线上笔试邀请，请核对专业、确认期限、考试时区和设备要求。点击标题查看各专业面试安排。'};
+function card(parent,title,desc,url,meta){const d=node('article','',parent);d.className='item';const m=node('small','',d);if(Array.isArray(meta)){node('strong',meta[1],m);node('span',meta[0]+' · '+meta[2],m);node('span',meta[3],m)}else m.textContent=meta;const h=node('h3','',d);const a=node('a',title,h);if(/^https:\/\//.test(url)){a.href=url;a.target='_blank';a.rel='noopener noreferrer'}if(Array.isArray(meta)){desc=(desc||'').replace(/ The post .* appeared first on The PIE News\s*\.$/i,'');if(desc.startsWith(title)&&desc.includes('Byline(s)'))desc=desc.slice(title.length).replace(/^.*?\d+:\d+ [AP]M\s*/,'').split('Byline(s)')[0].trim()}if(desc)node('p',desc,d);if(parent.id==='news')pin(h,title,url,meta[0]+' · '+meta[3])}const hku={title:'港大国际课程本科申请：如何核实线上笔试邀请？',source:'申请提醒 · 待核实',region:'中国香港',category:'全球升学申请',published:'2026-12-17 提醒',url:'https://admissions.hku.hk/apply/international-qualifications/interview',summary:'香港大学官网列出的是面试安排，暂未查到面向所有国际课程本科申请人的统一加试公告。请查收申请邮箱、垃圾邮件及申请系统通知。若收到线上笔试邀请，请核对专业、确认期限、考试时区和设备要求。点击标题查看各专业面试安排。'};
 let notices=[];
 function monitor(){
   const alerts=[];
@@ -292,7 +300,7 @@ const rows=calendarRows.map(([day,i,level,label,note,end])=>({day,i,level,label,
 (!$('exam').value||e.level==='考试'&&e.label.includes($('exam').value))&&
 ($('period').value==='all'||e.until>=0&&($('period').value!=='30'||e.left<=30)));
 const box=$('agenda');box.replaceChildren();if(!rows.length)node('p','所选范围暂无已核实节点，可切换至「全部节点」。',box);
-rows.slice(0,expanded?rows.length:6).forEach(({day,i,level,label,note,left,until})=>{const [name,region,,,url]=sourceFor(i),row=node('article','',box),stamp=node('div','',row);row.className=until<0?'past':left<=30?'soon':'later';node('b',day.replace('-',' / '),stamp);node('small',until<0?'已过日期':left<0?'考期中':left===0?'今日':left<=30?'还有 '+left+' 天':'2027 年',stamp);pin(stamp,label,url,'2027-'+day+' · '+name,day);const info=node('div','',row);node('small',region+' · '+level+' · '+name,info);node('h3',label,info);node('p',note,info);const check=dateChecks[i+'-'+day];if(!note.includes('上次读取')&&!examDates.some(x=>x[0]===day&&x[1]===i)&&check!=='match'&&Object.keys(dateChecks).length)node('small',check==='unavailable'?'官网暂不可用 · 日期待复核':'未匹配官网月日 · 请以官网为准',info);const a=node('a',i==='ibpdf'?'查看考表 ↗':'查看官网 ↗',row);a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',name+' '+label+' '+a.textContent)});
+rows.slice(0,expanded?rows.length:6).forEach(({day,i,level,label,note,left,until})=>{const [name,region,,,url]=sourceFor(i),row=node('article','',box),stamp=node('div','',row);row.className=until<0?'past':left<=30?'soon':'later';node('b',day.replace('-',' / '),stamp);node('small',until<0?'已过日期':left<0?'考期中':left===0?'今日':left<=30?'还有 '+left+' 天':'2027 年',stamp);const info=node('div','',row);node('small',region+' · '+level+' · '+name,info);pin(node('h3',label,info),label,url,'2027-'+day+' · '+name,day);node('p',note,info);const check=dateChecks[i+'-'+day];if(!note.includes('上次读取')&&!examDates.some(x=>x[0]===day&&x[1]===i)&&check!=='match'&&Object.keys(dateChecks).length)node('small',check==='unavailable'?'官网暂不可用 · 日期待复核':'未匹配官网月日 · 请以官网为准',info);const a=node('a',i==='ibpdf'?'查看考表 ↗':'查看官网 ↗',row);a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',name+' '+label+' '+a.textContent)});
 syncPins();$('expandDates').hidden=rows.length<=6;$('expandDates').textContent=expanded?'收起节点 ↑':'展开全部 '+rows.length+' 个节点 ↓'}
 $('expandDates').onclick=()=>{expanded=!expanded;agenda()};for(const id of ['where','level','exam','period'])$(id).onchange=()=>{
 if(id==='exam'&&$('exam').value){$('level').value='考试';$('where').value=''}
