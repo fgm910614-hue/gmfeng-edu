@@ -1,7 +1,9 @@
 {
   "checked": "2026-12-26",
-  "checkedAt": "2026-12-26 10:43",
-  "pending": [],
+  "checkedAt": "2026-12-26 10:44",
+  "pending": [
+    "OUAC"
+  ],
   "checks": {
     "0-01-01": "match",
     "1-01-05": "match",
