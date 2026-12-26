@@ -558,7 +558,8 @@ def priority_order(items):
             seen.add(source)
         else:
             rest.append(x)
-    return lead+rest
+    ranked = lead + rest
+    return sorted(ranked, key=lambda x: x['published'] == today.isoformat() and score(x)>-500, reverse=True)
 
 def balanced(items):
     from datetime import timedelta
