@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-26T16:56:25+00:00",
+  "updated": "2026-12-26T21:00:45+00:00",
   "items": [
+    {
+      "title": "Mississippi Teacher Vacancies Plummet: Retention and Recruitment Efforts Pay Off",
+      "summary": "Fewer than 2,000 teaching positions are vacant in Mississippi — a dramatic decline from last year, when twice as many jobs were unfilled. The Mississippi Department of Education announced the new numbers, drawn from surveys, on Thursday at the state Board of Education’s final meeting of the year. The surveys indicate that retention and recruitment […]",
+      "source": "美国教育媒体 The 74",
+      "url": "https://www.the74million.org/article/mississippi-teacher-vacancies-plummet-retention-and-recruitment-efforts-pay-off",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-27",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "密西西比州教师职位空缺直线下降：保留和招聘的努力得到了回报",
+      "summary_zh": "密西西比州的空缺教师职位不到 2,000 个，与去年相比大幅下降，当时空缺职位数量是去年的两倍。密西西比州教育部周四在州教育委员会今年的最后一次会议上公布了根据调查得出的新数据。 The surveys indicate that retention and recruitment […]"
+    },
+    {
+      "title": "Ghế giáo sư biên chế Mỹ ngày càng lung lay",
+      "summary": "Cả đời nghiên cứu về những người mất việc, GS Tricia McTague chưa từng nghĩ có ngày mình đứng trước nguy cơ bị sa thải.",
+      "source": "越南快讯教育",
+      "url": "https://vnexpress.net/ghe-giao-su-bien-che-my-ngay-cang-lung-lay-5159078.html",
+      "category": "全球教育快讯",
+      "region": "越南",
+      "published": "2026-12-27",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "美国终身教授职位越来越不稳定",
+      "summary_zh": "特里西娅·麦克塔格教授一生都在研究失业者，她从未想过有一天她会面临被解雇的风险。"
+    },
     {
       "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
       "summary": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下：",
@@ -13,19 +39,6 @@
       "source_type": "媒体与行业",
       "title_zh": "《“学位+急需高层次人才培养专项”管理办法（试行）》印发",
       "summary_zh": "中新网12月25日电 据教育部网站消息，国务院学位委员会日前印发《“学位+急需高层次人才培养专项”管理办法(试行)》。详情如下："
-    },
-    {
-      "title": "TP HCM chọn Tiếng Anh là môn thứ ba thi lớp 10",
-      "summary": "Lứa học sinh sinh năm 2012 đông đột biến sẽ cạnh tranh suất học lớp 10 công lập ở TP HCM với ba môn quen thuộc Toán, Văn, Anh.",
-      "source": "越南快讯教育",
-      "url": "https://vnexpress.net/tp-hcm-chon-tieng-anh-la-mon-thu-ba-thi-lop-10-5160239.html",
-      "category": "全球教育快讯",
-      "region": "越南",
-      "published": "2026-12-26",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "胡志明市选择英语作为十年级考试的第三科目",
-      "summary_zh": "一大群2012年出生的学生将争夺胡志明市公立十年级的席位，科目包括数学、文学和英语这三门熟悉的科目。"
     },
     {
       "title": "KVS Admissions 2027: Class 1, Balvatika registration to begin January 4",
@@ -78,17 +91,6 @@
       "source_type": "媒体与行业",
       "title_zh": "白沙瓦高等法院发布关于保留 MBBS 和 BDS 席位的关键裁决",
       "summary_zh": "白沙瓦高等法院 (PHC) 指示当局为来自……的学生分配 56 个保留的 MBBS 和 BDS 席位。 阅读更多 白沙瓦高等法院发布关于保留的 MBBS 和 BDS 席位的关键裁决的帖子首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "These Meriden Moms Want CT to Do Better on Special Education",
-      "summary": "When her son was in third grade, Jess LaMay decided she’d had enough. LaMay’s son was diagnosed with autism when he was 1. From age 3 onward, he had been enrolled in special education programs at Meriden Public Schools. Much of that time, LaMay said, had been a battle. A battle for services, communication, time […]",
-      "source": "美国教育媒体 The 74",
-      "url": "https://www.the74million.org/article/these-meriden-moms-want-ct-to-do-better-on-special-education",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-26",
-      "featured_uni": false,
-      "source_type": "媒体与行业"
     },
     {
       "title": "College Closure Tracker",
@@ -606,7 +608,9 @@
       "region": "英国",
       "published": "2026-12-17",
       "featured_uni": false,
-      "source_type": "官方发布"
+      "source_type": "官方发布",
+      "title_zh": "制定新的区域 SEND 检查框架",
+      "summary_zh": "自 Ofsted 和护理质量委员会 (CQC) 开始检查当地合作伙伴对有特殊教育需求和/或残疾的儿童和青少年 (SEND) 的支持情况以来，已有 10 年了。 A decade on, we are beginning work to develop a …"
     },
     {
       "title": "The school belonging paradox: lessons from Poland’s PISA results",
@@ -617,7 +621,9 @@
       "region": "全球",
       "published": "2026-12-17",
       "featured_uni": false,
-      "source_type": "考试与研究机构"
+      "source_type": "考试与研究机构",
+      "title_zh": "学校归属悖论：波兰 PISA 结果的教训",
+      "summary_zh": "作者：Piotr Mikiewicz，DSW Ideis 副教授兼教育社会学和教育政策研究团队负责人……更多"
     },
     {
       "title": "Your Year in Review – No Resolutions Required",
@@ -628,7 +634,9 @@
       "region": "美国",
       "published": "2026-12-17",
       "featured_uni": false,
-      "source_type": "院校发布"
+      "source_type": "院校发布",
+      "title_zh": "回顾这一年——无需决议",
+      "summary_zh": "The key to a successful blog post: know your audience!这里有成绩优异的高中生、年度辅导员级别的专业人士、持 PTA 卡的家长……简而言之，就是有待办事项清单的人。我很接近吗？我敢打赌我是。 We are approaching what some might consider the Olympic-level season of To-Do Lists: New Year’s Resolutions.这可能是[…]"
     },
     {
       "title": "happy holidays!!",
