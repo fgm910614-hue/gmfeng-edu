@@ -72,7 +72,6 @@ FEEDS = [
 
     {"name":"中国新闻网教育","region":"中国内地","url":"https://www.chinanews.com.cn/rss/edu.xml"},
     {"name":"印度快报教育","region":"印度","url":"https://indianexpress.com/section/education/feed/"},
-    {"name":"越南快讯教育","region":"越南","url":"https://vnexpress.net/rss/giao-duc.rss"},
     {"name":"巴基斯坦教育资讯","region":"巴基斯坦","url":"https://propakistani.pk/category/education/feed/"},
     {"name":"海湾教育杂志","region":"中东","url":"https://teachmiddleeastmag.com/feed/"},
     {"name":"欧洲高教研究","region":"欧洲","url":"https://www.eurashe.eu/feed/"},
@@ -529,6 +528,16 @@ def localize(items, old):
         list(pool.map(convert, items))
 
 
+def action_priority(x):
+    title=(x['title']+' '+x.get('title_zh','')).casefold()
+    if re.search(r'2-k|pre-k|balvatika|kindergarten|幼儿园|政府雇员|government employees|work visa|工作签证',title):
+        return 0
+    if re.search(r'student visa|study permit|licensed sponsors|study visa|签证|簽證|学签|留学许可|招生|录取|錄取|入学考试|申请截止|admissions?|application deadline|enrolment|applications? (?:open|close)',title):
+        return 105
+    if re.search(r'考试|考試|报名|報名|考期|分数线|高考|放榜|exam(?:s|ination)?\b|test dates?|\b(?:ielts|toefl|hkdse|ucas|tmua|esat|ucat)\b',title):
+        return 98
+    return 0
+
 def priority_order(items):
     today = datetime.now(BEIJING).date()
     def score(x):
@@ -547,7 +556,12 @@ def priority_order(items):
             points += 25
         if re.search(r'childcare|early years|statistical release|webinar|revised direction|concert|winter break|alumni|graduation|year in review|校园生活|毕业典礼', title):
             points -= 34
-        return points - 26*age + (12 if age==0 and points>=25 else 0)
+        action=action_priority(x)
+        if action and age<=7:
+            points += action
+        elif re.search(r'2-k|pre-k|government employees|幼儿园',title):
+            points-=65
+        return points - 26*age + (65 if age<=1 else 0)
 
     ordered=sorted(items,key=lambda x:(score(x),x['published']),reverse=True)
     lead, rest, seen = [], [], set()
@@ -579,6 +593,10 @@ def balanced(items):
         if key and key not in used and len(picks) < MAX_ITEMS:
             picks.append(x)
             used.add(key)
+    # Reserve a small share before publisher quotas can crowd out deadlines.
+    urgent=[x for group in by_source.values() for x in group if action_priority(x) and x['published'] >= (today-timedelta(days=3)).isoformat()]
+    for x in priority_order(urgent)[:8]:
+        add(x)
     # Reserve space for recent primary sources before high-volume feeds.
     for group in by_source.values():
         article = group[0]
@@ -668,6 +686,7 @@ def main():
     if not data["items"]:
         raise RuntimeError("No valid dated articles")
     localize(data["items"], previous)
+    data["items"]=priority_order(data["items"])
     data.pop("supplemented_at", None)
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["collection"] = {
