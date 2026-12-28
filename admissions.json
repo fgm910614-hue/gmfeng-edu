@@ -1,9 +1,9 @@
 {
-  "attempt": "2026-12-28T06:37+08:00",
+  "attempt": "2026-12-28T15:20+08:00",
   "pages": {
     "港大 · 国际资历": {
       "url": "https://admissions.hku.hk/apply/international-qualifications",
-      "available": true,
+      "available": false,
       "marks": {
         "页面内容": "18e1ab015ab358961f5a",
         "笔试与测评": "e3b0c44298fc1c149afb",
@@ -18,7 +18,7 @@
     },
     "港大 · 各专业面试安排": {
       "url": "https://admissions.hku.hk/apply/international-qualifications/interview",
-      "available": true,
+      "available": false,
       "marks": {
         "页面内容": "97c5df778f7da82be2f7",
         "笔试与测评": "e3b0c44298fc1c149afb",
@@ -29,7 +29,7 @@
     },
     "港大 · 内地本科及多元卓越": {
       "url": "https://admissions.hku.hk/zh-hans/apply/mainland",
-      "available": true,
+      "available": false,
       "marks": {
         "页面内容": "a48284d50cb1989dcb00",
         "笔试与测评": "e3b0c44298fc1c149afb",
@@ -47,7 +47,7 @@
         "面试": "e3b0c44298fc1c149afb",
         "申请日期": "ba46815f4724e3118ddf"
       },
-      "checked": "2026-12-28T06:37+08:00"
+      "checked": "2026-12-28T15:20+08:00"
     },
     "港科大 · 国际资历申请程序": {
       "url": "https://join.hkust.edu.hk/admissions/international-qualifications/application-procedures",
@@ -58,7 +58,7 @@
         "面试": "a5460815859ab1269a71",
         "申请日期": "794e1c63bf25611aecb5"
       },
-      "checked": "2026-12-28T06:37+08:00"
+      "checked": "2026-12-28T15:20+08:00"
     }
   }
 }
