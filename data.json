@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-28T20:57:46+00:00",
+  "updated": "2026-12-29T03:49:27+00:00",
   "items": [
+    {
+      "title": "NUS students get a taste of India’s rich heritage and vibrant industries",
+      "summary": "From the enterprising communities of Dharavi to the architectural splendour of the Taj Mahal, NUS students discovered a country as dynamic as it is diverse under the STEER programme.",
+      "source": "新加坡国立大学",
+      "url": "https://news.nus.edu.sg/nus-students-get-a-taste-of-indias-rich-heritage-and-vibrant-industries",
+      "category": "全球教育快讯",
+      "region": "新加坡",
+      "published": "2026-12-29",
+      "featured_uni": true,
+      "source_type": "院校发布",
+      "title_zh": "新加坡国立大学学生体验印度丰富的遗产和充满活力的工业",
+      "summary_zh": "从达拉维的进取社区到泰姬陵的建筑辉煌，新加坡国立大学的学生在 STEER 计划下发现了一个充满活力且多元化的国家。"
+    },
+    {
+      "title": "BIGLOO",
+      "summary": "Once again, I bring you a winter-themed blog a whole year late. Alas, I remain at odds with my posting demons. February, 2026 This is now my third winter at MIT, and my friends and I have spent all of last semester SCHEMING. In freshman year, our winter construction projects involved miniature snowmen and at […]",
+      "source": "麻省理工本科招生博客",
+      "url": "https://mitadmissions.org/blogs/entry/bigloo",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-29",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "比格鲁",
+      "summary_zh": "我再次为您带来一整年迟到的冬季主题博客。唉，我仍然与我的发帖恶魔不一致。 2026 年 2 月 这是我在麻省理工学院的第三个冬天，我和我的朋友们上学期都在谋划。在大一的时候，我们的冬季建筑项目涉及微型雪人和[...]"
+    },
     {
       "title": "Agency Is the Word of the Year. So Why Don’t Young Children Have More of It?",
       "summary": "Agency, according to Merriam-Webster, is defined as “the ability and freedom to exert one’s own will.” It is also, per that dictionary, the 2026 Word of the Year. A person with agency can decide what to eat for breakfast in the morning, what clothes to wear that day and when to leave their house. They […]",
@@ -15,6 +41,45 @@
       "summary_zh": "根据韦氏词典，能动性被定义为“发挥自己意志的能力和自由”。根据该词典，它也是 2026 年年度词汇。具有自主权的人可以决定早上吃什么早餐、当天穿什么衣服以及何时离开家。他们 […]"
     },
     {
+      "title": "ED Restores Law School Accreditor’s Recognition—for Now",
+      "summary": "ED Restores Law School Accreditor’s Recognition—for Now kathryn.palmer… Mon, 12/28/2026 - 02:50 PM Byline(s) Kathryn Palmer",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-29",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "教育署暂时恢复法学院认证机构的认可",
+      "summary_zh": ""
+    },
+    {
+      "title": "[Guest Post] How to build an igloo",
+      "summary": "Allison’s note: Last winter a massive snowstorm hit Boston, and we decided to take full advantage of it by gathering a group of ~50 people to build a GIANT IGLOO on campus. The full story and final results are here: https://mitadmissions.org/blogs/entry/bigloo/ However, this is not our first rodeo–it’s actually our fourth! We’ve learned many things […]",
+      "source": "麻省理工本科招生博客",
+      "url": "https://mitadmissions.org/blogs/entry/guest-post-how-to-build-an-igloo",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-29",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "[访客帖子] 如何建造冰屋",
+      "summary_zh": "艾莉森的笔记：去年冬天，一场大暴风雪袭击了波士顿，我们决定充分利用它，召集约 50 人在校园内建造一座巨型冰屋。完整的故事和最终结果在这里：https://mitadmissions.org/blogs/entry/bigloo/ 然而，这不是我们的第一次牛仔竞技表演 - 这实际上是我们的第四次！我们学到了很多东西[…]"
+    },
+    {
+      "title": "The 2027 In-and-Out List",
+      "summary": "The 2027 In-and-Out List Katherine Knott Mon, 12/28/2026 - 02:30 PM Predictions can be tricky, but we are making them anyway. Byline(s) Katherine Knott IHE Staff",
+      "source": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition",
+      "category": "全球教育快讯",
+      "region": "美国",
+      "published": "2026-12-29",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "2027年进出名单",
+      "summary_zh": "预测可能很棘手，但无论如何我们都会做出预测。"
+    },
+    {
       "title": "Lahore Leads University Opens Spring 2027 Admissions",
       "summary": "Lahore Leads University (LLU) is accepting online admission registrations, with several undergraduate programs listed for the Spring 2027 academic session. … Read More The post Lahore Leads University Opens Spring 2027 Admissions appeared first on ProPakistani .",
       "source": "巴基斯坦教育资讯",
@@ -26,45 +91,6 @@
       "source_type": "媒体与行业",
       "title_zh": "拉合尔大学引领 2027 年春季招生",
       "summary_zh": "拉合尔利兹大学 (LLU) 正在接受在线入学注册，并列出了 2027 年春季学术会议的多个本科课程。 ... 阅读更多 拉合尔领导大学 2027 年春季招生的帖子首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "summary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-28",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "summary_zh": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。"
-    },
-    {
-      "title": "港教師首度入選特教項目星星計劃",
-      "summary": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。",
-      "source": "香港政府新闻网·教育与就业",
-      "url": "https://www.news.gov.hk/chi/2026/12/20261222/20261222_150035_737.html",
-      "category": "全球教育快讯",
-      "region": "中国香港",
-      "published": "2026-12-28",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "港教師首度入選特教項目星星計劃",
-      "summary_zh": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。"
-    },
-    {
-      "source": "教育部新闻通稿",
-      "region": "中国内地",
-      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261228_1464282.html",
-      "title": "数字赋能学习型社区建设典型案例和品牌课程名单公布",
-      "summary": "",
-      "published": "2026-12-28",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "category": "全球教育快讯",
-      "title_zh": "数字赋能学习型社区建设典型案例和品牌课程名单公布",
-      "summary_zh": ""
     },
     {
       "title": "SZABIST Opens Spring 2027 Admissions",
@@ -117,6 +143,45 @@
       "source_type": "媒体与行业",
       "title_zh": "FPSC 公布 CSS 2027 笔试日期表",
       "summary_zh": "联邦公共服务委员会 (FPSC) 已发布 CSS 竞争性考试笔试部分的日期表……阅读更多 FPSC 宣布 CSS 2027 笔试考试日期表首先出现在 ProPakistani 上。"
+    },
+    {
+      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+      "summary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-28",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+      "summary_zh": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。"
+    },
+    {
+      "title": "港教師首度入選特教項目星星計劃",
+      "summary": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。",
+      "source": "香港政府新闻网·教育与就业",
+      "url": "https://www.news.gov.hk/chi/2026/12/20261222/20261222_150035_737.html",
+      "category": "全球教育快讯",
+      "region": "中国香港",
+      "published": "2026-12-28",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "港教師首度入選特教項目星星計劃",
+      "summary_zh": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。"
+    },
+    {
+      "source": "教育部新闻通稿",
+      "region": "中国内地",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202612/t20261228_1464282.html",
+      "title": "数字赋能学习型社区建设典型案例和品牌课程名单公布",
+      "summary": "",
+      "published": "2026-12-28",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "category": "全球教育快讯",
+      "title_zh": "数字赋能学习型社区建设典型案例和品牌课程名单公布",
+      "summary_zh": ""
     },
     {
       "title": "International exchange event spotlights Japanese New Year's games",
@@ -249,19 +314,6 @@
       "summary_zh": "印度许多学士学位课程为三年制。世界教育服务机构（WES）介绍了评估政策调整对这类学位申请人的影响。"
     },
     {
-      "title": "ED Restricts APA Accreditation Arm",
-      "summary": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
-      "source": "Inside Higher Ed",
-      "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-24",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "美国教育部对美国心理学会认证部门实施限制",
-      "summary_zh": "教育部以对反犹太主义的担忧为由，禁止心理学认证机构批准新项目，并施加了新的报告要求。"
-    },
-    {
       "title": "\"Smart Parent Net\" Recommendation: (Video) 小啡豆大任務 – 遊戲犯規王(Chinese version only)",
       "summary": "打开原文查看完整内容。",
       "source": "香港教育局",
@@ -325,19 +377,6 @@
       "source_type": "官方发布",
       "title_zh": "SLC向学生发出新年诈骗警告",
       "summary_zh": "学生贷款公司（SLC）提醒学生在一月份维持贷款付款之前保持警惕。"
-    },
-    {
-      "title": "Prof Lim Chwee Teck conferred inaugural BES Fellowship",
-      "summary": "Professor Lim Chwee Teck, Distinguished Professor in the Department of Biomedical Engineering at the College of Design and Engineering and Director of the Institute for Health Innovation and Technology at NUS , has been recognised as the inaugural Fellow of the Biomedical Engineering Society (Singapore). Established as part of the Society’s 35 th anniversary celebrations, the Fellowship recognises outstanding contributions to biomedical engineering and its professional community. The honour celebrates Prof Lim’s groundbreaking contributions to the field of biomedical engineering, particularly ",
-      "source": "新加坡国立大学",
-      "url": "https://news.nus.edu.sg/prof-lim-chwee-teck-conferred-inaugural-bes-fellowship",
-      "category": "全球教育快讯",
-      "region": "新加坡",
-      "published": "2026-12-23",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "Lim Chwee Teck 教授荣获首届 BES 奖学金",
-      "summary_zh": "新加坡国立大学设计与工程学院生物医学工程系杰出教授兼健康创新与技术研究所所长 Lim Chwee Teck 教授被任命为新加坡生物医学工程学会首届院士。该奖学金是该学会成立 35 周年庆祝活动的一部分，旨在表彰对生物医学工程及其专业社区的杰出贡献。该荣誉旨在表彰林教授在生物医学工程领域的开创性贡献，特别是"
     },
     {
       "title": "Waterloo students shine at AI hackathon",
@@ -600,56 +639,17 @@
       "summary_zh": ""
     },
     {
-      "title": "AI and coursework: how we can tackle this together",
-      "summary": "We're asking teachers to have an honest conversation with their students about coursework and AI, and we've built a toolkit that makes it easy.",
-      "source": "Ofqual 考试政策解读",
-      "url": "https://ofqual.blog.gov.uk/2026/11/18/ai-and-coursework-how-we-can-tackle-this-together",
-      "category": "考试与测评",
-      "region": "英国",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "人工智能和课程作业：我们如何共同解决这个问题",
-      "summary_zh": "我们要求教师与学生就课程作业和人工智能进行诚实的对话，并且我们构建了一个工具包，可以让这一切变得简单。"
-    },
-    {
-      "title": "2026: A year of preparing learners for a changing world",
-      "summary": "打开原文查看完整内容。",
-      "source": "剑桥国际教育博客",
-      "url": "https://blog.cambridgeinternational.org/2026-a-year-of-preparing-learners-for-a-changing-world",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-18",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "2026 年：让学习者为不断变化的世界做好准备的一年",
-      "summary_zh": "打开原文查看完整内容。"
-    },
-    {
-      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
-      "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
-      "source": "MIT 教育教学",
-      "url": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
-      "category": "全球教育快讯",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "麻省理工学院 AeroAstro 校友推动工程领导力学生进入项目管理",
-      "summary_zh": "每年 1 月的独立活动期间，16 门课程的校友都会回到新罕布什尔州一处偏远的静修处，支持一门塑造了他们职业生涯的课程。"
-    },
-    {
-      "title": "happy holidays!!",
-      "summary": "I am back home for winter break, and I am trying to make the most out of it. After three months of being in Boston I was happy to be welcomed by the humidity of Florida; I am terrified of the cold that awaits me on my return (but I am very excited for the […]",
-      "source": "麻省理工本科招生博客",
-      "url": "https://mitadmissions.org/blogs/entry/happy-holidays-2",
+      "title": "Happy Holidays!",
+      "summary": "Happy Holidays from The Blog Squad!",
+      "source": "南加州大学招生办",
+      "url": "https://www.admissionblog.usc.edu/p/happy-holidays",
       "category": "全球升学申请",
       "region": "美国",
-      "published": "2026-12-26",
+      "published": "2026-12-25",
       "featured_uni": false,
       "source_type": "院校发布",
-      "title_zh": "节日快乐！！",
-      "summary_zh": "我回到家过寒假，我正在努力充分利用它。在波士顿呆了三个月后，我很高兴受到佛罗里达州潮湿天气的欢迎。我很害怕回来后等待我的寒冷（但我对[...]感到非常兴奋"
+      "title_zh": "节日快乐！",
+      "summary_zh": "博客小队祝您节日快乐！"
     }
   ],
   "sources": [
