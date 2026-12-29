@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:49:27+00:00",
+  "updated": "2026-12-29T07:24:06+00:00",
   "items": [
     {
       "title": "ED Restores Law School Accreditor’s Recognition—for Now",
@@ -22,10 +22,10 @@
       "category": "全球教育快讯",
       "region": "中国香港",
       "published": "2026-12-29",
-      "title_zh": "香港成立大学城建设及发展委员会",
-      "summary_zh": "原大学城筹划及建设组升格为委员会，由政务司司长陈国基担任主席，另设专家小组参与北部都会区大学城规划。",
+      "featured_uni": false,
       "source_type": "官方发布",
-      "featured_uni": false
+      "title_zh": "香港成立大学城建设及发展委员会",
+      "summary_zh": "原大学城筹划及建设组升格为委员会，由政务司司长陈国基担任主席，另设专家小组参与北部都会区大学城规划。"
     },
     {
       "title": "CBT centre proposal on hold till Nandan Nilekani report: Government to NTA",
@@ -67,6 +67,19 @@
       "summary_zh": "文章探讨幼儿在日常生活中自主选择和表达意愿的机会。"
     },
     {
+      "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
+      "summary": "中新网广州12月29日电 (许青青 费思迎)华南农业大学28日成立岭南茶学院。该学院将依托华农园艺学院建设，以岭南茶产业需求为导向，集聚园艺、食品、设计、人工智能、植物保护、管理等多学科力量。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
+      "category": "AI与未来教育",
+      "region": "中国内地",
+      "published": "2026-12-29",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
+      "summary_zh": "中新网广州12月29日电 (许青青 费思迎)华南农业大学28日成立岭南茶学院。该学院将依托华农园艺学院建设，以岭南茶产业需求为导向，集聚园艺、食品、设计、人工智能、植物保护、管理等多学科力量。"
+    },
+    {
       "title": "The 2027 In-and-Out List",
       "summary": "The 2027 In-and-Out List Katherine Knott Mon, 12/28/2026 - 02:30 PM Predictions can be tricky, but we are making them anyway. Byline(s) Katherine Knott IHE Staff",
       "source": "Inside Higher Ed",
@@ -80,17 +93,17 @@
       "summary_zh": "预测可能很棘手，但无论如何我们都会做出预测。"
     },
     {
-      "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
-      "summary": "中新网广州12月29日电 (许青青 费思迎)华南农业大学28日成立岭南茶学院。该学院将依托华农园艺学院建设，以岭南茶产业需求为导向，集聚园艺、食品、设计、人工智能、植物保护、管理等多学科力量。",
+      "title": "东林“参天”模型填补林业类教育教学大模型空白",
+      "summary": "中新网哈尔滨12月29日电 (勾婉婷)东北林业大学29日对外发布消息，该校林学、林业工程两个“双一流”学科大模型成功入选国家智慧教育平台。该校以两个学科模式为“双支柱”统筹构建的“参天”林业综合教育教学模型同期建成，填补了林业类综合教育教学大模型的空白。",
       "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
-      "category": "AI与未来教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-29/10756583.shtml",
+      "category": "全球教育快讯",
       "region": "中国内地",
       "published": "2026-12-29",
-      "title_zh": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
-      "summary_zh": "中新网广州12月29日电 (许青青 费思迎)华南农业大学28日成立岭南茶学院。该学院将依托华农园艺学院建设，以岭南茶产业需求为导向，集聚园艺、食品、设计、人工智能、植物保护、管理等多学科力量。",
+      "featured_uni": false,
       "source_type": "媒体与行业",
-      "featured_uni": false
+      "title_zh": "东林“参天”模型填补林业类教育教学大模型空白",
+      "summary_zh": "中新网哈尔滨12月29日电 (勾婉婷)东北林业大学29日对外发布消息，该校林学、林业工程两个“双一流”学科大模型成功入选国家智慧教育平台。该校以两个学科模式为“双支柱”统筹构建的“参天”林业综合教育教学模型同期建成，填补了林业类综合教育教学大模型的空白。"
     },
     {
       "title": "Delhi to hold remedial classes for Class 10 NIOS students during January winter break",
@@ -169,32 +182,6 @@
       "source_type": "媒体与行业",
       "title_zh": "FPSC 公布 CSS 2027 笔试日期表",
       "summary_zh": "联邦公共服务委员会 (FPSC) 已发布 CSS 竞争性考试笔试部分的日期表……阅读更多 FPSC 宣布 CSS 2027 笔试考试日期表首先出现在 ProPakistani 上。"
-    },
-    {
-      "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "summary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-28",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-      "summary_zh": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加强义务教育学校标准化建设，持续巩固提升办学质量，推进义务教育优质均衡发展。"
-    },
-    {
-      "title": "港教師首度入選特教項目星星計劃",
-      "summary": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。",
-      "source": "香港政府新闻网·教育与就业",
-      "url": "https://www.news.gov.hk/chi/2026/12/20261222/20261222_150035_737.html",
-      "category": "全球教育快讯",
-      "region": "中国香港",
-      "published": "2026-12-28",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "港教師首度入選特教項目星星計劃",
-      "summary_zh": "國家教育部指導、中國教師發展基金會設立的特殊教育項目星星計劃今年首度有香港教師入選。 &nbsp; 六名入選教師之中，兩人獲頒獎教金，四人赴內地培訓。獲頒特教愛心奉獻獎教金的中華基督教會基順學校副校長李蘭花深耕特殊教育多年，積極推動有特殊學習需要的學生到內地交流。她認為學生既為中國人，理應認識國家。 &nbsp; 李蘭花說，校方配合國家頒布的《全民閱讀促進條例》，與佛山姊妹學校和圖書館合辦分享會，又應邀安排學生參加廣東省特殊教育學校職業技能比賽。 &nbsp; 她相信出外的體驗有助學生成長，學生還會向她分享第一次乘坐飛機、第一次過關的興奮心情。 &nbsp; 獲優秀青年特教教師獎教金的才俊學校老師林穎汶則視特殊教育為解碼過程。她認為每名學生皆有獨特的溝通密碼，老師只要找到匹配的鎖匙便能與他們同行。 &nbsp; 她指出，自閉症學生遇到轉變，情緒起伏會很大，但卻未必能清楚表達。她利用爵士鼓為橋樑，教導和陪伴學生打鼓，引導他們以爵士鼓作為情緒表達出口。 &nbsp; 她形容老師不單是教員，更是陪伴學生尋找強項的同行者。 &nbsp; 星星計劃2024年推出，旨在提升特殊教育老師的職業認同感與榮譽感，鼓勵廣大教育工作者投身特殊教育事業，促進特殊教育高質量發展。"
     },
     {
       "source": "教育部新闻通稿",
@@ -301,19 +288,6 @@
       "summary_zh": "经过数月争议，宾夕法尼亚州将再次尝试调整州统考的分数线。"
     },
     {
-      "title": "KVS Admissions 2027: Class 1, Balvatika registration to begin January 4",
-      "summary": "打开原文查看完整内容。",
-      "source": "印度快报教育",
-      "url": "https://indianexpress.com/article/education/kvs-admission-2027-class-1-balvatika-registration-date-complete-schedule-documents-required-eligibility-11020747",
-      "category": "全球教育快讯",
-      "region": "印度",
-      "published": "2026-12-25",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "KVS 2027 年招生：1 级 Balvatika 注册将于 1 月 4 日开始",
-      "summary_zh": "打开原文查看完整内容。"
-    },
-    {
       "title": "The art of a summer roadside stall",
       "summary": "How and why kids should put their entrepreneurial brain into gear these holidays.",
       "source": "新西兰广播电台教育",
@@ -390,6 +364,19 @@
       "source_type": "媒体与行业",
       "title_zh": "哈萨克斯坦具有区域影响力的跨国教育战略",
       "summary_zh": "达尔汗·比利亚洛夫（Darkhan Bilyalov）和雷纳塔·阿普杰诺娃（Renata Apergenova）写道，哈萨克斯坦的地区大学合作伙伴关系正在为国际学习机会较少地区的学生提供更多机会。"
+    },
+    {
+      "title": "What parents look for in top international schools in 2027",
+      "summary": "ISC Research reveals how selection criteria have evolved since the pandemic disrupted learning in top international schools.",
+      "source": "国际教育资讯 Study International",
+      "url": "https://studyinternational.com/news/top-international-schools-isc-research",
+      "category": "国际学校情报",
+      "region": "英国",
+      "published": "2026-12-24",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "2027年家长对顶尖国际学校的期望",
+      "summary_zh": "ISC 研究揭示了自疫情扰乱顶尖国际学校学习以来，选拔标准是如何演变的。"
     },
     {
       "title": "SLC issues New Year scam warning to students",
@@ -561,19 +548,6 @@
       "summary_zh": "UniMeet 是一家新的国际教育活动公司，利用人工智能帮助大学在 2027 年开始举办的招聘会之前识别并吸引潜在学生。这家总部位于意大利的公司已宣布 2027 年将在西巴尔干和巴西举办招聘会、学校参观和社交活动。它还计划提供……学术界推出国际教育活动后公司采用人工智能驱动的招聘模式，首先出现在ICEF Monitor - 国际学生招聘的市场情报上。"
     },
     {
-      "title": "Princeton senior Lucia Colwell wins Marshall Scholarship",
-      "summary": "Colwell will pursue two years of graduate study in the United Kingdom. She is among 55 Marshall Scholars selected for the 2027 cohort.",
-      "source": "普林斯顿大学",
-      "url": "https://www.princeton.edu/news/2026/12/18/princeton-senior-lucia-colwell-wins-marshall-scholarship",
-      "category": "全球升学申请",
-      "region": "美国",
-      "published": "2026-12-19",
-      "featured_uni": true,
-      "source_type": "院校发布",
-      "title_zh": "普林斯顿大学大四学生露西娅·科尔韦尔获得马歇尔奖学金",
-      "summary_zh": "科尔韦尔将在英国攻读两年的研究生课程。她是 2027 年入选的 55 名马歇尔学者之一。"
-    },
-    {
       "title": "Regulating engineering and manufacturing V Levels at subject level",
       "summary": "We are consulting on the content of our Subject Level Conditions related to V Levels in the engineering and manufacturing sector, to be first taught from September 2028.",
       "source": "英格兰考试监管局 Ofqual",
@@ -650,6 +624,32 @@
       "source_type": "媒体与行业",
       "title_zh": "如何充分利用 EL Gazette",
       "summary_zh": "当我们进入新的一年时，感觉是快速回顾一下如何充分利用 EL Gazette 网站的最佳时机。我们的 […]"
+    },
+    {
+      "source": "广东省教育考试院",
+      "region": "大湾区",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_5007137.html",
+      "title": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
+      "summary": "",
+      "published": "2026-12-18",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "category": "考试与测评",
+      "title_zh": "关于公布2027年4、10月广东省高等教育自学考试开考课程考试时间安排和使用教材的通知",
+      "summary_zh": ""
+    },
+    {
+      "title": "Happy Holidays!",
+      "summary": "Happy Holidays from The Blog Squad!",
+      "source": "南加州大学招生办",
+      "url": "https://www.admissionblog.usc.edu/p/happy-holidays",
+      "category": "全球升学申请",
+      "region": "美国",
+      "published": "2026-12-25",
+      "featured_uni": false,
+      "source_type": "院校发布",
+      "title_zh": "节日快乐！",
+      "summary_zh": "博客小队祝您节日快乐！"
     }
   ],
   "sources": [
@@ -843,12 +843,12 @@
     }
   ],
   "collection": {
-    "feed_count": 74,
-    "successful_feed_count": 71,
+    "feed_count": 82,
+    "successful_feed_count": 79,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1507,
-    "unique_count": 1496,
+    "collected_count": 1617,
+    "unique_count": 1606,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
@@ -857,6 +857,5 @@
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
-  },
-  "supplemented_at": "2026-12-29T07:22:25+00:00"
+  }
 }
