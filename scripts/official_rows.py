@@ -67,6 +67,8 @@ def ubc(text):
 
 def ouac(text):
     return named(text,'OUAC','本科',[
+        (DATE+' The date the Admission Information Service','安省 AIS 空余学位查询开放','通过 OUAC 查询仍接受申请的院校与项目，不代表保证录取。'),
+        (DATE+' Target date for Ontario universities to receive all midterm','安省 4U/M 期中成绩传送目标日','院校预计收到 OUAC 转交的成绩，并非学生提交截止日。'),
         (DATE+' The deadline for Group A applicants to submit','安省本科申请截止 · A 类','仅限 OUAC Group A，其他申请人按各校要求提交。'),
         (DATE+' The latest date all Group A applicants','安省院校最迟答复日 · A 类','适用于在一月截止前提交的 A 类申请，答复可包括录取、拒录或延后决定。'),
         (DATE+' The earliest date a Group A applicant','安省录取回复最早截止日 · A 类','院校最早可要求 A 类申请人回复录取的日期，具体期限看录取信。')])
@@ -75,7 +77,8 @@ def ap(text):
     rules=[]
     for name,title in [('Art and Design','艺术与设计作品集'),('Computer Science Principles','计算机科学原理 Create 任务'),('Seminar and AP Research','研讨与研究课程任务'),('World Languages and Cultures','世界语言与文化 PPR')]:
         rules.append(('AP '+name+': '+DATE+r' \(11:59 p.m. ET\)', 'AP '+title+'提交截止','美国东部时间 23:59 前在 AP Digital Portfolio 确认最终提交。'))
-    return named(text,'AP','考试',rules)
+    base=named(text,'AP','考试',rules)
+    return base+ap_subjects(text) if base else []
 
 def scores(text):
     text=' '.join(text.split()).partition('Spring 2027 Score Release Dates for SAT Weekend')[2].split('Most scores')[0]
@@ -98,3 +101,38 @@ def act(text):
             rows.append([day.strftime('%m-%d'),'ACT','考试',label+title,note])
         rows.append([d.strftime('%m-%d'),'ACT','考试',label+f' · {d.day}–{e.day} 日','可选考试窗口，实际场次以考点为准。',e.strftime('%m-%d')])
     return rows if len(rows)>=16 else []
+
+def ap_subjects(text):
+    text=' '.join(text.split()).split('AP Digital Portfolio Submission Deadlines')[0]
+    rows=[]
+    for subject,label in [('Human Geography','人文地理'),('Physics C: Mechanics','物理 C 力学'),('Biology','生物'),('Microeconomics','微观经济学'),('Physics 1:','物理 1'),('Physics C: Electricity','物理 C 电磁学'),('Physics 2:','物理 2'),('Chemistry','化学'),('Macroeconomics','宏观经济学'),('Calculus AB','微积分 AB'),('Calculus BC','微积分 BC'),('Statistics','统计学'),('Precalculus','预备微积分'),('Computer Science A','计算机科学 A'),('Environmental Science','环境科学'),('Computer Science Principles','计算机科学原理'),('Psychology','心理学')]:
+        parts=re.split(r'((?:May|June) \d+, 2027)',text)
+        dates=[parts[i] for i in range(1,len(parts),2) if subject in parts[i+1]]
+        if len(dates)!=1:return []
+        day=datetime.strptime(dates[0],'%B %d, %Y')
+        rows.append([day.strftime('%m-%d'),'AP','考试','AP · '+label,'常规考试，按考点当地日期。具体场次及报到时间以考点通知为准。'])
+    return sorted(rows)
+
+def eju(text):
+    text=''.join(text.split())
+    rows=[]
+    for n,label in [('1','第一次'),('2','第二次')]:
+        reg=re.search(r'（第'+n+r'回）2027年(\d+)月(\d+)日（.曜日）から(\d+)月(\d+)日（.曜日）17時',text)
+        score=re.search(r'第'+n+r'回：2027年(\d+)月(\d+)日',text.partition('試験の成績を公表する。')[2])
+        exam=re.search(r'第'+n+r'回2027年(\d+)月(\d+)日',text.partition('（2）試験日')[2])
+        if not (reg and score and exam):return []
+        for pair,title,note in [(reg.groups()[:2],'报名开放','日本国内报名窗口，海外考生请查当地承办机构。'),(reg.groups()[2:],'报名截止','日本国内截止时间为当地 17:00，海外考点另查。'),(exam.groups(),'考试日','按考点当地时间参加。'),(score.groups(),'预计出分','JASSO 预定公布日期，以实际发布为准。')]:
+            day=datetime(2027,*map(int,pair))
+            rows.append([day.strftime('%m-%d'),'EJU','考试','EJU 日本留学考试 · '+label+title,note])
+    return rows
+
+def sweden(text):
+    text=' '.join(text.split()).partition('15 January 2027')[2]
+    rows=[]
+    for key,label in [('2027 Application round opens','开放申请'),('Application deadline','截止申请与志愿排序'),('Application fee deadline','缴费截止'),('Supporting documentation deadline','材料截止'),('Admissions results published','公布录取结果'),('Last day to reply','回复录取截止'),('Second admissions results','公布第二次录取结果')]:
+        section=text.partition('15 March 2027')[2]
+        if not section:return []
+        date=re.search(r'(\d+ [A-Z][a-z]+)\** '+key,'15 March 2027'+section)
+        if not date:return []
+        rows.append([datetime.strptime(date[1]+' 2027','%d %B %Y').strftime('%m-%d'),'5','本科 / 硕士','瑞典秋季第二轮 · '+label,'仅限第二轮开放项目。需居留许可者优先考虑第一轮；部分学历材料另有期限。'])
+    return rows

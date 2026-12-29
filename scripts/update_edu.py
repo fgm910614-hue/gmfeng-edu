@@ -144,6 +144,7 @@ CAMPUS_FEEDS = [
     }
 ]
 KYOTO = {"name": "京都大学", "region": "日本", "url": "https://www.kyoto-u.ac.jp/en/news", "kind": "院校发布"}
+FEEDS.extend([{'name': '伦敦政治经济学院学生博客', 'region': '英国', 'url': 'https://blogs.lse.ac.uk/studentsatlse/feed/', 'kind': '院校发布'}, {'name': '加拿大移民资讯 CIC News', 'region': '加拿大', 'url': 'https://www.cicnews.com/category/study/feed', 'kind': '媒体与行业'}, {'name': '国际教育资讯 Study International', 'region': '英国', 'url': 'https://studyinternational.com/feed/', 'kind': '媒体与行业'}, {'name': '弗吉尼亚大学招生办', 'region': '美国', 'url': 'https://uvaapplication.blogspot.com/feeds/posts/default', 'kind': '院校发布'}, {'name': '早稻田大学', 'region': '日本', 'url': 'https://www.waseda.jp/top/en/feed', 'kind': '院校发布'}, {'name': '美国教育委员会 ACE', 'region': '美国', 'url': 'https://www.higheredtoday.org/feed/', 'kind': '考试与研究机构'}, {'name': '美国高等教育政策研究所', 'region': '美国', 'url': 'https://www.ihep.org/feed/', 'kind': '考试与研究机构'}, {'name': '范德堡大学', 'region': '美国', 'url': 'https://news.vanderbilt.edu/feed/', 'kind': '院校发布'}])
 FEEDS.extend(CAMPUS_FEEDS)
 CAMPUS_NAMES = {f['name'] for f in CAMPUS_FEEDS+[KYOTO]} | {
     '新加坡国立大学','普林斯顿大学','哈佛大学新闻处','斯坦福大学','MIT 教育教学',
@@ -234,6 +235,8 @@ def published_date(raw):
 
 def relevant(x):
     name, title = x['source'], x['title']
+    if name in ('麻省理工本科招生博客','弗吉尼亚大学招生办','伦敦政治经济学院学生博客','早稻田大学','范德堡大学','国际教育资讯 Study International'):
+        return bool(re.search(r'admissions?|early decision|early action|deadlines?|applicants?|applications?|scholarships?|study abroad|studying abroad|international schools?|financial aid|tuition|visas?|exchange program|degree program|curriculum|entry requirements',title,re.I))
     if name == 'UK Visas and Immigration':
         return bool(re.search(r'student|graduate visa|study visa|education sponsor|child student',title,re.I))
     if name in CAMPUS_NAMES:
@@ -541,7 +544,7 @@ def action_priority(x):
 def priority_order(items):
     today = datetime.now(BEIJING).date()
     def score(x):
-        title = x['title'].casefold()
+        title = (x['title']+' '+x.get('title_zh','')).casefold()
         age = (today - datetime.fromisoformat(x['published']).date()).days
         points = {'官方发布':12,'院校发布':9,'考试与研究机构':8}.get(x['source_type'],0)
         if re.search(r'happy holidays|season.s greetings|merry christmas|drama series|holiday greetings|节日快乐|圣诞快乐',title):
@@ -550,12 +553,14 @@ def priority_order(items):
             points += 78
         elif re.search(r'admission|apply|applications?|tuition|financial aid|visa|licensed sponsors|evaluation policy|scholarship|招生|报考|报名|学费|申请|签证|录取|奖学金|学历认证',title):
             points += 58
-        elif re.search(r'考试|考期|分数线|高考|闭校|大学关闭|accreditation|college closure|cut scores|exam(s|ination)?\b|state tests|thi lớp|sáp nhập',title):
+        elif re.search(r'考试|考期|分数线|高考|闭校|大学关闭|accreditation|accreditor|college closure|cut scores|exam(s|ination)?\b|state tests|thi lớp|sáp nhập',title):
             points += 45
         elif re.search(r'education policy|funding|tax credit|regulation|政策|资助|教育部|phone bans|scam warning',title):
             points += 25
         if re.search(r'childcare|early years|statistical release|webinar|revised direction|concert|winter break|alumni|graduation|year in review|校园生活|毕业典礼', title):
             points -= 34
+        if re.search(r'大學城|大学城|招生政策|考试改革|学位认证|accreditor|cbt centre|机考中心', title):
+            points+=65
         action=action_priority(x)
         if action and age<=7:
             points += action
@@ -572,7 +577,7 @@ def priority_order(items):
             seen.add(source)
         else:
             rest.append(x)
-    ranked = lead + rest
+    ranked = sorted(lead + rest, key=lambda x: (x["published"]==today.isoformat(), score(x) if x["published"]==today.isoformat() else 0),reverse=True)
     return sorted(ranked, key=lambda x: x['published'] == today.isoformat() and score(x)>-500, reverse=True)
 
 def balanced(items):
@@ -596,6 +601,9 @@ def balanced(items):
     # Reserve a small share before publisher quotas can crowd out deadlines.
     urgent=[x for group in by_source.values() for x in group if action_priority(x) and x['published'] >= (today-timedelta(days=3)).isoformat()]
     for x in priority_order(urgent)[:8]:
+        add(x)
+    # Keep current primary announcements ahead of older campus news.
+    for x in priority_order([x for x in ordered if x['published']==today.isoformat() and x['source_type']=='官方发布'])[:10]:
         add(x)
     # Reserve space for recent primary sources before high-volume feeds.
     for group in by_source.values():

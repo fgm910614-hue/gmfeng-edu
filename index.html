@@ -278,12 +278,12 @@ async function refreshAgenda(){
     const data=await response.json();
     dateChecks=data.checks;
     const groups=data.groups||{};
-    const live=Object.values(groups).flatMap(g=>g.rows.map(row=>{
+    const live=Object.values(groups).filter(g=>g.rows.every(row=>sourceFor(row[1]))).flatMap(g=>g.rows.map(row=>{
       const copy=row.slice();
       if((data.pending||[]).includes(copy[1])||g.checked!==data.checked)copy[4]+=' 上次读取：'+g.checked+'，请复核。';
       return copy;
     }));
-    calendarRows=baseRows.filter(([day,id])=>!['6','4','ACT'].includes(id)||!groups[id]?.rows.length)
+    calendarRows=baseRows.filter(([day,id])=>!['6','4','ACT','EJU'].includes(id)||!groups[id]?.rows.length)
       .concat(live).sort((a,b)=>a[0].localeCompare(b[0]));
     for(const row of live)if(!(data.pending||[]).includes(row[1]))dateChecks[row[1]+'-'+row[0]]='match';
     const pending=new Set([...events.filter(([day,i])=>!['6','4'].includes(i)&&dateChecks[i+'-'+day]!=='match').map(x=>x[1]),...(data.pending||[])]).size;
@@ -362,11 +362,12 @@ if(loadingNews||document.hidden)return;
 loadingNews=true;
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
 if(!Array.isArray(d.items)||!d.items.length||!Date.parse(d.updated))throw Error();
+if(d.supplemented_at&&Date.parse(d.supplemented_at)>Date.parse(d.updated))d.updated=d.supplemented_at;
 if(lastEdition && Date.parse(d.updated)<Date.parse(lastEdition))return;
 items=d.items;const regions=new Set([...$('region').options].map(o=>o.value));for(const x of [...items,...d.sources])if(x.region&&!regions.has(x.region)){node('option',x.region,$('region'));regions.add(x.region)};const dayCN=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
 const latest=items.map(x=>x.published).filter(Boolean).sort().pop();
 const countToday=items.filter(x=>x.published===dayCN).length;
-$('status').textContent=d.updated?'最近采集：'+new Date(d.updated).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false,dateStyle:'medium',timeStyle:'short'})+'（北京时间） · '+(countToday?'今日发布 '+countToday+' 篇':'最新文章：'+(latest||'暂无')):'等待首次采集';
+$('status').textContent=d.updated?(d.supplemented_at?'最近补采：':'最近采集：')+new Date(d.updated).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false,dateStyle:'medium',timeStyle:'short'})+'（北京时间） · '+(countToday?'今日发布 '+countToday+' 篇':'最新文章：'+(latest||'暂无')):'等待首次采集';
 if(Date.now()-Date.parse(d.updated)>6*3600000)$('status').textContent+=' · 超过 6 小时未更新';
 if(!lastEdition)directory(d.sources);
 if(lastEdition!==d.updated)render(false);

@@ -1,7 +1,7 @@
 """Check date mentions, not eligibility or deadline semantics."""
 import json,re,calendar
 import subprocess
-from official_rows import sat,ucas,act,ap,scores,ubc,ouac
+from official_rows import sat,ucas,act,ap,scores,ubc,ouac,eju,sweden
 from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,7 +12,7 @@ root=Path(__file__).resolve().parents[1]
 html=(root/'index.html').read_text(encoding='utf8')
 sources,events=[json.JSONDecoder().raw_decode(html.split(k+'=',1)[1])[0] for k in ('extra','events')]
 exam_sources=json.JSONDecoder().raw_decode(html.split('examSources=',1)[1])[0]
-parsers={'3':ucas,'6':sat,'4':ubc,'AP':ap,'ACT':act,'Scores':scores,'OUAC':ouac}
+parsers={'3':ucas,'6':sat,'4':ubc,'AP':ap,'ACT':act,'Scores':scores,'OUAC':ouac,'EJU':eju,'5':sweden}
 target=root/'timeline.json'
 zone=timezone(timedelta(hours=8))
 
