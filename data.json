@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-30T17:52:12+00:00",
+  "updated": "2026-12-30T23:52:08+00:00",
   "items": [
+    {
+      "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
+      "summary": "Three reforms landed within six weeks of each other in late 2026 and quietly closed the informal workarounds graduates relied on. Migration agent Gobinda Sharma explains what changed and why it matters. The post Australia’s 485 visa just got harder to plan around – here’s what changed appeared first on The PIE News .",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/australia-485-visa-changes-2026",
+      "category": "教育行业研究",
+      "region": "全球",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "澳大利亚 485 签证变得更难规划——变化如下",
+      "summary_zh": "2026 年末，三项改革在六周内相继落地，悄然关闭了毕业生所依赖的非正式解决办法。移民代理 Gobinda Sharma 解释了变化的原因及其重要性。"
+    },
     {
       "title": "Opinion: Schools Can Be Measles Hotspots. With Disease Resurgent, They Need Cleaner Air",
       "summary": "Vaccination defeated measles, a potentially deadly childhood disease, in the United States during the second half of the 20th century. But this country just lost its measles-elimination status. Confirmed cases numbered over 9,000 as of Dec. 22 and are rising fast, with more than 20 deaths in 2026. History shows schools can act as measles […]",
@@ -312,19 +325,6 @@
       "source_type": "媒体与行业",
       "title_zh": "教育交流回放：学校在爱国主义教育中的作用",
       "summary_zh": "保罗·E·彼得森 (Paul E. Peterson) 采访了《教学美国：学校、大学和文化中反思爱国主义》一书的作者保罗·卡雷斯 (Paul Carrese)。"
-    },
-    {
-      "title": "The year in review: the stories that shaped international education in Australia in 2026",
-      "summary": "Visa fee hikes, a crackdown on dependants and plans for visa deposits: if 2025 was the year Australia settled into managed growth, 2026 was the year it tightened the screws. The post The year in review: the stories that shaped international education in Australia in 2026 appeared first on The PIE News .",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/the-year-in-review-the-stories-that-shaped-international-education-in-australia-in-2026",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-29",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "回顾这一年：塑造 2026 年澳大利亚国际教育的故事",
-      "summary_zh": "签证费上涨、对家属的打击以及签证押金计划：如果说 2025 年是澳大利亚进入可控增长的一年，那么 2026 年就是它收紧政策的一年。"
     },
     {
       "title": "The art of a summer roadside stall",
@@ -844,17 +844,16 @@
   ],
   "collection": {
     "feed_count": 82,
-    "successful_feed_count": 78,
+    "successful_feed_count": 79,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1603,
-    "unique_count": 1592,
+    "collected_count": 1613,
+    "unique_count": 1602,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
       "斯坦福大学: HTTPError: HTTP Error 403: Forbidden",
       "印度快报教育: HTTPError: HTTP Error 403: Forbidden",
-      "加拿大移民资讯 CIC News: TimeoutError: The read operation timed out",
       "墨尔本大学: HTTPError: HTTP Error 403: Forbidden",
       "COBIS page: HTTPError: HTTP Error 403: Forbidden"
     ]
