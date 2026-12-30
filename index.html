@@ -280,6 +280,7 @@ async function refreshAgenda(){
     const groups=data.groups||{};
     const live=Object.values(groups).filter(g=>g.rows.every(row=>sourceFor(row[1]))).flatMap(g=>g.rows.map(row=>{
       const copy=row.slice();
+      if((data.unavailable||[]).includes(copy[1]) && g.checked===data.checked)copy[4]+=' 今日已核对，最近一次访问官网失败。';
       if((data.pending||[]).includes(copy[1])||g.checked!==data.checked)copy[4]+=' 上次读取：'+g.checked+'，请复核。';
       return copy;
     }));

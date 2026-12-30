@@ -64,6 +64,7 @@ def main():
     checks={i+'-'+day:('match' if mentions(pages[i],day) else 'missing' if pages[i] else 'unavailable') for day,i,*_ in events}
     groups=previous.get('groups',{})
     pending=[]
+    unavailable=[]
     for i,parse in parsers.items():
         try:
             rows=parse(pages[i])
@@ -71,8 +72,11 @@ def main():
             rows=[]
         if not rows or len(rows)<len(groups.get(i,{}).get('rows',[])):
             print(i,'unavailable' if not pages[i] else 'incomplete parse',len(rows),'rows; retaining previous dates')
-            pending.append(i)
+            if not pages[i]:
+                unavailable.append(i)
+            if pages[i] or groups.get(i,{}).get('checked')!=today:
+                pending.append(i)
         else:
             groups[i]={'checked':today,'rows':rows}
-    target.write_text(json.dumps(dict(checked=today,checkedAt=datetime.now(zone).strftime("%Y-%m-%d %H:%M"),pending=pending,checks=checks,groups=groups),ensure_ascii=False,indent=2)+'\n')
+    target.write_text(json.dumps(dict(checked=today,checkedAt=datetime.now(zone).strftime("%Y-%m-%d %H:%M"),pending=pending,unavailable=unavailable,checks=checks,groups=groups),ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
