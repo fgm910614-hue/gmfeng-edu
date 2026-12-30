@@ -1,6 +1,7 @@
 """Check date mentions, not eligibility or deadline semantics."""
 import json,re,calendar
-import subprocess
+import subprocess,time
+from urllib.error import HTTPError
 from official_rows import sat,ucas,act,ap,scores,ubc,ouac,eju,sweden
 from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
@@ -28,7 +29,7 @@ class Text(HTMLParser):
     def handle_data(self,data):
         if not self.skip:self.parts.append(data)
 
-def read(i):
+def read(i,attempt=1):
     url=(sources[int(i)] if i.isdigit() else exam_sources[i])[4]
     try:
         with urlopen(Request(url,headers={'User-Agent':'GMFENG Education/1.0'}),timeout=15) as page:
@@ -38,7 +39,13 @@ def read(i):
             parser.feed(page.read(3000000).decode('utf8','replace'))
             return ' '.join(parser.parts)
     except Exception as exc:
-        print(i,type(exc).__name__)
+        status=getattr(exc,'code',None)
+        print(i,type(exc).__name__,status or str(exc)[:100],'attempt',attempt)
+        if i=='OUAC' and attempt<3 and (not isinstance(exc,HTTPError) or status in (408,429,500,502,503,504)):
+            delay=exc.headers.get('Retry-After','') if isinstance(exc,HTTPError) else ''
+            if delay.isdigit() and int(delay)>20:return ''
+            time.sleep(int(delay) if delay.isdigit() else 2**attempt)
+            return read(i,attempt+1)
         return ''
 
 def mentions(text,day):
@@ -63,6 +70,7 @@ def main():
         except ValueError:
             rows=[]
         if not rows or len(rows)<len(groups.get(i,{}).get('rows',[])):
+            print(i,'unavailable' if not pages[i] else 'incomplete parse',len(rows),'rows; retaining previous dates')
             pending.append(i)
         else:
             groups[i]={'checked':today,'rows':rows}
