@@ -1,7 +1,8 @@
 {
   "checked": "2026-12-30",
-  "checkedAt": "2026-12-30 11:25",
-  "pending": [
+  "checkedAt": "2026-12-30 11:28",
+  "pending": [],
+  "unavailable": [
     "OUAC"
   ],
   "checks": {
