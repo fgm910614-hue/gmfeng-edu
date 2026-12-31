@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:52:08+00:00",
+  "updated": "2026-12-31T06:58:32+00:00",
   "items": [
     {
       "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
@@ -13,6 +13,45 @@
       "source_type": "媒体与行业",
       "title_zh": "澳大利亚 485 签证变得更难规划——变化如下",
       "summary_zh": "2026 年末，三项改革在六周内相继落地，悄然关闭了毕业生所依赖的非正式解决办法。移民代理 Gobinda Sharma 解释了变化的原因及其重要性。"
+    },
+    {
+      "title": "Guidance: Student sponsor guidance",
+      "summary": "How to apply for a Student sponsor licence and how to sponsor a student.",
+      "source": "UK Visas and Immigration",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "指导：学生资助指导",
+      "summary_zh": "如何申请学生担保许可证以及如何担保学生。"
+    },
+    {
+      "title": "Guidance: Student route: caseworker guidance",
+      "summary": "Immigration staff guidance on how to consider applications from people to enter or remain in the UK as students.",
+      "source": "UK Visas and Immigration",
+      "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "指导：学生路线：个案工作者指导",
+      "summary_zh": "移民工作人员指导如何考虑以学生身份进入或留在英国的申请。"
+    },
+    {
+      "title": "The year the penny dropped",
+      "summary": "This blog was kindly authored by Vivienne Stern MBE, Chief Executive of Universities UK. 2026 has been a gruelling year. Sometimes it feels like we are making the opposite of progress in putting our university system on a firmer footing. However, with the recently published NAO report on the financial position of higher education institutions […] The post The year the penny dropped appeared first on HEPI .",
+      "source": "HEPI",
+      "url": "https://www.hepi.ac.uk/2026/12/31/the-year-the-penny-dropped",
+      "category": "教育行业研究",
+      "region": "英国",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "考试与研究机构",
+      "title_zh": "一分钱掉下来的那一年",
+      "summary_zh": "本博客由英国大学协会首席执行官 Vivienne Stern MBE 友情撰写。 2026 年是艰难的一年。有时，我们感觉我们在巩固大学系统的基础上取得了相反的进展。然而，随着最近发布的 NAO 关于高等教育机构财务状况的报告 [...] 帖子《一分钱掉下来的那一年》首先出现在 HEPI 上。"
     },
     {
       "title": "Opinion: Schools Can Be Measles Hotspots. With Disease Resurgent, They Need Cleaner Air",
@@ -39,6 +78,19 @@
       "source_type": "媒体与行业",
       "title_zh": "CM Punjab 电动自行车计划交付时间表公布",
       "summary_zh": "旁遮普邦政府分享了 CM 电动自行车计划下的电动自行车交付时间表，概述了学生何时可以收集……阅读更多 CM 旁遮普邦电动自行车计划交付时间表公布的帖子首先出现在 ProPakistani 上。"
+    },
+    {
+      "title": "郑庆华任北京理工大学党委书记",
+      "summary": "中新网12月31日电 据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委派，中央组织部有关干部局负责同志到会宣布中央决定并讲话，工业和信息化部党组成员、副部长谢远生同志，北京市委常委、组织部部长李成林同志出席会议并讲话。北京理工大学校长姜澜同志主持会议。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "郑庆华任北京理工大学党委书记",
+      "summary_zh": "中新网12月31日电 据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委派，中央组织部有关干部局负责同志到会宣布中央决定并讲话，工业和信息化部党组成员、副部长谢远生同志，北京市委常委、组织部部长李成林同志出席会议并讲话。北京理工大学校长姜澜同志主持会议。"
     },
     {
       "title": "Guidance: Register of licensed sponsors: students",
@@ -195,19 +247,6 @@
       "source_type": "考试与研究机构",
       "title_zh": "烟雾、洪水和热浪：空气污染和气候相关的学校教育中断给巴基斯坦旁遮普邦的儿童带来了哪些损失",
       "summary_zh": "作者：M. Mubashir Ehsan（独立研究员，HBKU 校友）和 Ali Ansari 博士（盖茨剑桥学者） 每年 11 月，拉合尔都会笼罩着一层灰色的阴霾：学校关闭或缩短开学时间。然后在五月和六月，炎热的天气使教学变得困难，导致更多的干扰。在该省南部，季风季节前后发生洪水……烟雾、洪水和热浪后：空气污染和气候相关的学校教育中断给巴基斯坦旁遮普省的儿童造成了哪些损失，该文章首先出现在世界教育博客上。"
-    },
-    {
-      "title": "国家高等教育智慧教育平台2.0正式发布",
-      "summary": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.0，为高等教育人才培养模式改革提供有力数智支撑。",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2026-12-30",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "国家高等教育智慧教育平台2.0正式发布",
-      "summary_zh": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.0，为高等教育人才培养模式改革提供有力数智支撑。"
     },
     {
       "title": "Head Start faces Trump administration overhaul",
@@ -496,19 +535,6 @@
       "summary_zh": "12 月 20 日，近 500 名毕业生和 1,700 名朋友和家人参加了 12 月 24 日表彰仪式。"
     },
     {
-      "title": "What does a tertiary education system mean for educator development?",
-      "summary": "This blog was kindly authored by Dr Clare Matysova, Research Fellow at Glasgow School of Art. The role of educators in supporting diverse learner journeys Across the UK and internationally, tertiary education policy increasingly recognises the diversity of learners and learner journeys. Learners are combining work and study, returning to education later in life, building […] The post What does a tertiary education system mean for educator development? appeared first on HEPI .",
-      "source": "HEPI",
-      "url": "https://www.hepi.ac.uk/2026/12/22/what-does-a-tertiary-education-system-mean-for-educator-development",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-22",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "高等教育体系对教育工作者的发展意味着什么？",
-      "summary_zh": "本博客由格拉斯哥艺术学院研究员 Clare Matysova 博士友情撰写。教育工作者在支持多样化学习者旅程中的作用 在英国和国际上，高等教育政策越来越认识到学习者和学习者旅程的多样性。学习者正在将工作和学习结合起来，在以后的生活中重返教育，建立[...]帖子高等教育体系对教育者发展意味着什么？首先出现在 HEPI 上。"
-    },
-    {
       "title": "Revised direction issued to North and West Northamptonshire Unitary Authorities: February 2022",
       "summary": "A revised statutory direction issued to North and West Northamptonshire Unitary Authorities concerning performance of children's social care services. Direction revoked: 11 May 2026.",
       "source": "英国教育部新闻",
@@ -600,19 +626,6 @@
       "summary_zh": "Go8 支持开发一种透明的、基于证据的大学成本和定价方法。然而，ATEC 提出的框架绝不能成为减少大学经费、标准化机构交付或重新分配本已不足的资金池的另一种机制。"
     },
     {
-      "title": "2026: The Blog of the Year",
-      "summary": "This post, by Lauren Martyn, is the most read of the year on EduResearch Matters. Lauren Martyn is a PhD researcher in educational innovation and lecturer in the School of Design and Architecture at Swinburne University. Her post was informed by her PhD research on integrated curriculum design and what makes innovative learning possible in […] The post 2026: The Blog of the Year appeared first on EduResearch Matters .",
-      "source": "澳大利亚教育研究协会",
-      "url": "https://blog.aare.edu.au/2026/12/21/2026-the-blog-of-the-year",
-      "category": "国际课程研究",
-      "region": "澳大利亚",
-      "published": "2026-12-21",
-      "featured_uni": false,
-      "source_type": "考试与研究机构",
-      "title_zh": "2026：年度博客",
-      "summary_zh": "这篇由 Lauren Martyn 撰写的文章是 EduResearch Matters 年度阅读量最高的文章。劳伦·马丁 (Lauren Martyn) 是斯威本大学设计与建筑学院教育创新博士研究员兼讲师。她的帖子是基于她对综合课程设计以及如何使创新学习成为可能的博士研究的启发。2026 年后：年度博客首先出现在 EduResearch Matters 上。"
-    },
-    {
       "title": "At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others",
       "summary": "Over 850 undergraduate and graduate students received diplomas at this year's event. The post At Winter Commencement 2026, graduates are encouraged to “honor their kuleana” and illuminate others appeared first on Berkeley News .",
       "source": "加州大学伯克利分校",
@@ -624,19 +637,6 @@
       "source_type": "院校发布",
       "title_zh": "在 2026 年冬季毕业典礼上，鼓励毕业生“纪念他们的 kuleana”并照亮他人",
       "summary_zh": "超过 850 名本科生和研究生在今年的活动中获得了文凭。这篇文章在 2026 年冬季毕业典礼上鼓励毕业生“尊重他们的 kuleana”并照亮他人，该帖子首先出现在《伯克利新闻》上。"
-    },
-    {
-      "title": "How to make the most out of EL Gazette",
-      "summary": "As we head into the new year, it feels like the perfect time for a quick recap on how to make the best use of the EL Gazette website. Our […]",
-      "source": "英国教育国际媒体 EL Gazette",
-      "url": "https://www.elgazette.com/how-to-make-the-most-out-of-el-gazette",
-      "category": "全球教育快讯",
-      "region": "全球",
-      "published": "2026-12-21",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "如何充分利用 EL Gazette",
-      "summary_zh": "当我们进入新的一年时，感觉是快速回顾一下如何充分利用 EL Gazette 网站的最佳时机。我们的 […]"
     },
     {
       "title": "Happy Holidays!",
@@ -847,8 +847,8 @@
     "successful_feed_count": 79,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1613,
-    "unique_count": 1602,
+    "collected_count": 1614,
+    "unique_count": 1603,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
