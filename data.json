@@ -1,19 +1,6 @@
 {
-  "updated": "2027-01-02T07:34:47+00:00",
+  "updated": "2027-01-02T08:00:16+00:00",
   "items": [
-    {
-      "title": "Guidance: Register of licensed sponsors: students",
-      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-      "source": "UK Visas and Immigration",
-      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-      "category": "全球教育快讯",
-      "region": "英国",
-      "published": "2026-12-31",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "英国更新学生签证担保资质院校及机构名册",
-      "summary_zh": "英国公布获准为国际学生提供学生签证及儿童学生签证担保的机构名单。"
-    },
     {
       "title": "HEC Makes Admission Tests Mandatory for Level 7 and 8 Programs",
       "summary": "The Higher Education Commission (HEC) has made HAT-General and HAAT-Subject tests mandatory for admissions to Level 7 and Level 8 … Read More The post HEC Makes Admission Tests Mandatory for Level 7 and 8 Programs appeared first on ProPakistani .",
@@ -54,19 +41,6 @@
       "summary_zh": "打开原文查看完整内容。"
     },
     {
-      "source": "广东省教育考试院",
-      "region": "大湾区",
-      "url": "https://eea.gd.gov.cn/tzgg/content/post_5011994.html",
-      "title": "广东省教育考试院办公室关于公布广东省2027年普通高校招生美术与设计类、书法类、播音与主持类（含粤语）和表（导）演类（服装表演方向）专业省统考成绩的通知",
-      "summary": "",
-      "published": "2026-12-30",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "category": "考试与测评",
-      "title_zh": "广东省教育考试院办公室关于公布广东省2027年普通高校招生美术与设计类、书法类、播音与主持类（含粤语）和表（导）演类（服装表演方向）专业省统考成绩的通知",
-      "summary_zh": ""
-    },
-    {
       "title": "AP Open School timetable 2027 out: Check SSC, Intermediate full exam schedule",
       "summary": "打开原文查看完整内容。",
       "source": "印度快报教育",
@@ -91,32 +65,6 @@
       "source_type": "媒体与行业",
       "title_zh": "NEET UG 并不是 NTA 2026 年唯一的复试；近 29 万人跳过了重新测试",
       "summary_zh": "打开原文查看完整内容。"
-    },
-    {
-      "title": "Financial evidence for Student and Child Student visa applicants",
-      "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
-      "source": "UK Visas and Immigration",
-      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
-      "category": "全球升学申请",
-      "region": "英国",
-      "published": "2026-12-30",
-      "featured_uni": false,
-      "source_type": "官方发布",
-      "title_zh": "学生和儿童学生签证申请人的财务证明",
-      "summary_zh": "了解获得学生或儿童学生签证需要多少钱，以及如何证明您有钱。"
-    },
-    {
-      "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
-      "summary": "Three reforms landed within six weeks of each other in late 2026 and quietly closed the informal workarounds graduates relied on. Migration agent Gobinda Sharma explains what changed and why it matters. The post Australia’s 485 visa just got harder to plan around – here’s what changed appeared first on The PIE News .",
-      "source": "The PIE News",
-      "url": "https://thepienews.com/australia-485-visa-changes-2026",
-      "category": "教育行业研究",
-      "region": "全球",
-      "published": "2026-12-31",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "澳大利亚 485 签证变得更难规划——变化如下",
-      "summary_zh": "2026 年末，三项改革在六周内相继落地，悄然关闭了毕业生所依赖的非正式解决办法。移民代理 Gobinda Sharma 解释了变化的原因及其重要性。"
     },
     {
       "title": "多地联动共育技能人才 浙江永康“东迁西归”五年深耕记",
@@ -195,6 +143,58 @@
       "source_type": "媒体与行业",
       "title_zh": "加沙的孩子们所失去的比任何孩子应该失去的都多——但我们能做什么呢？我说我们给他们教育|戈登·布朗",
       "summary_zh": "英国的“Sure Start”早期教育中心模式可能会让孩子们重拾童年。但这是一项艰巨的任务，需要资金。五岁的考萨在她的第一年几乎所有时间都在从加沙的一个不安全的避难所搬到另一个避难所，家人试图躲避子弹、炸弹和导弹。一次又一次流离失所，食物供应时断时续，她还遭受营养不良的困扰。几个月来，她害怕得无法入睡。她的母亲说，她害怕爆炸和袭击。 “她担心我们会死或受到伤害，"
+    },
+    {
+      "title": "Guidance: Register of licensed sponsors: students",
+      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+      "source": "UK Visas and Immigration",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+      "category": "全球教育快讯",
+      "region": "英国",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "英国更新学生签证担保资质院校及机构名册",
+      "summary_zh": "英国公布获准为国际学生提供学生签证及儿童学生签证担保的机构名单。"
+    },
+    {
+      "source": "广东省教育考试院",
+      "region": "大湾区",
+      "url": "https://eea.gd.gov.cn/tzgg/content/post_5011994.html",
+      "title": "广东省教育考试院办公室关于公布广东省2027年普通高校招生美术与设计类、书法类、播音与主持类（含粤语）和表（导）演类（服装表演方向）专业省统考成绩的通知",
+      "summary": "",
+      "published": "2026-12-30",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "category": "考试与测评",
+      "title_zh": "广东省教育考试院办公室关于公布广东省2027年普通高校招生美术与设计类、书法类、播音与主持类（含粤语）和表（导）演类（服装表演方向）专业省统考成绩的通知",
+      "summary_zh": ""
+    },
+    {
+      "title": "Financial evidence for Student and Child Student visa applicants",
+      "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
+      "source": "UK Visas and Immigration",
+      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+      "category": "全球升学申请",
+      "region": "英国",
+      "published": "2026-12-30",
+      "featured_uni": false,
+      "source_type": "官方发布",
+      "title_zh": "学生和儿童学生签证申请人的财务证明",
+      "summary_zh": "了解获得学生或儿童学生签证需要多少钱，以及如何证明您有钱。"
+    },
+    {
+      "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
+      "summary": "Three reforms landed within six weeks of each other in late 2026 and quietly closed the informal workarounds graduates relied on. Migration agent Gobinda Sharma explains what changed and why it matters. The post Australia’s 485 visa just got harder to plan around – here’s what changed appeared first on The PIE News .",
+      "source": "The PIE News",
+      "url": "https://thepienews.com/australia-485-visa-changes-2026",
+      "category": "教育行业研究",
+      "region": "全球",
+      "published": "2026-12-31",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "澳大利亚 485 签证变得更难规划——变化如下",
+      "summary_zh": "2026 年末，三项改革在六周内相继落地，悄然关闭了毕业生所依赖的非正式解决办法。移民代理 Gobinda Sharma 解释了变化的原因及其重要性。"
     },
     {
       "title": "洪水橋大學城用地接獲十份建議書",
