@@ -694,6 +694,9 @@ def main():
     if not data["items"]:
         raise RuntimeError("No valid dated articles")
     localize(data["items"], previous)
+    from terms import review
+    for item in data["items"]:
+        review(item)
     data["items"]=priority_order(data["items"])
     data.pop("supplemented_at", None)
     data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

@@ -32,12 +32,17 @@ class Text(HTMLParser):
 def read(i,attempt=1):
     url=(sources[int(i)] if i.isdigit() else exam_sources[i])[4]
     try:
-        with urlopen(Request(url,headers={'User-Agent':'GMFENG Education/1.0'}),timeout=15) as page:
+        with urlopen(Request(url,headers={'User-Agent':'GMFENG Education/1.0'}),timeout=30 if i=='OUAC' else 15) as page:
             if i=='ACT':
                 return subprocess.run(['pdftotext','-layout','-','-'],input=page.read(4000000),capture_output=True,timeout=12,check=True).stdout.decode()
             parser=Text()
             parser.feed(page.read(3000000).decode('utf8','replace'))
-            return ' '.join(parser.parts)
+            text=' '.join(parser.parts)
+            if i=='OUAC':
+                print('OUAC HTTP',page.status,'final',page.geturl(),'chars',len(text),'attempt',attempt)
+                if not text.strip():
+                    raise ValueError('empty OUAC response')
+            return text
     except Exception as exc:
         status=getattr(exc,'code',None)
         print(i,type(exc).__name__,status or str(exc)[:100],'attempt',attempt)
@@ -68,6 +73,7 @@ def main():
     for i,parse in parsers.items():
         try:
             rows=parse(pages[i])
+            if i=='OUAC':print('OUAC parsed',len(rows),'previous',len(groups.get(i,{}).get('rows',[])))
         except ValueError:
             rows=[]
         if not rows or len(rows)<len(groups.get(i,{}).get('rows',[])):
