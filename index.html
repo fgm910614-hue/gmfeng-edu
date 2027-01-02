@@ -243,7 +243,8 @@ body .campus-band.dusk{--sky-light:#ffcc87;--sky-mid:#f5ae8d;--sky-deep:#b884955
 .hero.dusk [fill="#869e85"]{fill:#93667a}
 .hero.dusk [fill="#cfad80"]{fill:url(#sunsetFacade)}
 .hero.dusk [fill="url(#win)"]{fill:url(#eveningLights)}
-.hero.dusk [fill="#f3e5c7"],.hero.dusk [fill="#f4e5c7"]{fill:#f4c794}
+.hero.dusk [fill="#f3e5c7"]{fill:url(#duskClockWall);stroke:#895649;stroke-width:1.2;stroke-linejoin:round}
+.hero.dusk [fill="#f4e5c7"]{fill:#f4c794}
 .hero.dusk [stroke="#f4e5c7"]{stroke:#f6cb9f}
 .hero.dusk [fill="#d2b58a"]{fill:#d58e6b}
 .hero.dusk #tree path,.hero.dusk .flight{stroke:#483648}
@@ -260,7 +261,7 @@ body .campus-band.dusk{--sky-light:#ffcc87;--sky-mid:#f5ae8d;--sky-deep:#b884955
 <body id="top"><div class="campus-band"><header><a class="logo" href="/">GMFENG <b>EDU</b></a><nav aria-label="主导航"><a href="#latest">最新情报</a><a href="#apply">申请时间轴</a><a href="#directory">信息来源</a><a href="https://gmfeng.com/#home">返回主站 ↗</a></nav></header>
 <div class="hero"><div class="intro"><div class="label">GMFENG / 全球教育</div><h1>全球教育情报站</h1><p>国际教育 · 全球升学 · 招生动态 · 教育政策</p><small id="status" role="status">正在读取资讯…</small><button id="nextDate" hidden></button></div><div class="switches"><select id="lightMode" aria-label="校园光景（北京时间）"><option value="auto">自动</option><option value="day">白昼</option><option value="dusk">黄昏</option><option value="night">黑夜</option></select><button id="motion" aria-label="暂停动画">Ⅱ</button></div>
 <svg aria-hidden="true" viewBox="0 0 540 270" preserveAspectRatio="xMidYMax meet" fill="#263b35">
-<defs><linearGradient id="dayFacade" x2="0" y2="1"><stop stop-color="#f8dfa9"/><stop offset="1" stop-color="#c5a583"/></linearGradient><linearGradient id="sunsetFacade" x2="0" y2="1"><stop stop-color="#c68769"/><stop offset="1" stop-color="#785467"/></linearGradient><radialGradient id="moonMist"><stop stop-color="#ffeac1" stop-opacity=".38"/><stop offset=".38" stop-color="#ffdeb4" stop-opacity=".14"/><stop offset="1" stop-color="#ffddbb" stop-opacity="0"/></radialGradient>
+<defs><linearGradient id="dayFacade" x2="0" y2="1"><stop stop-color="#f8dfa9"/><stop offset="1" stop-color="#c5a583"/></linearGradient><linearGradient id="duskClockWall"><stop stop-color="#b47e65"/><stop offset=".09" stop-color="#c99476"/><stop offset=".09" stop-color="#ffebce"/><stop offset=".92" stop-color="#fff6df"/><stop offset=".92" stop-color="#e4b38a"/><stop offset="1" stop-color="#d89e78"/></linearGradient><linearGradient id="sunsetFacade" x2="0" y2="1"><stop stop-color="#c68769"/><stop offset="1" stop-color="#785467"/></linearGradient><radialGradient id="moonMist"><stop stop-color="#ffeac1" stop-opacity=".38"/><stop offset=".38" stop-color="#ffdeb4" stop-opacity=".14"/><stop offset="1" stop-color="#ffddbb" stop-opacity="0"/></radialGradient>
 <linearGradient id="bellStone" x2="0" y2="1"><stop stop-color="#c5a58e"/><stop offset="1" stop-color="#584257"/></linearGradient>
 <linearGradient id="campusWall" x2="0" y2="1"><stop stop-color="#755565"/><stop offset="1" stop-color="#32283f"/></linearGradient>
 <linearGradient id="gardenPath" x2="0" y2="1"><stop stop-color="#cd916a"/><stop offset="1" stop-color="#653d50"/></linearGradient>
