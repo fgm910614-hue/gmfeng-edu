@@ -173,7 +173,30 @@ nav{flex-wrap:wrap}
 .campus-band header .logo::after{content:"";display:inline-block;width:1.12em;height:1.16em;margin-left:.16em;vertical-align:-.22em;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2050%22%3E%3Cpath%20d%3D%22M4%2042Q22%2028%2035%206M16%2031L12%2013M25%2021L42%2020%22%20fill%3D%22none%22%20stroke%3D%22%23996436%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23c83122%22%20transform%3D%22translate(15%2021)%22%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(0)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(72)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(144)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(216)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(288)%22%2F%3E%3Ccircle%20r%3D%223%22%20fill%3D%22%23ffce68%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23e85841%22%20transform%3D%22translate(33%2011)%20scale(.76)%22%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(0)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(72)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(144)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(216)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%225.3%22%20ry%3D%226.3%22%20transform%3D%22rotate(288)%22%2F%3E%3Ccircle%20r%3D%223%22%20fill%3D%22%23ffce68%22%2F%3E%3C%2Fg%3E%3Cellipse%20cx%3D%2239%22%20cy%3D%2221%22%20rx%3D%225%22%20ry%3D%223.6%22%20fill%3D%22%23c53122%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
 .campus-band header{border-bottom:0}
 @media(max-width:480px){.campus-band header .logo::after{width:.92em;height:.97em;margin-left:.1em;vertical-align:-.15em}}
-body{background:linear-gradient(115deg,#fff1dc, #fffaf0 45%,#fcf0df)}body:has(.campus-band.night){background:linear-gradient(120deg,#f8ede7,#f9f6ee)}
+/* GMFENG shared palette */
+body{
+ --paper:#fff6e5;--bg:var(--paper);--ink:#38211b;--accent:#a42d1f;--line:#b477454d;
+ --muted:#73554a;--sub:#614136;--soft:#f6e5ca;--side:var(--soft);--hover:#f6dfc3;
+ --glow:#f8bf9270;--wash:#ffefdb,#fff9ec 46%,#f9dfc2;--contrast:#fff9ec;
+}
+body:has(.campus-band.night){
+ color-scheme:dark;--paper:#35141c;--bg:var(--paper);--ink:#fff5df;--accent:#ffd58b;--line:#ffd28a55;
+ --muted:#e5c4ad;--sub:#f6e3ce;--soft:#582025;--side:var(--soft);--hover:#662731;
+ --glow:#95282099;--wash:#210f1b,#47151e 58%,#68221d;--contrast:#35141c;
+}
+body{color:var(--ink);background:radial-gradient(ellipse at 98% 0%,var(--glow),transparent 54%) fixed,linear-gradient(145deg,var(--wash)) fixed;background-color:var(--paper)}
+::selection{background:#ffcf88;color:#38211b}
+body{--green:var(--ink);--red:var(--accent)}
+body .campus-band,body .campus-band:is(.night,.dusk){background:transparent}
+body:has(.campus-band.dusk){--wash:#ffefdb,#fbe2c8 48%,#ebb28e}
+body .campus-band .hero .intro h1,.campus-band.night header .logo b,#nav button:is(.active,:hover,[aria-pressed=true]),#agenda b,#nextDate:hover{color:var(--accent)}
+#nav button:is(.active,:hover,[aria-pressed=true]){border-color:var(--accent)}
+.origin button[aria-pressed=true],#directory .picker button:is(:hover,[aria-pressed=true]),button.active,button:hover{background:var(--accent);color:var(--contrast);border-color:var(--accent)}
+#directory .picker>*,input,select{background-color:var(--paper);color:var(--ink);border-color:var(--line)}
+#agenda article:before,#agenda b:after{background:var(--line)}
+#hkWatch,.resource:hover,.item:hover,#sources .item:hover{background:var(--hover)}
+#news .pin:is(:hover,[aria-pressed=true]),#agenda .pin:is(:hover,[aria-pressed=true]){color:var(--accent)}
+
 </style></head>
 <body id="top"><div class="campus-band"><header><a class="logo" href="/">GMFENG <b>EDU</b></a><nav aria-label="主导航"><a href="#latest">最新情报</a><a href="#apply">申请时间轴</a><a href="#directory">信息来源</a><a href="https://gmfeng.com/#home">返回主站 ↗</a></nav></header>
 <div class="hero"><div class="intro"><div class="label">GMFENG / 全球教育</div><h1>全球教育情报站</h1><p>国际教育 · 全球升学 · 招生动态 · 教育政策</p><small id="status" role="status">正在读取资讯…</small><button id="nextDate" hidden></button></div><div class="switches"><select id="lightMode" aria-label="校园光景（北京时间）"><option value="auto">自动</option><option value="day">白昼</option><option value="dusk">黄昏</option><option value="night">黑夜</option></select><button id="motion" aria-label="暂停动画">Ⅱ</button></div>
