@@ -584,7 +584,7 @@ def priority_order(items):
         else:
             rest.append(x)
     # Preserve source diversity among similarly important reports only.
-    return sorted(lead + rest, key=lambda x: score(x)//15, reverse=True)
+    return sorted(lead + rest, key=lambda x: (x["published"][:4]==str(today.year), score(x)//15), reverse=True)
 
 def balanced(items):
     from datetime import timedelta
