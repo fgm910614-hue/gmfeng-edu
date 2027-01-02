@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-02T01:23:45+00:00",
+  "updated": "2027-01-02T04:16:41+00:00",
   "items": [
+    {
+      "title": "多地联动共育技能人才 浙江永康“东迁西归”五年深耕记",
+      "summary": "中新网金华1月2日电(项菁)跨越山海，同心共进。自1996年启动实施以来，东西部协作走过三十载，在神州大地上奏响了一首首协同发展的动人乐章。",
+      "source": "中国新闻网教育",
+      "url": "https://www.chinanews.com.cn/edu/2027/01-02/10758855.shtml",
+      "category": "全球教育快讯",
+      "region": "中国内地",
+      "published": "2027-01-02",
+      "featured_uni": false,
+      "source_type": "媒体与行业",
+      "title_zh": "多地联动共育技能人才 浙江永康“东迁西归”五年深耕记",
+      "summary_zh": "中新网金华1月2日电(项菁)跨越山海，同心共进。自1996年启动实施以来，东西部协作走过三十载，在神州大地上奏响了一首首协同发展的动人乐章。"
+    },
     {
       "title": "HEC Makes Admission Tests Mandatory for Level 7 and 8 Programs",
       "summary": "The Higher Education Commission (HEC) has made HAT-General and HAAT-Subject tests mandatory for admissions to Level 7 and Level 8 … Read More The post HEC Makes Admission Tests Mandatory for Level 7 and 8 Programs appeared first on ProPakistani .",
@@ -156,19 +169,6 @@
       "source_type": "媒体与行业",
       "title_zh": "加沙的孩子们所失去的比任何孩子应该失去的都多——但我们能做什么呢？我说我们给他们教育|戈登·布朗",
       "summary_zh": "英国的“Sure Start”早期教育中心模式可能会让孩子们重拾童年。但这是一项艰巨的任务，需要资金。五岁的考萨在她的第一年几乎所有时间都在从加沙的一个不安全的避难所搬到另一个避难所，家人试图躲避子弹、炸弹和导弹。一次又一次流离失所，食物供应时断时续，她还遭受营养不良的困扰。几个月来，她害怕得无法入睡。她的母亲说，她害怕爆炸和袭击。 “她担心我们会死或受到伤害，"
-    },
-    {
-      "title": "拓宽成才路径 浙江综合高中改革试点走向“深水区”",
-      "summary": "中新网杭州1月1日电 题：拓宽成才路径 浙江综合高中改革试点走向“深水区”",
-      "source": "中国新闻网教育",
-      "url": "https://www.chinanews.com.cn/edu/2027/01-01/10758761.shtml",
-      "category": "全球教育快讯",
-      "region": "中国内地",
-      "published": "2027-01-01",
-      "featured_uni": false,
-      "source_type": "媒体与行业",
-      "title_zh": "拓宽成才路径 浙江综合高中改革试点走向“深水区”",
-      "summary_zh": "中新网杭州1月1日电 题：拓宽成才路径 浙江综合高中改革试点走向“深水区”"
     },
     {
       "title": "洪水橋大學城用地接獲十份建議書",
@@ -847,8 +847,8 @@
     "successful_feed_count": 79,
     "page_count": 6,
     "successful_page_count": 5,
-    "collected_count": 1615,
-    "unique_count": 1604,
+    "collected_count": 1612,
+    "unique_count": 1601,
     "displayed_count": 50,
     "target_per_day": "30-50; actual count is not padded",
     "errors": [
