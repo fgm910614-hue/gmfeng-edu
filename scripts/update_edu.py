@@ -99,7 +99,11 @@ BULLETINS = [
     dict(name='英国大学招生服务中心 UCAS', region='英国', url='https://www.ucas.com/corporate/news-and-key-documents/news'),
 ]
 # Selected university newsrooms, QS World University Rankings 2027.
+FEEDS.extend([{"name":"英国 BBC 教育","region":"英国","url":"https://feeds.bbci.co.uk/news/education/rss.xml","kind":"媒体与行业"},{"name":"美国教育周刊 · 教学与学习","region":"美国","url":"https://www.edweek.org/teaching-learning.rss","kind":"媒体与行业"},{"name":"EdTechReview 教育科技","region":"印度","url":"https://www.edtechreview.in/feed/","kind":"媒体与行业"}])
 CAMPUS_FEEDS = [
+    {"name":"威斯康星大学麦迪逊分校","region":"美国","url":"https://news.wisc.edu/feed/","kind":"院校发布"},
+    {"name":"俄勒冈大学","region":"美国","url":"https://news.uoregon.edu/rss.xml","kind":"院校发布"},
+    {"name":"南加州大学新闻中心","region":"美国","url":"https://news.usc.edu/feed/","kind":"院校发布"},
     {
         "name": "加州理工学院 Caltech",
         "region": "美国",
@@ -562,6 +566,8 @@ def priority_order(items):
         if re.search(r'大學城|大学城|招生政策|考试改革|学位认证|accreditor|cbt centre|机考中心', title):
             points+=65
         action=action_priority(x)
+        if age<=7 and x['source_type']=='官方发布' and (action or re.search(r'deadline|截止|延期|考试院|放榜|成绩|资助',title)):
+            points += 85
         if action and age<=7:
             points += action
         elif re.search(r'2-k|pre-k|government employees|幼儿园',title):
@@ -577,8 +583,8 @@ def priority_order(items):
             seen.add(source)
         else:
             rest.append(x)
-    ranked = sorted(lead + rest, key=lambda x: (x["published"]==today.isoformat(), score(x) if x["published"]==today.isoformat() else 0),reverse=True)
-    return sorted(ranked, key=lambda x: x['published'] == today.isoformat() and score(x)>-500, reverse=True)
+    # Preserve source diversity among similarly important reports only.
+    return sorted(lead + rest, key=lambda x: score(x)//15, reverse=True)
 
 def balanced(items):
     from datetime import timedelta
